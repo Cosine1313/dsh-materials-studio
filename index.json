@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH Materials Studio",
+    "zh": "DSH Materials Studio 材料计算"
+  },
+  "description": {
+    "en": "Plugins for DeepSeek Harness from this publisher.",
+    "zh": "本发布者提供的 DeepSeek Harness 插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-materials-studio",
+      "title": {
+        "en": "Materials Studio automation",
+        "zh": "Materials Studio 材料计算"
+      },
+      "description": {
+        "en": "Drive the BIOVIA Materials Studio installed on this machine from the chat: build models, run geometry optimisation, mechanical properties, molecular dynamics, CASTEP / DMol3 / DFTB+ electronic-structure jobs, Reflex powder XRD, Morphology crystal-habit prediction and batch Study Table sweeps. The plugin detects the installed release itself — 2017 / 2020.1 go through Perl scripts plus the headless RunMatScript engine, 2026+ uses the bundled Python — then renders the script, runs it, and judges the result from exit code, log success markers and CSV values, so a green exit code alone is never reported as success. Adds 8 native tools (materials_studio_status, materials_studio_cases, materials_studio_preflight, materials_studio_run, materials_studio_jobs, materials_studio_batch, materials_studio_verify, materials_studio_tools) and the bundled skill materials-studio-automation with 35 machine-verified Perl cases. Everything runs locally; no structures, results or licences are uploaded.",
+        "zh": "在对话里直接驱动本机 BIOVIA Materials Studio：建模、几何优化、力学性质、分子动力学、CASTEP / DMol3 / DFTB+ 电子结构、Reflex 粉末 XRD、Morphology 晶习预测，以及批量 Study Table 参数扫描。插件自己识别已装版本——2017 / 2020.1 走 Perl 脚本 + RunMatScript 无头引擎，2026+ 走内置 Python——然后渲染脚本、执行计算，并按退出码 + 日志成功标志 + CSV 数值判定结果，所以退出码为 0 绝不等于成功。新增 8 个原生工具（materials_studio_status、materials_studio_cases、materials_studio_preflight、materials_studio_run、materials_studio_jobs、materials_studio_batch、materials_studio_verify、materials_studio_tools）与捆绑技能 materials-studio-automation，内含 35 个真机验证过的 Perl 案例。全部在本机运行，不上传结构、结果或许可。"
+      },
+      "icon": "icons/icon.svg",
+      "author": "Cosine13",
+      "homepage": "https://github.com/Cosine1313/dsh-materials-studio#readme",
+      "repository": {
+        "url": "https://github.com/Cosine1313/dsh-materials-studio"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "cordis",
+          "materials-studio",
+          "biovia",
+          "materials-script",
+          "runmatscript",
+          "forcite",
+          "castep",
+          "dmol3",
+          "dftb",
+          "reflex",
+          "morphology",
+          "molecular-dynamics",
+          "materials-science",
+          "computational-chemistry"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.3.1",
+          "publishTimestamp": 1798517158,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}
