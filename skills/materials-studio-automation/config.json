@@ -1,0 +1,18 @@
+{
+  "version": "2.3.1",
+  "_comment": "Materials Studio 自动化 skill 配置文件（v1.10.0；P1 安全加固）。路径优先级：本文件 > 环境变量 > common.py 里的默认值。MS 2020.1 路径已在本机核实（D:\\app\\MS\\Materials Studio 20.1 x64 Server / 20.1）；MS 2017 路径为参考默认值（本机未安装）；MS 2026+ 路径仍标 [VERIFY]：先用 `python bin/calibrate_ms2026.py --probe --write-config` 探测回填，再按 references/ms2026_calibration.md 完成 CopyScript 真机校准；未写校准标记前 launch.py 阻断 .py 分支。",
+  "ms2020": {
+    "server": "D:\\app\\MS\\Materials Studio 20.1 x64 Server",
+    "client": "D:\\app\\MS\\Materials Studio 20.1"
+  },
+  "ms2017": {
+    "server": "D:\\Materials Studio 2017\\Materials Studio 17.1 x64 Server",
+    "client": "D:\\Materials Studio 2017\\Materials Studio 17.1"
+  },
+  "ms2026": {
+    "home": "D:\\Materials Studio 2026\\Materials Studio 26.0",
+    "server": "D:\\Materials Studio 2026\\Materials Studio 26.0 x64 Server",
+    "python": "D:\\Materials Studio 2026\\Materials Studio 26.0\\bin\\python.exe",
+    "python_module_path": "D:\\Materials Studio 2026\\Materials Studio 26.0\\lib\\python"
+  }
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="latin1"?>
+<!DOCTYPE XSD []>
+<XSD Version="1.1">
+	<TreeRoot NumProperties="4" NumChildren="25" Name="Benzene">
+		<Property Name="IsBackboneAtom" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsChiralCenter" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="IsOutOfPlane" DefinedOn="Atom" Type="Boolean"/>
+		<Property Name="ListIdentifier" DefinedOn="PropertyList" Type="String"/>
+		<Atom3d ID="1" Name="C1" UserID="1" DisplayStyle="Ball and Stick" XYZ="5.273900032043457,1.9987000226974487,-8.5677003860473633" Connections="2,3,4" Components="C"/>
+		<Atom3d ID="5" Name="H2" UserID="2" DisplayStyle="Ball and Stick" XYZ="4.703700065612793,2.9158999919891357,-8.5729999542236328" Connections="4" Components="H"/>
+		<Atom3d ID="6" Name="C3" UserID="3" DisplayStyle="Ball and Stick" XYZ="6.6270999908447266,2.0178000926971436,-8.2091999053955078" Connections="2,7,8" Components="C"/>
+		<Atom3d ID="9" Name="H4" UserID="4" DisplayStyle="Ball and Stick" XYZ="7.1008000373840332,2.9497001171112061,-7.9380998611450195" Connections="8" Components="H"/>
+		<Atom3d ID="10" Name="C5" UserID="5" DisplayStyle="Ball and Stick" XYZ="7.366300106048584,0.82889997959136963,-8.2023000717163086" Connections="7,11,12" Components="C"/>
+		<Atom3d ID="13" Name="H6" UserID="6" DisplayStyle="Ball and Stick" XYZ="8.4102001190185547,0.84359997510910034,-7.9257998466491699" Connections="12" Components="H"/>
+		<Atom3d ID="14" Name="C7" UserID="7" DisplayStyle="Ball and Stick" XYZ="6.7522001266479492,-0.37920001149177551,-8.5537996292114258" Connections="11,15,16" Components="C"/>
+		<Atom3d ID="17" Name="H8" UserID="8" DisplayStyle="Ball and Stick" XYZ="7.3224000930786133,-1.2963999509811401,-8.5485000610351562" Connections="16" Components="H"/>
+		<Atom3d ID="18" Name="C9" UserID="9" DisplayStyle="Ball and Stick" XYZ="5.3990001678466797,-0.39829999208450317,-8.9121999740600586" Connections="15,19,20" Components="C"/>
+		<Atom3d ID="21" Name="H10" UserID="10" DisplayStyle="Ball and Stick" XYZ="4.925300121307373,-1.3301999568939209,-9.1834001541137695" Connections="20" Components="H"/>
+		<Atom3d ID="22" Name="C11" UserID="11" DisplayStyle="Ball and Stick" XYZ="4.6599001884460449,0.79070001840591431,-8.9191999435424805" Connections="3,19,23" Components="C"/>
+		<Atom3d ID="24" Name="H12" UserID="12" DisplayStyle="Ball and Stick" XYZ="3.6159999370574951,0.77590000629425049,-9.1956996917724609" Connections="23" Components="H"/>
+		<Bond ID="2" Connects="1,6" Type="Aromatic"/>
+		<Bond ID="3" Connects="1,22" Type="Aromatic"/>
+		<Bond ID="4" Connects="1,5"/>
+		<Bond ID="7" Connects="6,10" Type="Aromatic"/>
+		<Bond ID="8" Connects="6,9"/>
+		<Bond ID="11" Connects="10,14" Type="Aromatic"/>
+		<Bond ID="12" Connects="10,13"/>
+		<Bond ID="15" Connects="14,18" Type="Aromatic"/>
+		<Bond ID="16" Connects="14,17"/>
+		<Bond ID="19" Connects="18,22" Type="Aromatic"/>
+		<Bond ID="20" Connects="18,21"/>
+		<Bond ID="23" Connects="22,24"/>
+		<Linkage ID="25" NumTriggerSets="1" ShouldMaintainAtCommonRoot="1" Type="Bonding Connection point">
+			<MonitorTriggerSet ID="26" Objects="24" ShouldAllowDeletions="1" ShouldDefineCommonRoot="1" EventMask="13"/>
+		</Linkage>
+	</TreeRoot>
+</XSD>

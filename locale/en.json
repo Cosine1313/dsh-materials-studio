@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Materials Studio automation",
+    "description": "Drive the BIOVIA Materials Studio installed on this machine from the chat: build models, run geometry optimisation, mechanical properties, molecular dynamics, CASTEP / DMol3 / DFTB+ electronic-structure jobs, Reflex powder XRD, Morphology crystal-habit prediction and batch Study Table sweeps. The plugin detects the installed release itself — 2017 / 2020.1 go through Perl scripts plus the headless RunMatScript engine, 2026+ uses the bundled Python — then renders the script, runs it, and judges the result from exit code, log success markers and CSV values, so a green exit code alone is never reported as success. Adds 8 native tools (materials_studio_status, materials_studio_cases, materials_studio_preflight, materials_studio_run, materials_studio_jobs, materials_studio_batch, materials_studio_verify, materials_studio_tools) and the bundled skill materials-studio-automation with 35 machine-verified Perl cases. Everything runs locally; no structures, results or licences are uploaded."
+  }
+}

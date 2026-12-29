@@ -1,0 +1,4 @@
+- insert:
+    - id: materials-studio
+      name: dsh-materials-studio
+      config: {}

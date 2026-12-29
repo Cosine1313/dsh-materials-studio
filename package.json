@@ -1,0 +1,72 @@
+{
+  "name": "dsh-materials-studio",
+  "version": "2.3.1",
+  "description": "Drive local BIOVIA Materials Studio from DeepSeek Harness: version-aware modelling and simulation (Perl + RunMatScript on 2017/2020.1, bundled Python on 2026+), 35 machine-verified cases, verdict-gated results.",
+  "type": "module",
+  "author": "Cosine13",
+  "homepage": "https://github.com/Cosine1313/dsh-materials-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cosine1313/dsh-materials-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cosine1313/dsh-materials-studio/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "check.mjs",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "PUBLISHING.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "skills/materials-studio-automation/SKILL.md",
+    "skills/materials-studio-automation/config.json",
+    "skills/materials-studio-automation/bin/*.py",
+    "skills/materials-studio-automation/templates/*.py",
+    "skills/materials-studio-automation/templates/*.pl",
+    "skills/materials-studio-automation/references",
+    "skills/materials-studio-automation/examples",
+    "skills/materials-studio-automation/tests/*.py"
+  ],
+  "scripts": {
+    "check": "node check.mjs",
+    "prepublishOnly": "npm run check"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1",
+    "node": ">=20"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "materials-studio",
+    "biovia",
+    "materials-script",
+    "runmatscript",
+    "forcite",
+    "castep",
+    "dmol3",
+    "dftb",
+    "reflex",
+    "morphology",
+    "molecular-dynamics",
+    "materials-science",
+    "computational-chemistry"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,8336 @@
+# MSI CERIUS2 DataModel File Version 4 0
+(1 Model
+ (A I InCell 0)
+ (A I PeriodicType 100)
+ (A D A3 (24.609999999999999 0 0))
+ (A D B3 (0 24.609999999999999 0))
+ (A D C3 (0 0 24.609999999999999))
+ (A C SpaceGroup "226 1")
+ (A I Id 118)
+ (A C Label "LTA")
+ (A I CRY/APPLYSPEC 1)
+ (A I CRY/BONDING 16)
+ (A I CRY/DISPLAY (192 256))
+ (A D CRY/TOLERANCE 0.050000000000000003)
+ (11 Bond
+  (A O Atom1 12)
+  (A O Atom2 13)
+  (A C SymType "Symmetry")
+ )
+ (14 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 9)
+  (A C SymType "Symmetry")
+ )
+ (15 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 8)
+  (A C SymType "Symmetry")
+ )
+ (13 Atom
+  (A I Cell0Offset (1 1 0))
+  (A I Id 10)
+  (A C SymType "Symmetry")
+ )
+ (16 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 7)
+  (A C SymType "Symmetry")
+ )
+ (17 Bond
+  (A O Atom1 16)
+  (A O Atom2 14)
+  (A C SymType "Symmetry")
+ )
+ (18 Bond
+  (A O Atom1 12)
+  (A O Atom2 15)
+  (A C SymType "Symmetry")
+ )
+ (12 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 6)
+  (A C SymType "Symmetry")
+ )
+ (19 Bond
+  (A O Atom1 12)
+  (A O Atom2 14)
+  (A C SymType "Symmetry")
+ )
+ (20 Bond
+  (A O Atom1 21)
+  (A O Atom2 22)
+  (A C SymType "Symmetry")
+ )
+ (23 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I faceFlags (1 0 0))
+  (A I Id 14)
+  (A C SymType "Symmetry")
+ )
+ (24 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I faceFlags (1 0 0))
+  (A I Id 13)
+  (A C SymType "Symmetry")
+ )
+ (22 Atom
+  (A I Cell0Offset (1 0 1))
+  (A I Id 15)
+  (A C SymType "Symmetry")
+ )
+ (25 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I faceFlags (1 0 0))
+  (A I Id 12)
+  (A C SymType "Symmetry")
+ )
+ (26 Bond
+  (A O Atom1 25)
+  (A O Atom2 23)
+  (A C SymType "Symmetry")
+ )
+ (27 Bond
+  (A O Atom1 21)
+  (A O Atom2 24)
+  (A C SymType "Symmetry")
+ )
+ (21 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I faceFlags (1 0 0))
+  (A I Id 11)
+  (A C SymType "Symmetry")
+ )
+ (28 Bond
+  (A O Atom1 21)
+  (A O Atom2 23)
+  (A C SymType "Symmetry")
+ )
+ (29 Bond
+  (A O Atom1 30)
+  (A O Atom2 31)
+  (A C SymType "Symmetry")
+ )
+ (32 Atom
+  (A I Cell0Offset (0 1 1))
+  (A I faceFlags (1 0 0))
+  (A I Id 19)
+  (A C SymType "Symmetry")
+ )
+ (33 Atom
+  (A I Cell0Offset (0 1 1))
+  (A I faceFlags (1 0 0))
+  (A I Id 18)
+  (A C SymType "Symmetry")
+ )
+ (31 Atom
+  (A I Cell0Offset (0 1 1))
+  (A I Id 20)
+  (A C SymType "Symmetry")
+ )
+ (34 Atom
+  (A I Cell0Offset (0 1 1))
+  (A I faceFlags (1 0 0))
+  (A I Id 17)
+  (A C SymType "Symmetry")
+ )
+ (35 Bond
+  (A O Atom1 34)
+  (A O Atom2 32)
+  (A C SymType "Symmetry")
+ )
+ (36 Bond
+  (A O Atom1 30)
+  (A O Atom2 33)
+  (A C SymType "Symmetry")
+ )
+ (30 Atom
+  (A I Cell0Offset (0 1 1))
+  (A I faceFlags (1 0 0))
+  (A I Id 16)
+  (A C SymType "Symmetry")
+ )
+ (37 Bond
+  (A O Atom1 30)
+  (A O Atom2 32)
+  (A C SymType "Symmetry")
+ )
+ (38 Bond
+  (A O Atom1 39)
+  (A O Atom2 40)
+  (A C SymType "Symmetry")
+ )
+ (41 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 24)
+  (A C SymType "Symmetry")
+ )
+ (42 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 23)
+  (A C SymType "Symmetry")
+ )
+ (40 Atom
+  (A I Id 25)
+  (A C SymType "Symmetry")
+ )
+ (43 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 22)
+  (A C SymType "Symmetry")
+ )
+ (44 Bond
+  (A O Atom1 43)
+  (A O Atom2 41)
+  (A C SymType "Symmetry")
+ )
+ (45 Bond
+  (A O Atom1 39)
+  (A O Atom2 42)
+  (A C SymType "Symmetry")
+ )
+ (39 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 21)
+  (A C SymType "Symmetry")
+ )
+ (46 Bond
+  (A O Atom1 39)
+  (A O Atom2 41)
+  (A C SymType "Symmetry")
+ )
+ (47 Bond
+  (A O Atom1 48)
+  (A O Atom2 49)
+  (A C SymType "Symmetry")
+ )
+ (50 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I faceFlags (0 1 0))
+  (A I Id 29)
+  (A C SymType "Symmetry")
+ )
+ (51 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I faceFlags (0 1 0))
+  (A I Id 28)
+  (A C SymType "Symmetry")
+ )
+ (49 Atom
+  (A I Cell0Offset (0 1 1))
+  (A I Id 30)
+  (A C SymType "Symmetry")
+ )
+ (52 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I faceFlags (0 1 0))
+  (A I Id 27)
+  (A C SymType "Symmetry")
+ )
+ (53 Bond
+  (A O Atom1 52)
+  (A O Atom2 50)
+  (A C SymType "Symmetry")
+ )
+ (54 Bond
+  (A O Atom1 48)
+  (A O Atom2 51)
+  (A C SymType "Symmetry")
+ )
+ (48 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I faceFlags (0 1 0))
+  (A I Id 26)
+  (A C SymType "Symmetry")
+ )
+ (55 Bond
+  (A O Atom1 48)
+  (A O Atom2 50)
+  (A C SymType "Symmetry")
+ )
+ (56 Bond
+  (A O Atom1 57)
+  (A O Atom2 58)
+  (A C SymType "Symmetry")
+ )
+ (59 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 34)
+  (A C SymType "Symmetry")
+ )
+ (60 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 33)
+  (A C SymType "Symmetry")
+ )
+ (58 Atom
+  (A I Cell0Offset (1 1 0))
+  (A I Id 35)
+  (A C SymType "Symmetry")
+ )
+ (61 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 32)
+  (A C SymType "Symmetry")
+ )
+ (62 Bond
+  (A O Atom1 61)
+  (A O Atom2 59)
+  (A C SymType "Symmetry")
+ )
+ (63 Bond
+  (A O Atom1 57)
+  (A O Atom2 60)
+  (A C SymType "Symmetry")
+ )
+ (57 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 31)
+  (A C SymType "Symmetry")
+ )
+ (64 Bond
+  (A O Atom1 57)
+  (A O Atom2 59)
+  (A C SymType "Symmetry")
+ )
+ (65 Bond
+  (A O Atom1 66)
+  (A O Atom2 67)
+  (A C SymType "Symmetry")
+ )
+ (68 Atom
+  (A I Cell0Offset (1 0 1))
+  (A I faceFlags (0 1 0))
+  (A I Id 39)
+  (A C SymType "Symmetry")
+ )
+ (69 Atom
+  (A I Cell0Offset (1 0 1))
+  (A I faceFlags (0 1 0))
+  (A I Id 38)
+  (A C SymType "Symmetry")
+ )
+ (67 Atom
+  (A I Cell0Offset (1 0 1))
+  (A I Id 40)
+  (A C SymType "Symmetry")
+ )
+ (70 Atom
+  (A I Cell0Offset (1 0 1))
+  (A I faceFlags (0 1 0))
+  (A I Id 37)
+  (A C SymType "Symmetry")
+ )
+ (71 Bond
+  (A O Atom1 70)
+  (A O Atom2 68)
+  (A C SymType "Symmetry")
+ )
+ (72 Bond
+  (A O Atom1 66)
+  (A O Atom2 69)
+  (A C SymType "Symmetry")
+ )
+ (66 Atom
+  (A I Cell0Offset (1 0 1))
+  (A I faceFlags (0 1 0))
+  (A I Id 36)
+  (A C SymType "Symmetry")
+ )
+ (73 Bond
+  (A O Atom1 66)
+  (A O Atom2 68)
+  (A C SymType "Symmetry")
+ )
+ (74 Bond
+  (A O Atom1 75)
+  (A O Atom2 76)
+  (A C SymType "Symmetry")
+ )
+ (77 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 44)
+  (A C SymType "Symmetry")
+ )
+ (78 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 43)
+  (A C SymType "Symmetry")
+ )
+ (76 Atom
+  (A I Id 45)
+  (A C SymType "Symmetry")
+ )
+ (79 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 42)
+  (A C SymType "Symmetry")
+ )
+ (80 Bond
+  (A O Atom1 79)
+  (A O Atom2 77)
+  (A C SymType "Symmetry")
+ )
+ (81 Bond
+  (A O Atom1 75)
+  (A O Atom2 78)
+  (A C SymType "Symmetry")
+ )
+ (75 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 41)
+  (A C SymType "Symmetry")
+ )
+ (82 Bond
+  (A O Atom1 75)
+  (A O Atom2 77)
+  (A C SymType "Symmetry")
+ )
+ (83 Bond
+  (A O Atom1 84)
+  (A O Atom2 85)
+  (A C SymType "Symmetry")
+ )
+ (86 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 49)
+  (A C SymType "Symmetry")
+ )
+ (87 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 48)
+  (A C SymType "Symmetry")
+ )
+ (85 Atom
+  (A I Cell0Offset (1 0 1))
+  (A I Id 50)
+  (A C SymType "Symmetry")
+ )
+ (88 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 47)
+  (A C SymType "Symmetry")
+ )
+ (89 Bond
+  (A O Atom1 88)
+  (A O Atom2 86)
+  (A C SymType "Symmetry")
+ )
+ (90 Bond
+  (A O Atom1 84)
+  (A O Atom2 87)
+  (A C SymType "Symmetry")
+ )
+ (84 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 46)
+  (A C SymType "Symmetry")
+ )
+ (91 Bond
+  (A O Atom1 84)
+  (A O Atom2 86)
+  (A C SymType "Symmetry")
+ )
+ (92 Bond
+  (A O Atom1 93)
+  (A O Atom2 94)
+  (A C SymType "Symmetry")
+ )
+ (95 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 54)
+  (A C SymType "Symmetry")
+ )
+ (96 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 53)
+  (A C SymType "Symmetry")
+ )
+ (94 Atom
+  (A I Cell0Offset (0 1 1))
+  (A I Id 55)
+  (A C SymType "Symmetry")
+ )
+ (97 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 52)
+  (A C SymType "Symmetry")
+ )
+ (98 Bond
+  (A O Atom1 97)
+  (A O Atom2 95)
+  (A C SymType "Symmetry")
+ )
+ (99 Bond
+  (A O Atom1 93)
+  (A O Atom2 96)
+  (A C SymType "Symmetry")
+ )
+ (93 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 51)
+  (A C SymType "Symmetry")
+ )
+ (100 Bond
+  (A O Atom1 93)
+  (A O Atom2 95)
+  (A C SymType "Symmetry")
+ )
+ (101 Bond
+  (A O Atom1 102)
+  (A O Atom2 103)
+  (A C SymType "Symmetry")
+ )
+ (104 Atom
+  (A I Cell0Offset (1 1 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 59)
+  (A C SymType "Symmetry")
+ )
+ (105 Atom
+  (A I Cell0Offset (1 1 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 58)
+  (A C SymType "Symmetry")
+ )
+ (103 Atom
+  (A I Cell0Offset (1 1 0))
+  (A I Id 60)
+  (A C SymType "Symmetry")
+ )
+ (106 Atom
+  (A I Cell0Offset (1 1 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 57)
+  (A C SymType "Symmetry")
+ )
+ (107 Bond
+  (A O Atom1 106)
+  (A O Atom2 104)
+  (A C SymType "Symmetry")
+ )
+ (108 Bond
+  (A O Atom1 102)
+  (A O Atom2 105)
+  (A C SymType "Symmetry")
+ )
+ (102 Atom
+  (A I Cell0Offset (1 1 0))
+  (A I faceFlags (0 0 1))
+  (A I Id 56)
+  (A C SymType "Symmetry")
+ )
+ (109 Bond
+  (A O Atom1 102)
+  (A O Atom2 104)
+  (A C SymType "Symmetry")
+ )
+ (110 Bond
+  (A O Atom1 111)
+  (A O Atom2 112)
+  (A C SymType "Symmetry")
+ )
+ (113 Atom
+  (A I Id 64)
+  (A C SymType "Symmetry")
+ )
+ (114 Atom
+  (A I Id 63)
+  (A C SymType "Symmetry")
+ )
+ (112 Atom
+  (A I Id 65)
+  (A C SymType "Symmetry")
+ )
+ (115 Atom
+  (A I Id 62)
+  (A C SymType "Symmetry")
+ )
+ (116 Bond
+  (A O Atom1 115)
+  (A O Atom2 113)
+  (A C SymType "Symmetry")
+ )
+ (117 Bond
+  (A O Atom1 111)
+  (A O Atom2 114)
+  (A C SymType "Symmetry")
+ )
+ (111 Atom
+  (A I Id 61)
+  (A C SymType "Symmetry")
+ )
+ (118 Bond
+  (A O Atom1 111)
+  (A O Atom2 113)
+  (A C SymType "Symmetry")
+ )
+ (119 Bond
+  (A O Atom1 120)
+  (A O Atom2 121)
+  (A C SymType "Symmetry")
+ )
+ (122 Atom
+  (A I Id 69)
+  (A C SymType "Symmetry")
+ )
+ (123 Atom
+  (A I Id 68)
+  (A C SymType "Symmetry")
+ )
+ (121 Atom
+  (A I Id 70)
+  (A C SymType "Symmetry")
+ )
+ (124 Atom
+  (A I Id 67)
+  (A C SymType "Symmetry")
+ )
+ (125 Bond
+  (A O Atom1 124)
+  (A O Atom2 122)
+  (A C SymType "Symmetry")
+ )
+ (126 Bond
+  (A O Atom1 120)
+  (A O Atom2 123)
+  (A C SymType "Symmetry")
+ )
+ (120 Atom
+  (A I Id 66)
+  (A C SymType "Symmetry")
+ )
+ (127 Bond
+  (A O Atom1 120)
+  (A O Atom2 122)
+  (A C SymType "Symmetry")
+ )
+ (128 Bond
+  (A O Atom1 129)
+  (A O Atom2 130)
+  (A C SymType "Symmetry")
+ )
+ (131 Atom
+  (A I Id 74)
+  (A C SymType "Symmetry")
+ )
+ (132 Atom
+  (A I Id 73)
+  (A C SymType "Symmetry")
+ )
+ (130 Atom
+  (A I Id 75)
+  (A C SymType "Symmetry")
+ )
+ (133 Atom
+  (A I Id 72)
+  (A C SymType "Symmetry")
+ )
+ (134 Bond
+  (A O Atom1 133)
+  (A O Atom2 131)
+  (A C SymType "Symmetry")
+ )
+ (135 Bond
+  (A O Atom1 129)
+  (A O Atom2 132)
+  (A C SymType "Symmetry")
+ )
+ (129 Atom
+  (A I Id 71)
+  (A C SymType "Symmetry")
+ )
+ (136 Bond
+  (A O Atom1 129)
+  (A O Atom2 131)
+  (A C SymType "Symmetry")
+ )
+ (137 Bond
+  (A O Atom1 138)
+  (A O Atom2 139)
+  (A C SymType "Symmetry")
+ )
+ (140 Atom
+  (A I Id 79)
+  (A C SymType "Symmetry")
+ )
+ (141 Atom
+  (A I Id 78)
+  (A C SymType "Symmetry")
+ )
+ (139 Atom
+  (A I Id 80)
+  (A C SymType "Symmetry")
+ )
+ (142 Atom
+  (A I Id 77)
+  (A C SymType "Symmetry")
+ )
+ (143 Bond
+  (A O Atom1 142)
+  (A O Atom2 140)
+  (A C SymType "Symmetry")
+ )
+ (144 Bond
+  (A O Atom1 138)
+  (A O Atom2 141)
+  (A C SymType "Symmetry")
+ )
+ (138 Atom
+  (A I Id 76)
+  (A C SymType "Symmetry")
+ )
+ (145 Bond
+  (A O Atom1 138)
+  (A O Atom2 140)
+  (A C SymType "Symmetry")
+ )
+ (146 Bond
+  (A O Atom1 147)
+  (A O Atom2 148)
+  (A C SymType "Symmetry")
+ )
+ (149 Atom
+  (A I Id 84)
+  (A C SymType "Symmetry")
+ )
+ (150 Atom
+  (A I Id 83)
+  (A C SymType "Symmetry")
+ )
+ (148 Atom
+  (A I Id 85)
+  (A C SymType "Symmetry")
+ )
+ (151 Atom
+  (A I Id 82)
+  (A C SymType "Symmetry")
+ )
+ (152 Bond
+  (A O Atom1 151)
+  (A O Atom2 149)
+  (A C SymType "Symmetry")
+ )
+ (153 Bond
+  (A O Atom1 147)
+  (A O Atom2 150)
+  (A C SymType "Symmetry")
+ )
+ (147 Atom
+  (A I Id 81)
+  (A C SymType "Symmetry")
+ )
+ (154 Bond
+  (A O Atom1 147)
+  (A O Atom2 149)
+  (A C SymType "Symmetry")
+ )
+ (155 Bond
+  (A O Atom1 156)
+  (A O Atom2 157)
+  (A C SymType "Symmetry")
+ )
+ (158 Atom
+  (A I Id 89)
+  (A C SymType "Symmetry")
+ )
+ (159 Atom
+  (A I Id 88)
+  (A C SymType "Symmetry")
+ )
+ (157 Atom
+  (A I Id 90)
+  (A C SymType "Symmetry")
+ )
+ (160 Atom
+  (A I Id 87)
+  (A C SymType "Symmetry")
+ )
+ (161 Bond
+  (A O Atom1 160)
+  (A O Atom2 158)
+  (A C SymType "Symmetry")
+ )
+ (162 Bond
+  (A O Atom1 156)
+  (A O Atom2 159)
+  (A C SymType "Symmetry")
+ )
+ (156 Atom
+  (A I Id 86)
+  (A C SymType "Symmetry")
+ )
+ (163 Bond
+  (A O Atom1 156)
+  (A O Atom2 158)
+  (A C SymType "Symmetry")
+ )
+ (164 Bond
+  (A O Atom1 165)
+  (A O Atom2 166)
+  (A C SymType "Symmetry")
+ )
+ (167 Atom
+  (A I Id 94)
+  (A C SymType "Symmetry")
+ )
+ (168 Atom
+  (A I Id 93)
+  (A C SymType "Symmetry")
+ )
+ (166 Atom
+  (A I Id 95)
+  (A C SymType "Symmetry")
+ )
+ (169 Atom
+  (A I Id 92)
+  (A C SymType "Symmetry")
+ )
+ (170 Bond
+  (A O Atom1 169)
+  (A O Atom2 167)
+  (A C SymType "Symmetry")
+ )
+ (171 Bond
+  (A O Atom1 165)
+  (A O Atom2 168)
+  (A C SymType "Symmetry")
+ )
+ (165 Atom
+  (A I Id 91)
+  (A C SymType "Symmetry")
+ )
+ (172 Bond
+  (A O Atom1 165)
+  (A O Atom2 167)
+  (A C SymType "Symmetry")
+ )
+ (173 Bond
+  (A O Atom1 174)
+  (A O Atom2 175)
+  (A C SymType "Symmetry")
+ )
+ (176 Atom
+  (A I Id 99)
+  (A C SymType "Symmetry")
+ )
+ (177 Atom
+  (A I Id 98)
+  (A C SymType "Symmetry")
+ )
+ (175 Atom
+  (A I Id 100)
+  (A C SymType "Symmetry")
+ )
+ (178 Atom
+  (A I Id 97)
+  (A C SymType "Symmetry")
+ )
+ (179 Bond
+  (A O Atom1 178)
+  (A O Atom2 176)
+  (A C SymType "Symmetry")
+ )
+ (180 Bond
+  (A O Atom1 174)
+  (A O Atom2 177)
+  (A C SymType "Symmetry")
+ )
+ (174 Atom
+  (A I Id 96)
+  (A C SymType "Symmetry")
+ )
+ (181 Bond
+  (A O Atom1 174)
+  (A O Atom2 176)
+  (A C SymType "Symmetry")
+ )
+ (182 Bond
+  (A O Atom1 183)
+  (A O Atom2 184)
+  (A C SymType "Symmetry")
+ )
+ (185 Atom
+  (A I Id 104)
+  (A C SymType "Symmetry")
+ )
+ (186 Atom
+  (A I Id 103)
+  (A C SymType "Symmetry")
+ )
+ (184 Atom
+  (A I Id 105)
+  (A C SymType "Symmetry")
+ )
+ (187 Atom
+  (A I Id 102)
+  (A C SymType "Symmetry")
+ )
+ (188 Bond
+  (A O Atom1 187)
+  (A O Atom2 185)
+  (A C SymType "Symmetry")
+ )
+ (189 Bond
+  (A O Atom1 183)
+  (A O Atom2 186)
+  (A C SymType "Symmetry")
+ )
+ (183 Atom
+  (A I Id 101)
+  (A C SymType "Symmetry")
+ )
+ (190 Bond
+  (A O Atom1 183)
+  (A O Atom2 185)
+  (A C SymType "Symmetry")
+ )
+ (191 Bond
+  (A O Atom1 192)
+  (A O Atom2 193)
+  (A C SymType "Symmetry")
+ )
+ (194 Atom
+  (A I Id 109)
+  (A C SymType "Symmetry")
+ )
+ (195 Atom
+  (A I Id 108)
+  (A C SymType "Symmetry")
+ )
+ (193 Atom
+  (A I Id 110)
+  (A C SymType "Symmetry")
+ )
+ (196 Atom
+  (A I Id 107)
+  (A C SymType "Symmetry")
+ )
+ (197 Bond
+  (A O Atom1 196)
+  (A O Atom2 194)
+  (A C SymType "Symmetry")
+ )
+ (198 Bond
+  (A O Atom1 192)
+  (A O Atom2 195)
+  (A C SymType "Symmetry")
+ )
+ (192 Atom
+  (A I Id 106)
+  (A C SymType "Symmetry")
+ )
+ (199 Bond
+  (A O Atom1 192)
+  (A O Atom2 194)
+  (A C SymType "Symmetry")
+ )
+ (200 Bond
+  (A O Atom1 201)
+  (A O Atom2 202)
+  (A C SymType "Symmetry")
+ )
+ (203 Atom
+  (A I Id 114)
+  (A C SymType "Symmetry")
+ )
+ (204 Atom
+  (A I Id 113)
+  (A C SymType "Symmetry")
+ )
+ (202 Atom
+  (A I Id 115)
+  (A C SymType "Symmetry")
+ )
+ (205 Atom
+  (A I Id 112)
+  (A C SymType "Symmetry")
+ )
+ (206 Bond
+  (A O Atom1 205)
+  (A O Atom2 203)
+  (A C SymType "Symmetry")
+ )
+ (207 Bond
+  (A O Atom1 201)
+  (A O Atom2 204)
+  (A C SymType "Symmetry")
+ )
+ (201 Atom
+  (A I Id 111)
+  (A C SymType "Symmetry")
+ )
+ (208 Bond
+  (A O Atom1 201)
+  (A O Atom2 203)
+  (A C SymType "Symmetry")
+ )
+ (209 Atom
+  (A I Id 144)
+  (A C SymType "Symmetry")
+ )
+ (210 Atom
+  (A I Id 142)
+  (A C SymType "Symmetry")
+ )
+ (211 Atom
+  (A I Id 140)
+  (A C SymType "Symmetry")
+ )
+ (212 Atom
+  (A I Id 143)
+  (A C SymType "Symmetry")
+ )
+ (213 Atom
+  (A I Id 139)
+  (A C SymType "Symmetry")
+ )
+ (214 Atom
+  (A I Id 138)
+  (A C SymType "Symmetry")
+ )
+ (215 Atom
+  (A I Id 141)
+  (A C SymType "Symmetry")
+ )
+ (216 Bond
+  (A O Atom1 217)
+  (A O Atom2 218)
+  (A C SymType "Symmetry")
+ )
+ (218 Atom
+  (A I Id 120)
+  (A C SymType "Symmetry")
+ )
+ (217 Atom
+  (A I Id 116)
+  (A C SymType "Symmetry")
+ )
+ (219 Atom
+  (A I Id 117)
+  (A C SymType "Symmetry")
+ )
+ (220 Atom
+  (A I Id 118)
+  (A C SymType "Symmetry")
+ )
+ (221 Bond
+  (A O Atom1 217)
+  (A O Atom2 220)
+  (A C SymType "Symmetry")
+ )
+ (222 Atom
+  (A I Id 119)
+  (A C SymType "Symmetry")
+ )
+ (223 Bond
+  (A O Atom1 217)
+  (A O Atom2 222)
+  (A C SymType "Symmetry")
+ )
+ (224 Bond
+  (A O Atom1 219)
+  (A O Atom2 222)
+  (A C SymType "Symmetry")
+ )
+ (225 Atom
+  (A I Cell0Offset (1 1 1))
+  (A I Id 121)
+  (A C SymType "Symmetry")
+ )
+ (226 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 122)
+  (A C SymType "Symmetry")
+ )
+ (227 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 123)
+  (A C SymType "Symmetry")
+ )
+ (228 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 124)
+  (A C SymType "Symmetry")
+ )
+ (229 Atom
+  (A I Cell0Offset (1 1 1))
+  (A I Id 125)
+  (A C SymType "Symmetry")
+ )
+ (230 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 126)
+  (A C SymType "Symmetry")
+ )
+ (231 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 127)
+  (A C SymType "Symmetry")
+ )
+ (232 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 128)
+  (A C SymType "Symmetry")
+ )
+ (233 Atom
+  (A I Cell0Offset (1 1 1))
+  (A I Id 129)
+  (A C SymType "Symmetry")
+ )
+ (234 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 130)
+  (A C SymType "Symmetry")
+ )
+ (235 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 131)
+  (A C SymType "Symmetry")
+ )
+ (236 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 132)
+  (A C SymType "Symmetry")
+ )
+ (237 Atom
+  (A I Id 133)
+  (A C SymType "Symmetry")
+ )
+ (238 Atom
+  (A I Id 134)
+  (A C SymType "Symmetry")
+ )
+ (239 Atom
+  (A I Id 135)
+  (A C SymType "Symmetry")
+ )
+ (240 Atom
+  (A I Id 136)
+  (A C SymType "Symmetry")
+ )
+ (241 Atom
+  (A I Id 137)
+  (A C SymType "Symmetry")
+ )
+ (242 Bond
+  (A O Atom1 243)
+  (A O Atom2 244)
+  (A C SymType "Symmetry")
+ )
+ (245 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 148)
+  (A C SymType "Symmetry")
+ )
+ (246 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 147)
+  (A C SymType "Symmetry")
+ )
+ (244 Atom
+  (A I Id 149)
+  (A C SymType "Symmetry")
+ )
+ (247 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 146)
+  (A C SymType "Symmetry")
+ )
+ (248 Bond
+  (A O Atom1 247)
+  (A O Atom2 245)
+  (A C SymType "Symmetry")
+ )
+ (249 Bond
+  (A O Atom1 243)
+  (A O Atom2 246)
+  (A C SymType "Symmetry")
+ )
+ (243 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 145)
+  (A C SymType "Symmetry")
+ )
+ (250 Bond
+  (A O Atom1 243)
+  (A O Atom2 245)
+  (A C SymType "Symmetry")
+ )
+ (251 Bond
+  (A O Atom1 252)
+  (A O Atom2 253)
+  (A C SymType "Symmetry")
+ )
+ (254 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 153)
+  (A C SymType "Symmetry")
+ )
+ (255 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 152)
+  (A C SymType "Symmetry")
+ )
+ (253 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 154)
+  (A C SymType "Symmetry")
+ )
+ (256 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 151)
+  (A C SymType "Symmetry")
+ )
+ (257 Bond
+  (A O Atom1 256)
+  (A O Atom2 254)
+  (A C SymType "Symmetry")
+ )
+ (258 Bond
+  (A O Atom1 252)
+  (A O Atom2 255)
+  (A C SymType "Symmetry")
+ )
+ (252 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 150)
+  (A C SymType "Symmetry")
+ )
+ (259 Bond
+  (A O Atom1 252)
+  (A O Atom2 254)
+  (A C SymType "Symmetry")
+ )
+ (260 Bond
+  (A O Atom1 261)
+  (A O Atom2 262)
+  (A C SymType "Symmetry")
+ )
+ (263 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 158)
+  (A C SymType "Symmetry")
+ )
+ (264 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 157)
+  (A C SymType "Symmetry")
+ )
+ (262 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 159)
+  (A C SymType "Symmetry")
+ )
+ (265 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 156)
+  (A C SymType "Symmetry")
+ )
+ (266 Bond
+  (A O Atom1 265)
+  (A O Atom2 263)
+  (A C SymType "Symmetry")
+ )
+ (267 Bond
+  (A O Atom1 261)
+  (A O Atom2 264)
+  (A C SymType "Symmetry")
+ )
+ (261 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 155)
+  (A C SymType "Symmetry")
+ )
+ (268 Bond
+  (A O Atom1 261)
+  (A O Atom2 263)
+  (A C SymType "Symmetry")
+ )
+ (269 Bond
+  (A O Atom1 270)
+  (A O Atom2 271)
+  (A C SymType "Symmetry")
+ )
+ (272 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 163)
+  (A C SymType "Symmetry")
+ )
+ (273 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 162)
+  (A C SymType "Symmetry")
+ )
+ (271 Atom
+  (A I Id 164)
+  (A C SymType "Symmetry")
+ )
+ (274 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 161)
+  (A C SymType "Symmetry")
+ )
+ (275 Bond
+  (A O Atom1 274)
+  (A O Atom2 272)
+  (A C SymType "Symmetry")
+ )
+ (276 Bond
+  (A O Atom1 270)
+  (A O Atom2 273)
+  (A C SymType "Symmetry")
+ )
+ (270 Atom
+  (A I faceFlags (1 0 0))
+  (A I Id 160)
+  (A C SymType "Symmetry")
+ )
+ (277 Bond
+  (A O Atom1 270)
+  (A O Atom2 272)
+  (A C SymType "Symmetry")
+ )
+ (278 Bond
+  (A O Atom1 279)
+  (A O Atom2 280)
+  (A C SymType "Symmetry")
+ )
+ (281 Atom
+  (A I Id 168)
+  (A C SymType "Symmetry")
+ )
+ (282 Atom
+  (A I Id 167)
+  (A C SymType "Symmetry")
+ )
+ (280 Atom
+  (A I Id 169)
+  (A C SymType "Symmetry")
+ )
+ (283 Atom
+  (A I Id 166)
+  (A C SymType "Symmetry")
+ )
+ (284 Bond
+  (A O Atom1 283)
+  (A O Atom2 281)
+  (A C SymType "Symmetry")
+ )
+ (285 Bond
+  (A O Atom1 279)
+  (A O Atom2 282)
+  (A C SymType "Symmetry")
+ )
+ (279 Atom
+  (A I Id 165)
+  (A C SymType "Symmetry")
+ )
+ (286 Bond
+  (A O Atom1 279)
+  (A O Atom2 281)
+  (A C SymType "Symmetry")
+ )
+ (287 Bond
+  (A O Atom1 288)
+  (A O Atom2 289)
+  (A C SymType "Symmetry")
+ )
+ (290 Atom
+  (A I Id 173)
+  (A C SymType "Symmetry")
+ )
+ (291 Atom
+  (A I Id 172)
+  (A C SymType "Symmetry")
+ )
+ (289 Atom
+  (A I Id 174)
+  (A C SymType "Symmetry")
+ )
+ (292 Atom
+  (A I Id 171)
+  (A C SymType "Symmetry")
+ )
+ (293 Bond
+  (A O Atom1 292)
+  (A O Atom2 290)
+  (A C SymType "Symmetry")
+ )
+ (294 Bond
+  (A O Atom1 288)
+  (A O Atom2 291)
+  (A C SymType "Symmetry")
+ )
+ (288 Atom
+  (A I Id 170)
+  (A C SymType "Symmetry")
+ )
+ (295 Bond
+  (A O Atom1 288)
+  (A O Atom2 290)
+  (A C SymType "Symmetry")
+ )
+ (296 Bond
+  (A O Atom1 297)
+  (A O Atom2 298)
+  (A C SymType "Symmetry")
+ )
+ (299 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 178)
+  (A C SymType "Symmetry")
+ )
+ (300 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 177)
+  (A C SymType "Symmetry")
+ )
+ (298 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 179)
+  (A C SymType "Symmetry")
+ )
+ (301 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 176)
+  (A C SymType "Symmetry")
+ )
+ (302 Bond
+  (A O Atom1 301)
+  (A O Atom2 299)
+  (A C SymType "Symmetry")
+ )
+ (303 Bond
+  (A O Atom1 297)
+  (A O Atom2 300)
+  (A C SymType "Symmetry")
+ )
+ (297 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 175)
+  (A C SymType "Symmetry")
+ )
+ (304 Bond
+  (A O Atom1 297)
+  (A O Atom2 299)
+  (A C SymType "Symmetry")
+ )
+ (305 Bond
+  (A O Atom1 306)
+  (A O Atom2 307)
+  (A C SymType "Symmetry")
+ )
+ (308 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 183)
+  (A C SymType "Symmetry")
+ )
+ (309 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 182)
+  (A C SymType "Symmetry")
+ )
+ (307 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 184)
+  (A C SymType "Symmetry")
+ )
+ (310 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 181)
+  (A C SymType "Symmetry")
+ )
+ (311 Bond
+  (A O Atom1 310)
+  (A O Atom2 308)
+  (A C SymType "Symmetry")
+ )
+ (312 Bond
+  (A O Atom1 306)
+  (A O Atom2 309)
+  (A C SymType "Symmetry")
+ )
+ (306 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 180)
+  (A C SymType "Symmetry")
+ )
+ (313 Bond
+  (A O Atom1 306)
+  (A O Atom2 308)
+  (A C SymType "Symmetry")
+ )
+ (314 Bond
+  (A O Atom1 315)
+  (A O Atom2 316)
+  (A C SymType "Symmetry")
+ )
+ (317 Atom
+  (A I Id 188)
+  (A C SymType "Symmetry")
+ )
+ (318 Atom
+  (A I Id 187)
+  (A C SymType "Symmetry")
+ )
+ (316 Atom
+  (A I Id 189)
+  (A C SymType "Symmetry")
+ )
+ (319 Atom
+  (A I Id 186)
+  (A C SymType "Symmetry")
+ )
+ (320 Bond
+  (A O Atom1 319)
+  (A O Atom2 317)
+  (A C SymType "Symmetry")
+ )
+ (321 Bond
+  (A O Atom1 315)
+  (A O Atom2 318)
+  (A C SymType "Symmetry")
+ )
+ (315 Atom
+  (A I Id 185)
+  (A C SymType "Symmetry")
+ )
+ (322 Bond
+  (A O Atom1 315)
+  (A O Atom2 317)
+  (A C SymType "Symmetry")
+ )
+ (323 Bond
+  (A O Atom1 324)
+  (A O Atom2 325)
+  (A C SymType "Symmetry")
+ )
+ (326 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 193)
+  (A C SymType "Symmetry")
+ )
+ (327 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 192)
+  (A C SymType "Symmetry")
+ )
+ (325 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 194)
+  (A C SymType "Symmetry")
+ )
+ (328 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 191)
+  (A C SymType "Symmetry")
+ )
+ (329 Bond
+  (A O Atom1 328)
+  (A O Atom2 326)
+  (A C SymType "Symmetry")
+ )
+ (330 Bond
+  (A O Atom1 324)
+  (A O Atom2 327)
+  (A C SymType "Symmetry")
+ )
+ (324 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 190)
+  (A C SymType "Symmetry")
+ )
+ (331 Bond
+  (A O Atom1 324)
+  (A O Atom2 326)
+  (A C SymType "Symmetry")
+ )
+ (332 Bond
+  (A O Atom1 333)
+  (A O Atom2 334)
+  (A C SymType "Symmetry")
+ )
+ (335 Atom
+  (A I Id 198)
+  (A C SymType "Symmetry")
+ )
+ (336 Atom
+  (A I Id 197)
+  (A C SymType "Symmetry")
+ )
+ (334 Atom
+  (A I Id 199)
+  (A C SymType "Symmetry")
+ )
+ (337 Atom
+  (A I Id 196)
+  (A C SymType "Symmetry")
+ )
+ (338 Bond
+  (A O Atom1 337)
+  (A O Atom2 335)
+  (A C SymType "Symmetry")
+ )
+ (339 Bond
+  (A O Atom1 333)
+  (A O Atom2 336)
+  (A C SymType "Symmetry")
+ )
+ (333 Atom
+  (A I Id 195)
+  (A C SymType "Symmetry")
+ )
+ (340 Bond
+  (A O Atom1 333)
+  (A O Atom2 335)
+  (A C SymType "Symmetry")
+ )
+ (341 Bond
+  (A O Atom1 342)
+  (A O Atom2 343)
+  (A C SymType "Symmetry")
+ )
+ (344 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 203)
+  (A C SymType "Symmetry")
+ )
+ (345 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 202)
+  (A C SymType "Symmetry")
+ )
+ (343 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 204)
+  (A C SymType "Symmetry")
+ )
+ (346 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 201)
+  (A C SymType "Symmetry")
+ )
+ (347 Bond
+  (A O Atom1 346)
+  (A O Atom2 344)
+  (A C SymType "Symmetry")
+ )
+ (348 Bond
+  (A O Atom1 342)
+  (A O Atom2 345)
+  (A C SymType "Symmetry")
+ )
+ (342 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 200)
+  (A C SymType "Symmetry")
+ )
+ (349 Bond
+  (A O Atom1 342)
+  (A O Atom2 344)
+  (A C SymType "Symmetry")
+ )
+ (350 Bond
+  (A O Atom1 351)
+  (A O Atom2 352)
+  (A C SymType "Symmetry")
+ )
+ (353 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 208)
+  (A C SymType "Symmetry")
+ )
+ (354 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 207)
+  (A C SymType "Symmetry")
+ )
+ (352 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 209)
+  (A C SymType "Symmetry")
+ )
+ (355 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 206)
+  (A C SymType "Symmetry")
+ )
+ (356 Bond
+  (A O Atom1 355)
+  (A O Atom2 353)
+  (A C SymType "Symmetry")
+ )
+ (357 Bond
+  (A O Atom1 351)
+  (A O Atom2 354)
+  (A C SymType "Symmetry")
+ )
+ (351 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 205)
+  (A C SymType "Symmetry")
+ )
+ (358 Bond
+  (A O Atom1 351)
+  (A O Atom2 353)
+  (A C SymType "Symmetry")
+ )
+ (359 Bond
+  (A O Atom1 360)
+  (A O Atom2 361)
+  (A C SymType "Symmetry")
+ )
+ (362 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 213)
+  (A C SymType "Symmetry")
+ )
+ (363 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 212)
+  (A C SymType "Symmetry")
+ )
+ (361 Atom
+  (A I Id 214)
+  (A C SymType "Symmetry")
+ )
+ (364 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 211)
+  (A C SymType "Symmetry")
+ )
+ (365 Bond
+  (A O Atom1 364)
+  (A O Atom2 362)
+  (A C SymType "Symmetry")
+ )
+ (366 Bond
+  (A O Atom1 360)
+  (A O Atom2 363)
+  (A C SymType "Symmetry")
+ )
+ (360 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 210)
+  (A C SymType "Symmetry")
+ )
+ (367 Bond
+  (A O Atom1 360)
+  (A O Atom2 362)
+  (A C SymType "Symmetry")
+ )
+ (368 Bond
+  (A O Atom1 369)
+  (A O Atom2 370)
+  (A C SymType "Symmetry")
+ )
+ (371 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 1 0))
+  (A I Id 218)
+  (A C SymType "Symmetry")
+ )
+ (372 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 1 0))
+  (A I Id 217)
+  (A C SymType "Symmetry")
+ )
+ (370 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 219)
+  (A C SymType "Symmetry")
+ )
+ (373 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 1 0))
+  (A I Id 216)
+  (A C SymType "Symmetry")
+ )
+ (374 Bond
+  (A O Atom1 373)
+  (A O Atom2 371)
+  (A C SymType "Symmetry")
+ )
+ (375 Bond
+  (A O Atom1 369)
+  (A O Atom2 372)
+  (A C SymType "Symmetry")
+ )
+ (369 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 1 0))
+  (A I Id 215)
+  (A C SymType "Symmetry")
+ )
+ (376 Bond
+  (A O Atom1 369)
+  (A O Atom2 371)
+  (A C SymType "Symmetry")
+ )
+ (377 Bond
+  (A O Atom1 378)
+  (A O Atom2 379)
+  (A C SymType "Symmetry")
+ )
+ (380 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 1 0))
+  (A I Id 223)
+  (A C SymType "Symmetry")
+ )
+ (381 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 1 0))
+  (A I Id 222)
+  (A C SymType "Symmetry")
+ )
+ (379 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 224)
+  (A C SymType "Symmetry")
+ )
+ (382 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 1 0))
+  (A I Id 221)
+  (A C SymType "Symmetry")
+ )
+ (383 Bond
+  (A O Atom1 382)
+  (A O Atom2 380)
+  (A C SymType "Symmetry")
+ )
+ (384 Bond
+  (A O Atom1 378)
+  (A O Atom2 381)
+  (A C SymType "Symmetry")
+ )
+ (378 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 1 0))
+  (A I Id 220)
+  (A C SymType "Symmetry")
+ )
+ (385 Bond
+  (A O Atom1 378)
+  (A O Atom2 380)
+  (A C SymType "Symmetry")
+ )
+ (386 Bond
+  (A O Atom1 387)
+  (A O Atom2 388)
+  (A C SymType "Symmetry")
+ )
+ (389 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 228)
+  (A C SymType "Symmetry")
+ )
+ (390 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 227)
+  (A C SymType "Symmetry")
+ )
+ (388 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 229)
+  (A C SymType "Symmetry")
+ )
+ (391 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 226)
+  (A C SymType "Symmetry")
+ )
+ (392 Bond
+  (A O Atom1 391)
+  (A O Atom2 389)
+  (A C SymType "Symmetry")
+ )
+ (393 Bond
+  (A O Atom1 387)
+  (A O Atom2 390)
+  (A C SymType "Symmetry")
+ )
+ (387 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 225)
+  (A C SymType "Symmetry")
+ )
+ (394 Bond
+  (A O Atom1 387)
+  (A O Atom2 389)
+  (A C SymType "Symmetry")
+ )
+ (395 Bond
+  (A O Atom1 396)
+  (A O Atom2 397)
+  (A C SymType "Symmetry")
+ )
+ (398 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 233)
+  (A C SymType "Symmetry")
+ )
+ (399 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 232)
+  (A C SymType "Symmetry")
+ )
+ (397 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 234)
+  (A C SymType "Symmetry")
+ )
+ (400 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 231)
+  (A C SymType "Symmetry")
+ )
+ (401 Bond
+  (A O Atom1 400)
+  (A O Atom2 398)
+  (A C SymType "Symmetry")
+ )
+ (402 Bond
+  (A O Atom1 396)
+  (A O Atom2 399)
+  (A C SymType "Symmetry")
+ )
+ (396 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 230)
+  (A C SymType "Symmetry")
+ )
+ (403 Bond
+  (A O Atom1 396)
+  (A O Atom2 398)
+  (A C SymType "Symmetry")
+ )
+ (404 Bond
+  (A O Atom1 405)
+  (A O Atom2 406)
+  (A C SymType "Symmetry")
+ )
+ (407 Atom
+  (A I Id 238)
+  (A C SymType "Symmetry")
+ )
+ (408 Atom
+  (A I Id 237)
+  (A C SymType "Symmetry")
+ )
+ (406 Atom
+  (A I Id 239)
+  (A C SymType "Symmetry")
+ )
+ (409 Atom
+  (A I Id 236)
+  (A C SymType "Symmetry")
+ )
+ (410 Bond
+  (A O Atom1 409)
+  (A O Atom2 407)
+  (A C SymType "Symmetry")
+ )
+ (411 Bond
+  (A O Atom1 405)
+  (A O Atom2 408)
+  (A C SymType "Symmetry")
+ )
+ (405 Atom
+  (A I Id 235)
+  (A C SymType "Symmetry")
+ )
+ (412 Bond
+  (A O Atom1 405)
+  (A O Atom2 407)
+  (A C SymType "Symmetry")
+ )
+ (413 Bond
+  (A O Atom1 414)
+  (A O Atom2 415)
+  (A C SymType "Symmetry")
+ )
+ (416 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 243)
+  (A C SymType "Symmetry")
+ )
+ (417 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 242)
+  (A C SymType "Symmetry")
+ )
+ (415 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 244)
+  (A C SymType "Symmetry")
+ )
+ (418 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 241)
+  (A C SymType "Symmetry")
+ )
+ (419 Bond
+  (A O Atom1 418)
+  (A O Atom2 416)
+  (A C SymType "Symmetry")
+ )
+ (420 Bond
+  (A O Atom1 414)
+  (A O Atom2 417)
+  (A C SymType "Symmetry")
+ )
+ (414 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 240)
+  (A C SymType "Symmetry")
+ )
+ (421 Bond
+  (A O Atom1 414)
+  (A O Atom2 416)
+  (A C SymType "Symmetry")
+ )
+ (422 Bond
+  (A O Atom1 423)
+  (A O Atom2 424)
+  (A C SymType "Symmetry")
+ )
+ (425 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 248)
+  (A C SymType "Symmetry")
+ )
+ (426 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 247)
+  (A C SymType "Symmetry")
+ )
+ (424 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 249)
+  (A C SymType "Symmetry")
+ )
+ (427 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 246)
+  (A C SymType "Symmetry")
+ )
+ (428 Bond
+  (A O Atom1 427)
+  (A O Atom2 425)
+  (A C SymType "Symmetry")
+ )
+ (429 Bond
+  (A O Atom1 423)
+  (A O Atom2 426)
+  (A C SymType "Symmetry")
+ )
+ (423 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 245)
+  (A C SymType "Symmetry")
+ )
+ (430 Bond
+  (A O Atom1 423)
+  (A O Atom2 425)
+  (A C SymType "Symmetry")
+ )
+ (431 Bond
+  (A O Atom1 432)
+  (A O Atom2 433)
+  (A C SymType "Symmetry")
+ )
+ (434 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 253)
+  (A C SymType "Symmetry")
+ )
+ (435 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 252)
+  (A C SymType "Symmetry")
+ )
+ (433 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 254)
+  (A C SymType "Symmetry")
+ )
+ (436 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 251)
+  (A C SymType "Symmetry")
+ )
+ (437 Bond
+  (A O Atom1 436)
+  (A O Atom2 434)
+  (A C SymType "Symmetry")
+ )
+ (438 Bond
+  (A O Atom1 432)
+  (A O Atom2 435)
+  (A C SymType "Symmetry")
+ )
+ (432 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 250)
+  (A C SymType "Symmetry")
+ )
+ (439 Bond
+  (A O Atom1 432)
+  (A O Atom2 434)
+  (A C SymType "Symmetry")
+ )
+ (440 Bond
+  (A O Atom1 441)
+  (A O Atom2 442)
+  (A C SymType "Symmetry")
+ )
+ (443 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 258)
+  (A C SymType "Symmetry")
+ )
+ (444 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 257)
+  (A C SymType "Symmetry")
+ )
+ (442 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 259)
+  (A C SymType "Symmetry")
+ )
+ (445 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 256)
+  (A C SymType "Symmetry")
+ )
+ (446 Bond
+  (A O Atom1 445)
+  (A O Atom2 443)
+  (A C SymType "Symmetry")
+ )
+ (447 Bond
+  (A O Atom1 441)
+  (A O Atom2 444)
+  (A C SymType "Symmetry")
+ )
+ (441 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 255)
+  (A C SymType "Symmetry")
+ )
+ (448 Bond
+  (A O Atom1 441)
+  (A O Atom2 443)
+  (A C SymType "Symmetry")
+ )
+ (449 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 288)
+  (A C SymType "Symmetry")
+ )
+ (450 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 286)
+  (A C SymType "Symmetry")
+ )
+ (451 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 284)
+  (A C SymType "Symmetry")
+ )
+ (452 Atom
+  (A I Id 287)
+  (A C SymType "Symmetry")
+ )
+ (453 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 283)
+  (A C SymType "Symmetry")
+ )
+ (454 Atom
+  (A I Id 282)
+  (A C SymType "Symmetry")
+ )
+ (455 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 285)
+  (A C SymType "Symmetry")
+ )
+ (456 Bond
+  (A O Atom1 457)
+  (A O Atom2 458)
+  (A C SymType "Symmetry")
+ )
+ (458 Atom
+  (A I Id 264)
+  (A C SymType "Symmetry")
+ )
+ (457 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 260)
+  (A C SymType "Symmetry")
+ )
+ (459 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 261)
+  (A C SymType "Symmetry")
+ )
+ (460 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 262)
+  (A C SymType "Symmetry")
+ )
+ (461 Bond
+  (A O Atom1 457)
+  (A O Atom2 460)
+  (A C SymType "Symmetry")
+ )
+ (462 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 263)
+  (A C SymType "Symmetry")
+ )
+ (463 Bond
+  (A O Atom1 457)
+  (A O Atom2 462)
+  (A C SymType "Symmetry")
+ )
+ (464 Bond
+  (A O Atom1 459)
+  (A O Atom2 462)
+  (A C SymType "Symmetry")
+ )
+ (465 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 265)
+  (A C SymType "Symmetry")
+ )
+ (466 Atom
+  (A I Id 266)
+  (A C SymType "Symmetry")
+ )
+ (467 Atom
+  (A I Id 267)
+  (A C SymType "Symmetry")
+ )
+ (468 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 268)
+  (A C SymType "Symmetry")
+ )
+ (469 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 269)
+  (A C SymType "Symmetry")
+ )
+ (470 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 270)
+  (A C SymType "Symmetry")
+ )
+ (471 Atom
+  (A I Id 271)
+  (A C SymType "Symmetry")
+ )
+ (472 Atom
+  (A I Id 272)
+  (A C SymType "Symmetry")
+ )
+ (473 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 273)
+  (A C SymType "Symmetry")
+ )
+ (474 Atom
+  (A I Id 274)
+  (A C SymType "Symmetry")
+ )
+ (475 Atom
+  (A I Cell0Offset (1 0 0))
+  (A I Id 275)
+  (A C SymType "Symmetry")
+ )
+ (476 Atom
+  (A I Id 276)
+  (A C SymType "Symmetry")
+ )
+ (477 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 277)
+  (A C SymType "Symmetry")
+ )
+ (478 Atom
+  (A I Cell0Offset (0 -1 -1))
+  (A I Id 278)
+  (A C SymType "Symmetry")
+ )
+ (479 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 279)
+  (A C SymType "Symmetry")
+ )
+ (480 Atom
+  (A I Id 280)
+  (A C SymType "Symmetry")
+ )
+ (481 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 281)
+  (A C SymType "Symmetry")
+ )
+ (482 Bond
+  (A O Atom1 483)
+  (A O Atom2 484)
+  (A C SymType "Symmetry")
+ )
+ (485 Atom
+  (A I Id 292)
+  (A C SymType "Symmetry")
+ )
+ (486 Atom
+  (A I Id 291)
+  (A C SymType "Symmetry")
+ )
+ (484 Atom
+  (A I Id 293)
+  (A C SymType "Symmetry")
+ )
+ (487 Atom
+  (A I Id 290)
+  (A C SymType "Symmetry")
+ )
+ (488 Bond
+  (A O Atom1 487)
+  (A O Atom2 485)
+  (A C SymType "Symmetry")
+ )
+ (489 Bond
+  (A O Atom1 483)
+  (A O Atom2 486)
+  (A C SymType "Symmetry")
+ )
+ (483 Atom
+  (A I Id 289)
+  (A C SymType "Symmetry")
+ )
+ (490 Bond
+  (A O Atom1 483)
+  (A O Atom2 485)
+  (A C SymType "Symmetry")
+ )
+ (491 Bond
+  (A O Atom1 492)
+  (A O Atom2 493)
+  (A C SymType "Symmetry")
+ )
+ (494 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 297)
+  (A C SymType "Symmetry")
+ )
+ (495 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 296)
+  (A C SymType "Symmetry")
+ )
+ (493 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 298)
+  (A C SymType "Symmetry")
+ )
+ (496 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 295)
+  (A C SymType "Symmetry")
+ )
+ (497 Bond
+  (A O Atom1 496)
+  (A O Atom2 494)
+  (A C SymType "Symmetry")
+ )
+ (498 Bond
+  (A O Atom1 492)
+  (A O Atom2 495)
+  (A C SymType "Symmetry")
+ )
+ (492 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 294)
+  (A C SymType "Symmetry")
+ )
+ (499 Bond
+  (A O Atom1 492)
+  (A O Atom2 494)
+  (A C SymType "Symmetry")
+ )
+ (500 Bond
+  (A O Atom1 501)
+  (A O Atom2 502)
+  (A C SymType "Symmetry")
+ )
+ (503 Atom
+  (A I Id 302)
+  (A C SymType "Symmetry")
+ )
+ (504 Atom
+  (A I Id 301)
+  (A C SymType "Symmetry")
+ )
+ (502 Atom
+  (A I Id 303)
+  (A C SymType "Symmetry")
+ )
+ (505 Atom
+  (A I Id 300)
+  (A C SymType "Symmetry")
+ )
+ (506 Bond
+  (A O Atom1 505)
+  (A O Atom2 503)
+  (A C SymType "Symmetry")
+ )
+ (507 Bond
+  (A O Atom1 501)
+  (A O Atom2 504)
+  (A C SymType "Symmetry")
+ )
+ (501 Atom
+  (A I Id 299)
+  (A C SymType "Symmetry")
+ )
+ (508 Bond
+  (A O Atom1 501)
+  (A O Atom2 503)
+  (A C SymType "Symmetry")
+ )
+ (509 Bond
+  (A O Atom1 510)
+  (A O Atom2 511)
+  (A C SymType "Symmetry")
+ )
+ (512 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 307)
+  (A C SymType "Symmetry")
+ )
+ (513 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 306)
+  (A C SymType "Symmetry")
+ )
+ (511 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 308)
+  (A C SymType "Symmetry")
+ )
+ (514 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 305)
+  (A C SymType "Symmetry")
+ )
+ (515 Bond
+  (A O Atom1 514)
+  (A O Atom2 512)
+  (A C SymType "Symmetry")
+ )
+ (516 Bond
+  (A O Atom1 510)
+  (A O Atom2 513)
+  (A C SymType "Symmetry")
+ )
+ (510 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 304)
+  (A C SymType "Symmetry")
+ )
+ (517 Bond
+  (A O Atom1 510)
+  (A O Atom2 512)
+  (A C SymType "Symmetry")
+ )
+ (518 Bond
+  (A O Atom1 519)
+  (A O Atom2 520)
+  (A C SymType "Symmetry")
+ )
+ (521 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 312)
+  (A C SymType "Symmetry")
+ )
+ (522 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 311)
+  (A C SymType "Symmetry")
+ )
+ (520 Atom
+  (A I Id 313)
+  (A C SymType "Symmetry")
+ )
+ (523 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 310)
+  (A C SymType "Symmetry")
+ )
+ (524 Bond
+  (A O Atom1 523)
+  (A O Atom2 521)
+  (A C SymType "Symmetry")
+ )
+ (525 Bond
+  (A O Atom1 519)
+  (A O Atom2 522)
+  (A C SymType "Symmetry")
+ )
+ (519 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 309)
+  (A C SymType "Symmetry")
+ )
+ (526 Bond
+  (A O Atom1 519)
+  (A O Atom2 521)
+  (A C SymType "Symmetry")
+ )
+ (527 Bond
+  (A O Atom1 528)
+  (A O Atom2 529)
+  (A C SymType "Symmetry")
+ )
+ (530 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 317)
+  (A C SymType "Symmetry")
+ )
+ (531 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 316)
+  (A C SymType "Symmetry")
+ )
+ (529 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 318)
+  (A C SymType "Symmetry")
+ )
+ (532 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 315)
+  (A C SymType "Symmetry")
+ )
+ (533 Bond
+  (A O Atom1 532)
+  (A O Atom2 530)
+  (A C SymType "Symmetry")
+ )
+ (534 Bond
+  (A O Atom1 528)
+  (A O Atom2 531)
+  (A C SymType "Symmetry")
+ )
+ (528 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 314)
+  (A C SymType "Symmetry")
+ )
+ (535 Bond
+  (A O Atom1 528)
+  (A O Atom2 530)
+  (A C SymType "Symmetry")
+ )
+ (536 Bond
+  (A O Atom1 537)
+  (A O Atom2 538)
+  (A C SymType "Symmetry")
+ )
+ (539 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 322)
+  (A C SymType "Symmetry")
+ )
+ (540 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 321)
+  (A C SymType "Symmetry")
+ )
+ (538 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 323)
+  (A C SymType "Symmetry")
+ )
+ (541 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 320)
+  (A C SymType "Symmetry")
+ )
+ (542 Bond
+  (A O Atom1 541)
+  (A O Atom2 539)
+  (A C SymType "Symmetry")
+ )
+ (543 Bond
+  (A O Atom1 537)
+  (A O Atom2 540)
+  (A C SymType "Symmetry")
+ )
+ (537 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 319)
+  (A C SymType "Symmetry")
+ )
+ (544 Bond
+  (A O Atom1 537)
+  (A O Atom2 539)
+  (A C SymType "Symmetry")
+ )
+ (545 Bond
+  (A O Atom1 546)
+  (A O Atom2 547)
+  (A C SymType "Symmetry")
+ )
+ (548 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 327)
+  (A C SymType "Symmetry")
+ )
+ (549 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 326)
+  (A C SymType "Symmetry")
+ )
+ (547 Atom
+  (A I Id 328)
+  (A C SymType "Symmetry")
+ )
+ (550 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 325)
+  (A C SymType "Symmetry")
+ )
+ (551 Bond
+  (A O Atom1 550)
+  (A O Atom2 548)
+  (A C SymType "Symmetry")
+ )
+ (552 Bond
+  (A O Atom1 546)
+  (A O Atom2 549)
+  (A C SymType "Symmetry")
+ )
+ (546 Atom
+  (A I faceFlags (0 1 0))
+  (A I Id 324)
+  (A C SymType "Symmetry")
+ )
+ (553 Bond
+  (A O Atom1 546)
+  (A O Atom2 548)
+  (A C SymType "Symmetry")
+ )
+ (554 Bond
+  (A O Atom1 555)
+  (A O Atom2 556)
+  (A C SymType "Symmetry")
+ )
+ (557 Atom
+  (A I Id 332)
+  (A C SymType "Symmetry")
+ )
+ (558 Atom
+  (A I Id 331)
+  (A C SymType "Symmetry")
+ )
+ (556 Atom
+  (A I Id 333)
+  (A C SymType "Symmetry")
+ )
+ (559 Atom
+  (A I Id 330)
+  (A C SymType "Symmetry")
+ )
+ (560 Bond
+  (A O Atom1 559)
+  (A O Atom2 557)
+  (A C SymType "Symmetry")
+ )
+ (561 Bond
+  (A O Atom1 555)
+  (A O Atom2 558)
+  (A C SymType "Symmetry")
+ )
+ (555 Atom
+  (A I Id 329)
+  (A C SymType "Symmetry")
+ )
+ (562 Bond
+  (A O Atom1 555)
+  (A O Atom2 557)
+  (A C SymType "Symmetry")
+ )
+ (563 Bond
+  (A O Atom1 564)
+  (A O Atom2 565)
+  (A C SymType "Symmetry")
+ )
+ (566 Atom
+  (A I Id 337)
+  (A C SymType "Symmetry")
+ )
+ (567 Atom
+  (A I Id 336)
+  (A C SymType "Symmetry")
+ )
+ (565 Atom
+  (A I Id 338)
+  (A C SymType "Symmetry")
+ )
+ (568 Atom
+  (A I Id 335)
+  (A C SymType "Symmetry")
+ )
+ (569 Bond
+  (A O Atom1 568)
+  (A O Atom2 566)
+  (A C SymType "Symmetry")
+ )
+ (570 Bond
+  (A O Atom1 564)
+  (A O Atom2 567)
+  (A C SymType "Symmetry")
+ )
+ (564 Atom
+  (A I Id 334)
+  (A C SymType "Symmetry")
+ )
+ (571 Bond
+  (A O Atom1 564)
+  (A O Atom2 566)
+  (A C SymType "Symmetry")
+ )
+ (572 Bond
+  (A O Atom1 573)
+  (A O Atom2 574)
+  (A C SymType "Symmetry")
+ )
+ (575 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 342)
+  (A C SymType "Symmetry")
+ )
+ (576 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 341)
+  (A C SymType "Symmetry")
+ )
+ (574 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 343)
+  (A C SymType "Symmetry")
+ )
+ (577 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 340)
+  (A C SymType "Symmetry")
+ )
+ (578 Bond
+  (A O Atom1 577)
+  (A O Atom2 575)
+  (A C SymType "Symmetry")
+ )
+ (579 Bond
+  (A O Atom1 573)
+  (A O Atom2 576)
+  (A C SymType "Symmetry")
+ )
+ (573 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 339)
+  (A C SymType "Symmetry")
+ )
+ (580 Bond
+  (A O Atom1 573)
+  (A O Atom2 575)
+  (A C SymType "Symmetry")
+ )
+ (581 Bond
+  (A O Atom1 582)
+  (A O Atom2 583)
+  (A C SymType "Symmetry")
+ )
+ (584 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 347)
+  (A C SymType "Symmetry")
+ )
+ (585 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 346)
+  (A C SymType "Symmetry")
+ )
+ (583 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 348)
+  (A C SymType "Symmetry")
+ )
+ (586 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 345)
+  (A C SymType "Symmetry")
+ )
+ (587 Bond
+  (A O Atom1 586)
+  (A O Atom2 584)
+  (A C SymType "Symmetry")
+ )
+ (588 Bond
+  (A O Atom1 582)
+  (A O Atom2 585)
+  (A C SymType "Symmetry")
+ )
+ (582 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 344)
+  (A C SymType "Symmetry")
+ )
+ (589 Bond
+  (A O Atom1 582)
+  (A O Atom2 584)
+  (A C SymType "Symmetry")
+ )
+ (590 Bond
+  (A O Atom1 591)
+  (A O Atom2 592)
+  (A C SymType "Symmetry")
+ )
+ (593 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 352)
+  (A C SymType "Symmetry")
+ )
+ (594 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 351)
+  (A C SymType "Symmetry")
+ )
+ (592 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 353)
+  (A C SymType "Symmetry")
+ )
+ (595 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 350)
+  (A C SymType "Symmetry")
+ )
+ (596 Bond
+  (A O Atom1 595)
+  (A O Atom2 593)
+  (A C SymType "Symmetry")
+ )
+ (597 Bond
+  (A O Atom1 591)
+  (A O Atom2 594)
+  (A C SymType "Symmetry")
+ )
+ (591 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 349)
+  (A C SymType "Symmetry")
+ )
+ (598 Bond
+  (A O Atom1 591)
+  (A O Atom2 593)
+  (A C SymType "Symmetry")
+ )
+ (599 Bond
+  (A O Atom1 600)
+  (A O Atom2 601)
+  (A C SymType "Symmetry")
+ )
+ (602 Atom
+  (A I Id 357)
+  (A C SymType "Symmetry")
+ )
+ (603 Atom
+  (A I Id 356)
+  (A C SymType "Symmetry")
+ )
+ (601 Atom
+  (A I Id 358)
+  (A C SymType "Symmetry")
+ )
+ (604 Atom
+  (A I Id 355)
+  (A C SymType "Symmetry")
+ )
+ (605 Bond
+  (A O Atom1 604)
+  (A O Atom2 602)
+  (A C SymType "Symmetry")
+ )
+ (606 Bond
+  (A O Atom1 600)
+  (A O Atom2 603)
+  (A C SymType "Symmetry")
+ )
+ (600 Atom
+  (A I Id 354)
+  (A C SymType "Symmetry")
+ )
+ (607 Bond
+  (A O Atom1 600)
+  (A O Atom2 602)
+  (A C SymType "Symmetry")
+ )
+ (608 Bond
+  (A O Atom1 609)
+  (A O Atom2 610)
+  (A C SymType "Symmetry")
+ )
+ (611 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 362)
+  (A C SymType "Symmetry")
+ )
+ (612 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 361)
+  (A C SymType "Symmetry")
+ )
+ (610 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 363)
+  (A C SymType "Symmetry")
+ )
+ (613 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 360)
+  (A C SymType "Symmetry")
+ )
+ (614 Bond
+  (A O Atom1 613)
+  (A O Atom2 611)
+  (A C SymType "Symmetry")
+ )
+ (615 Bond
+  (A O Atom1 609)
+  (A O Atom2 612)
+  (A C SymType "Symmetry")
+ )
+ (609 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 359)
+  (A C SymType "Symmetry")
+ )
+ (616 Bond
+  (A O Atom1 609)
+  (A O Atom2 611)
+  (A C SymType "Symmetry")
+ )
+ (617 Bond
+  (A O Atom1 618)
+  (A O Atom2 619)
+  (A C SymType "Symmetry")
+ )
+ (620 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 367)
+  (A C SymType "Symmetry")
+ )
+ (621 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 366)
+  (A C SymType "Symmetry")
+ )
+ (619 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 368)
+  (A C SymType "Symmetry")
+ )
+ (622 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 365)
+  (A C SymType "Symmetry")
+ )
+ (623 Bond
+  (A O Atom1 622)
+  (A O Atom2 620)
+  (A C SymType "Symmetry")
+ )
+ (624 Bond
+  (A O Atom1 618)
+  (A O Atom2 621)
+  (A C SymType "Symmetry")
+ )
+ (618 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 364)
+  (A C SymType "Symmetry")
+ )
+ (625 Bond
+  (A O Atom1 618)
+  (A O Atom2 620)
+  (A C SymType "Symmetry")
+ )
+ (626 Bond
+  (A O Atom1 627)
+  (A O Atom2 628)
+  (A C SymType "Symmetry")
+ )
+ (629 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 372)
+  (A C SymType "Symmetry")
+ )
+ (630 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 371)
+  (A C SymType "Symmetry")
+ )
+ (628 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 373)
+  (A C SymType "Symmetry")
+ )
+ (631 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 370)
+  (A C SymType "Symmetry")
+ )
+ (632 Bond
+  (A O Atom1 631)
+  (A O Atom2 629)
+  (A C SymType "Symmetry")
+ )
+ (633 Bond
+  (A O Atom1 627)
+  (A O Atom2 630)
+  (A C SymType "Symmetry")
+ )
+ (627 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 369)
+  (A C SymType "Symmetry")
+ )
+ (634 Bond
+  (A O Atom1 627)
+  (A O Atom2 629)
+  (A C SymType "Symmetry")
+ )
+ (635 Bond
+  (A O Atom1 636)
+  (A O Atom2 637)
+  (A C SymType "Symmetry")
+ )
+ (638 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (1 0 0))
+  (A I Id 377)
+  (A C SymType "Symmetry")
+ )
+ (639 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (1 0 0))
+  (A I Id 376)
+  (A C SymType "Symmetry")
+ )
+ (637 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 378)
+  (A C SymType "Symmetry")
+ )
+ (640 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (1 0 0))
+  (A I Id 375)
+  (A C SymType "Symmetry")
+ )
+ (641 Bond
+  (A O Atom1 640)
+  (A O Atom2 638)
+  (A C SymType "Symmetry")
+ )
+ (642 Bond
+  (A O Atom1 636)
+  (A O Atom2 639)
+  (A C SymType "Symmetry")
+ )
+ (636 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (1 0 0))
+  (A I Id 374)
+  (A C SymType "Symmetry")
+ )
+ (643 Bond
+  (A O Atom1 636)
+  (A O Atom2 638)
+  (A C SymType "Symmetry")
+ )
+ (644 Bond
+  (A O Atom1 645)
+  (A O Atom2 646)
+  (A C SymType "Symmetry")
+ )
+ (647 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 382)
+  (A C SymType "Symmetry")
+ )
+ (648 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 381)
+  (A C SymType "Symmetry")
+ )
+ (646 Atom
+  (A I Id 383)
+  (A C SymType "Symmetry")
+ )
+ (649 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 380)
+  (A C SymType "Symmetry")
+ )
+ (650 Bond
+  (A O Atom1 649)
+  (A O Atom2 647)
+  (A C SymType "Symmetry")
+ )
+ (651 Bond
+  (A O Atom1 645)
+  (A O Atom2 648)
+  (A C SymType "Symmetry")
+ )
+ (645 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 379)
+  (A C SymType "Symmetry")
+ )
+ (652 Bond
+  (A O Atom1 645)
+  (A O Atom2 647)
+  (A C SymType "Symmetry")
+ )
+ (653 Bond
+  (A O Atom1 654)
+  (A O Atom2 655)
+  (A C SymType "Symmetry")
+ )
+ (656 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (1 0 0))
+  (A I Id 387)
+  (A C SymType "Symmetry")
+ )
+ (657 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (1 0 0))
+  (A I Id 386)
+  (A C SymType "Symmetry")
+ )
+ (655 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 388)
+  (A C SymType "Symmetry")
+ )
+ (658 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (1 0 0))
+  (A I Id 385)
+  (A C SymType "Symmetry")
+ )
+ (659 Bond
+  (A O Atom1 658)
+  (A O Atom2 656)
+  (A C SymType "Symmetry")
+ )
+ (660 Bond
+  (A O Atom1 654)
+  (A O Atom2 657)
+  (A C SymType "Symmetry")
+ )
+ (654 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (1 0 0))
+  (A I Id 384)
+  (A C SymType "Symmetry")
+ )
+ (661 Bond
+  (A O Atom1 654)
+  (A O Atom2 656)
+  (A C SymType "Symmetry")
+ )
+ (662 Bond
+  (A O Atom1 663)
+  (A O Atom2 664)
+  (A C SymType "Symmetry")
+ )
+ (665 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 392)
+  (A C SymType "Symmetry")
+ )
+ (666 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 391)
+  (A C SymType "Symmetry")
+ )
+ (664 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 393)
+  (A C SymType "Symmetry")
+ )
+ (667 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 390)
+  (A C SymType "Symmetry")
+ )
+ (668 Bond
+  (A O Atom1 667)
+  (A O Atom2 665)
+  (A C SymType "Symmetry")
+ )
+ (669 Bond
+  (A O Atom1 663)
+  (A O Atom2 666)
+  (A C SymType "Symmetry")
+ )
+ (663 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 389)
+  (A C SymType "Symmetry")
+ )
+ (670 Bond
+  (A O Atom1 663)
+  (A O Atom2 665)
+  (A C SymType "Symmetry")
+ )
+ (671 Bond
+  (A O Atom1 672)
+  (A O Atom2 673)
+  (A C SymType "Symmetry")
+ )
+ (674 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 397)
+  (A C SymType "Symmetry")
+ )
+ (675 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 396)
+  (A C SymType "Symmetry")
+ )
+ (673 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 398)
+  (A C SymType "Symmetry")
+ )
+ (676 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 395)
+  (A C SymType "Symmetry")
+ )
+ (677 Bond
+  (A O Atom1 676)
+  (A O Atom2 674)
+  (A C SymType "Symmetry")
+ )
+ (678 Bond
+  (A O Atom1 672)
+  (A O Atom2 675)
+  (A C SymType "Symmetry")
+ )
+ (672 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 394)
+  (A C SymType "Symmetry")
+ )
+ (679 Bond
+  (A O Atom1 672)
+  (A O Atom2 674)
+  (A C SymType "Symmetry")
+ )
+ (680 Bond
+  (A O Atom1 681)
+  (A O Atom2 682)
+  (A C SymType "Symmetry")
+ )
+ (683 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 402)
+  (A C SymType "Symmetry")
+ )
+ (684 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 401)
+  (A C SymType "Symmetry")
+ )
+ (682 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 403)
+  (A C SymType "Symmetry")
+ )
+ (685 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 400)
+  (A C SymType "Symmetry")
+ )
+ (686 Bond
+  (A O Atom1 685)
+  (A O Atom2 683)
+  (A C SymType "Symmetry")
+ )
+ (687 Bond
+  (A O Atom1 681)
+  (A O Atom2 684)
+  (A C SymType "Symmetry")
+ )
+ (681 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 399)
+  (A C SymType "Symmetry")
+ )
+ (688 Bond
+  (A O Atom1 681)
+  (A O Atom2 683)
+  (A C SymType "Symmetry")
+ )
+ (689 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 432)
+  (A C SymType "Symmetry")
+ )
+ (690 Atom
+  (A I Id 430)
+  (A C SymType "Symmetry")
+ )
+ (691 Atom
+  (A I Id 428)
+  (A C SymType "Symmetry")
+ )
+ (692 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 431)
+  (A C SymType "Symmetry")
+ )
+ (693 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 427)
+  (A C SymType "Symmetry")
+ )
+ (694 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 426)
+  (A C SymType "Symmetry")
+ )
+ (695 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 429)
+  (A C SymType "Symmetry")
+ )
+ (696 Bond
+  (A O Atom1 697)
+  (A O Atom2 698)
+  (A C SymType "Symmetry")
+ )
+ (698 Atom
+  (A I Id 408)
+  (A C SymType "Symmetry")
+ )
+ (697 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 404)
+  (A C SymType "Symmetry")
+ )
+ (699 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 405)
+  (A C SymType "Symmetry")
+ )
+ (700 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 406)
+  (A C SymType "Symmetry")
+ )
+ (701 Bond
+  (A O Atom1 697)
+  (A O Atom2 700)
+  (A C SymType "Symmetry")
+ )
+ (702 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I faceFlags (0 0 1))
+  (A I Id 407)
+  (A C SymType "Symmetry")
+ )
+ (703 Bond
+  (A O Atom1 697)
+  (A O Atom2 702)
+  (A C SymType "Symmetry")
+ )
+ (704 Bond
+  (A O Atom1 699)
+  (A O Atom2 702)
+  (A C SymType "Symmetry")
+ )
+ (705 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 409)
+  (A C SymType "Symmetry")
+ )
+ (706 Atom
+  (A I Id 410)
+  (A C SymType "Symmetry")
+ )
+ (707 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 411)
+  (A C SymType "Symmetry")
+ )
+ (708 Atom
+  (A I Id 412)
+  (A C SymType "Symmetry")
+ )
+ (709 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 413)
+  (A C SymType "Symmetry")
+ )
+ (710 Atom
+  (A I Id 414)
+  (A C SymType "Symmetry")
+ )
+ (711 Atom
+  (A I Id 415)
+  (A C SymType "Symmetry")
+ )
+ (712 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 416)
+  (A C SymType "Symmetry")
+ )
+ (713 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 417)
+  (A C SymType "Symmetry")
+ )
+ (714 Atom
+  (A I Cell0Offset (0 1 0))
+  (A I Id 418)
+  (A C SymType "Symmetry")
+ )
+ (715 Atom
+  (A I Id 419)
+  (A C SymType "Symmetry")
+ )
+ (716 Atom
+  (A I Id 420)
+  (A C SymType "Symmetry")
+ )
+ (717 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 421)
+  (A C SymType "Symmetry")
+ )
+ (718 Atom
+  (A I Cell0Offset (-1 0 -1))
+  (A I Id 422)
+  (A C SymType "Symmetry")
+ )
+ (719 Atom
+  (A I Id 423)
+  (A C SymType "Symmetry")
+ )
+ (720 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 424)
+  (A C SymType "Symmetry")
+ )
+ (721 Atom
+  (A I Cell0Offset (0 0 -1))
+  (A I Id 425)
+  (A C SymType "Symmetry")
+ )
+ (722 Bond
+  (A O Atom1 723)
+  (A O Atom2 724)
+  (A C SymType "Symmetry")
+ )
+ (725 Atom
+  (A I Id 436)
+  (A C SymType "Symmetry")
+ )
+ (726 Atom
+  (A I Id 435)
+  (A C SymType "Symmetry")
+ )
+ (724 Atom
+  (A I Id 437)
+  (A C SymType "Symmetry")
+ )
+ (727 Atom
+  (A I Id 434)
+  (A C SymType "Symmetry")
+ )
+ (728 Bond
+  (A O Atom1 727)
+  (A O Atom2 725)
+  (A C SymType "Symmetry")
+ )
+ (729 Bond
+  (A O Atom1 723)
+  (A O Atom2 726)
+  (A C SymType "Symmetry")
+ )
+ (723 Atom
+  (A I Id 433)
+  (A C SymType "Symmetry")
+ )
+ (730 Bond
+  (A O Atom1 723)
+  (A O Atom2 725)
+  (A C SymType "Symmetry")
+ )
+ (731 Bond
+  (A O Atom1 732)
+  (A O Atom2 733)
+  (A C SymType "Symmetry")
+ )
+ (734 Atom
+  (A I Id 441)
+  (A C SymType "Symmetry")
+ )
+ (735 Atom
+  (A I Id 440)
+  (A C SymType "Symmetry")
+ )
+ (733 Atom
+  (A I Id 442)
+  (A C SymType "Symmetry")
+ )
+ (736 Atom
+  (A I Id 439)
+  (A C SymType "Symmetry")
+ )
+ (737 Bond
+  (A O Atom1 736)
+  (A O Atom2 734)
+  (A C SymType "Symmetry")
+ )
+ (738 Bond
+  (A O Atom1 732)
+  (A O Atom2 735)
+  (A C SymType "Symmetry")
+ )
+ (732 Atom
+  (A I Id 438)
+  (A C SymType "Symmetry")
+ )
+ (739 Bond
+  (A O Atom1 732)
+  (A O Atom2 734)
+  (A C SymType "Symmetry")
+ )
+ (740 Bond
+  (A O Atom1 741)
+  (A O Atom2 742)
+  (A C SymType "Symmetry")
+ )
+ (743 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 446)
+  (A C SymType "Symmetry")
+ )
+ (744 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 445)
+  (A C SymType "Symmetry")
+ )
+ (742 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 447)
+  (A C SymType "Symmetry")
+ )
+ (745 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 444)
+  (A C SymType "Symmetry")
+ )
+ (746 Bond
+  (A O Atom1 745)
+  (A O Atom2 743)
+  (A C SymType "Symmetry")
+ )
+ (747 Bond
+  (A O Atom1 741)
+  (A O Atom2 744)
+  (A C SymType "Symmetry")
+ )
+ (741 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 443)
+  (A C SymType "Symmetry")
+ )
+ (748 Bond
+  (A O Atom1 741)
+  (A O Atom2 743)
+  (A C SymType "Symmetry")
+ )
+ (749 Bond
+  (A O Atom1 750)
+  (A O Atom2 751)
+  (A C SymType "Symmetry")
+ )
+ (752 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 451)
+  (A C SymType "Symmetry")
+ )
+ (753 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 450)
+  (A C SymType "Symmetry")
+ )
+ (751 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 452)
+  (A C SymType "Symmetry")
+ )
+ (754 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 449)
+  (A C SymType "Symmetry")
+ )
+ (755 Bond
+  (A O Atom1 754)
+  (A O Atom2 752)
+  (A C SymType "Symmetry")
+ )
+ (756 Bond
+  (A O Atom1 750)
+  (A O Atom2 753)
+  (A C SymType "Symmetry")
+ )
+ (750 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 448)
+  (A C SymType "Symmetry")
+ )
+ (757 Bond
+  (A O Atom1 750)
+  (A O Atom2 752)
+  (A C SymType "Symmetry")
+ )
+ (758 Bond
+  (A O Atom1 759)
+  (A O Atom2 760)
+  (A C SymType "Symmetry")
+ )
+ (761 Atom
+  (A I Id 456)
+  (A C SymType "Symmetry")
+ )
+ (762 Atom
+  (A I Id 455)
+  (A C SymType "Symmetry")
+ )
+ (760 Atom
+  (A I Id 457)
+  (A C SymType "Symmetry")
+ )
+ (763 Atom
+  (A I Id 454)
+  (A C SymType "Symmetry")
+ )
+ (764 Bond
+  (A O Atom1 763)
+  (A O Atom2 761)
+  (A C SymType "Symmetry")
+ )
+ (765 Bond
+  (A O Atom1 759)
+  (A O Atom2 762)
+  (A C SymType "Symmetry")
+ )
+ (759 Atom
+  (A I Id 453)
+  (A C SymType "Symmetry")
+ )
+ (766 Bond
+  (A O Atom1 759)
+  (A O Atom2 761)
+  (A C SymType "Symmetry")
+ )
+ (767 Bond
+  (A O Atom1 768)
+  (A O Atom2 769)
+  (A C SymType "Symmetry")
+ )
+ (770 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 461)
+  (A C SymType "Symmetry")
+ )
+ (771 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 460)
+  (A C SymType "Symmetry")
+ )
+ (769 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 462)
+  (A C SymType "Symmetry")
+ )
+ (772 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 459)
+  (A C SymType "Symmetry")
+ )
+ (773 Bond
+  (A O Atom1 772)
+  (A O Atom2 770)
+  (A C SymType "Symmetry")
+ )
+ (774 Bond
+  (A O Atom1 768)
+  (A O Atom2 771)
+  (A C SymType "Symmetry")
+ )
+ (768 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 458)
+  (A C SymType "Symmetry")
+ )
+ (775 Bond
+  (A O Atom1 768)
+  (A O Atom2 770)
+  (A C SymType "Symmetry")
+ )
+ (776 Bond
+  (A O Atom1 777)
+  (A O Atom2 778)
+  (A C SymType "Symmetry")
+ )
+ (779 Atom
+  (A I Id 466)
+  (A C SymType "Symmetry")
+ )
+ (780 Atom
+  (A I Id 465)
+  (A C SymType "Symmetry")
+ )
+ (778 Atom
+  (A I Id 467)
+  (A C SymType "Symmetry")
+ )
+ (781 Atom
+  (A I Id 464)
+  (A C SymType "Symmetry")
+ )
+ (782 Bond
+  (A O Atom1 781)
+  (A O Atom2 779)
+  (A C SymType "Symmetry")
+ )
+ (783 Bond
+  (A O Atom1 777)
+  (A O Atom2 780)
+  (A C SymType "Symmetry")
+ )
+ (777 Atom
+  (A I Id 463)
+  (A C SymType "Symmetry")
+ )
+ (784 Bond
+  (A O Atom1 777)
+  (A O Atom2 779)
+  (A C SymType "Symmetry")
+ )
+ (785 Bond
+  (A O Atom1 786)
+  (A O Atom2 787)
+  (A C SymType "Symmetry")
+ )
+ (788 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 471)
+  (A C SymType "Symmetry")
+ )
+ (789 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 470)
+  (A C SymType "Symmetry")
+ )
+ (787 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 472)
+  (A C SymType "Symmetry")
+ )
+ (790 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 469)
+  (A C SymType "Symmetry")
+ )
+ (791 Bond
+  (A O Atom1 790)
+  (A O Atom2 788)
+  (A C SymType "Symmetry")
+ )
+ (792 Bond
+  (A O Atom1 786)
+  (A O Atom2 789)
+  (A C SymType "Symmetry")
+ )
+ (786 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 468)
+  (A C SymType "Symmetry")
+ )
+ (793 Bond
+  (A O Atom1 786)
+  (A O Atom2 788)
+  (A C SymType "Symmetry")
+ )
+ (794 Bond
+  (A O Atom1 795)
+  (A O Atom2 796)
+  (A C SymType "Symmetry")
+ )
+ (797 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 476)
+  (A C SymType "Symmetry")
+ )
+ (798 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 475)
+  (A C SymType "Symmetry")
+ )
+ (796 Atom
+  (A I Id 477)
+  (A C SymType "Symmetry")
+ )
+ (799 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 474)
+  (A C SymType "Symmetry")
+ )
+ (800 Bond
+  (A O Atom1 799)
+  (A O Atom2 797)
+  (A C SymType "Symmetry")
+ )
+ (801 Bond
+  (A O Atom1 795)
+  (A O Atom2 798)
+  (A C SymType "Symmetry")
+ )
+ (795 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 473)
+  (A C SymType "Symmetry")
+ )
+ (802 Bond
+  (A O Atom1 795)
+  (A O Atom2 797)
+  (A C SymType "Symmetry")
+ )
+ (803 Bond
+  (A O Atom1 804)
+  (A O Atom2 805)
+  (A C SymType "Symmetry")
+ )
+ (806 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 481)
+  (A C SymType "Symmetry")
+ )
+ (807 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 480)
+  (A C SymType "Symmetry")
+ )
+ (805 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 482)
+  (A C SymType "Symmetry")
+ )
+ (808 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 479)
+  (A C SymType "Symmetry")
+ )
+ (809 Bond
+  (A O Atom1 808)
+  (A O Atom2 806)
+  (A C SymType "Symmetry")
+ )
+ (810 Bond
+  (A O Atom1 804)
+  (A O Atom2 807)
+  (A C SymType "Symmetry")
+ )
+ (804 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 478)
+  (A C SymType "Symmetry")
+ )
+ (811 Bond
+  (A O Atom1 804)
+  (A O Atom2 806)
+  (A C SymType "Symmetry")
+ )
+ (812 Bond
+  (A O Atom1 813)
+  (A O Atom2 814)
+  (A C SymType "Symmetry")
+ )
+ (815 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 486)
+  (A C SymType "Symmetry")
+ )
+ (816 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 485)
+  (A C SymType "Symmetry")
+ )
+ (814 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 487)
+  (A C SymType "Symmetry")
+ )
+ (817 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 484)
+  (A C SymType "Symmetry")
+ )
+ (818 Bond
+  (A O Atom1 817)
+  (A O Atom2 815)
+  (A C SymType "Symmetry")
+ )
+ (819 Bond
+  (A O Atom1 813)
+  (A O Atom2 816)
+  (A C SymType "Symmetry")
+ )
+ (813 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 483)
+  (A C SymType "Symmetry")
+ )
+ (820 Bond
+  (A O Atom1 813)
+  (A O Atom2 815)
+  (A C SymType "Symmetry")
+ )
+ (821 Bond
+  (A O Atom1 822)
+  (A O Atom2 823)
+  (A C SymType "Symmetry")
+ )
+ (824 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 491)
+  (A C SymType "Symmetry")
+ )
+ (825 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 490)
+  (A C SymType "Symmetry")
+ )
+ (823 Atom
+  (A I Id 492)
+  (A C SymType "Symmetry")
+ )
+ (826 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 489)
+  (A C SymType "Symmetry")
+ )
+ (827 Bond
+  (A O Atom1 826)
+  (A O Atom2 824)
+  (A C SymType "Symmetry")
+ )
+ (828 Bond
+  (A O Atom1 822)
+  (A O Atom2 825)
+  (A C SymType "Symmetry")
+ )
+ (822 Atom
+  (A I faceFlags (0 0 1))
+  (A I Id 488)
+  (A C SymType "Symmetry")
+ )
+ (829 Bond
+  (A O Atom1 822)
+  (A O Atom2 824)
+  (A C SymType "Symmetry")
+ )
+ (830 Bond
+  (A O Atom1 831)
+  (A O Atom2 832)
+  (A C SymType "Symmetry")
+ )
+ (833 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 496)
+  (A C SymType "Symmetry")
+ )
+ (834 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 495)
+  (A C SymType "Symmetry")
+ )
+ (832 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 497)
+  (A C SymType "Symmetry")
+ )
+ (835 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 494)
+  (A C SymType "Symmetry")
+ )
+ (836 Bond
+  (A O Atom1 835)
+  (A O Atom2 833)
+  (A C SymType "Symmetry")
+ )
+ (837 Bond
+  (A O Atom1 831)
+  (A O Atom2 834)
+  (A C SymType "Symmetry")
+ )
+ (831 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 493)
+  (A C SymType "Symmetry")
+ )
+ (838 Bond
+  (A O Atom1 831)
+  (A O Atom2 833)
+  (A C SymType "Symmetry")
+ )
+ (839 Bond
+  (A O Atom1 840)
+  (A O Atom2 841)
+  (A C SymType "Symmetry")
+ )
+ (842 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 501)
+  (A C SymType "Symmetry")
+ )
+ (843 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 500)
+  (A C SymType "Symmetry")
+ )
+ (841 Atom
+  (A I Id 502)
+  (A C SymType "Symmetry")
+ )
+ (844 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 499)
+  (A C SymType "Symmetry")
+ )
+ (845 Bond
+  (A O Atom1 844)
+  (A O Atom2 842)
+  (A C SymType "Symmetry")
+ )
+ (846 Bond
+  (A O Atom1 840)
+  (A O Atom2 843)
+  (A C SymType "Symmetry")
+ )
+ (840 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 498)
+  (A C SymType "Symmetry")
+ )
+ (847 Bond
+  (A O Atom1 840)
+  (A O Atom2 842)
+  (A C SymType "Symmetry")
+ )
+ (848 Bond
+  (A O Atom1 849)
+  (A O Atom2 850)
+  (A C SymType "Symmetry")
+ )
+ (851 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 506)
+  (A C SymType "Symmetry")
+ )
+ (852 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 505)
+  (A C SymType "Symmetry")
+ )
+ (850 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 507)
+  (A C SymType "Symmetry")
+ )
+ (853 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 504)
+  (A C SymType "Symmetry")
+ )
+ (854 Bond
+  (A O Atom1 853)
+  (A O Atom2 851)
+  (A C SymType "Symmetry")
+ )
+ (855 Bond
+  (A O Atom1 849)
+  (A O Atom2 852)
+  (A C SymType "Symmetry")
+ )
+ (849 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 503)
+  (A C SymType "Symmetry")
+ )
+ (856 Bond
+  (A O Atom1 849)
+  (A O Atom2 851)
+  (A C SymType "Symmetry")
+ )
+ (857 Bond
+  (A O Atom1 858)
+  (A O Atom2 859)
+  (A C SymType "Symmetry")
+ )
+ (860 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 511)
+  (A C SymType "Symmetry")
+ )
+ (861 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 510)
+  (A C SymType "Symmetry")
+ )
+ (859 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 512)
+  (A C SymType "Symmetry")
+ )
+ (862 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 509)
+  (A C SymType "Symmetry")
+ )
+ (863 Bond
+  (A O Atom1 862)
+  (A O Atom2 860)
+  (A C SymType "Symmetry")
+ )
+ (864 Bond
+  (A O Atom1 858)
+  (A O Atom2 861)
+  (A C SymType "Symmetry")
+ )
+ (858 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I faceFlags (0 1 0))
+  (A I Id 508)
+  (A C SymType "Symmetry")
+ )
+ (865 Bond
+  (A O Atom1 858)
+  (A O Atom2 860)
+  (A C SymType "Symmetry")
+ )
+ (866 Bond
+  (A O Atom1 867)
+  (A O Atom2 868)
+  (A C SymType "Symmetry")
+ )
+ (869 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 516)
+  (A C SymType "Symmetry")
+ )
+ (870 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 515)
+  (A C SymType "Symmetry")
+ )
+ (868 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 517)
+  (A C SymType "Symmetry")
+ )
+ (871 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 514)
+  (A C SymType "Symmetry")
+ )
+ (872 Bond
+  (A O Atom1 871)
+  (A O Atom2 869)
+  (A C SymType "Symmetry")
+ )
+ (873 Bond
+  (A O Atom1 867)
+  (A O Atom2 870)
+  (A C SymType "Symmetry")
+ )
+ (867 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 513)
+  (A C SymType "Symmetry")
+ )
+ (874 Bond
+  (A O Atom1 867)
+  (A O Atom2 869)
+  (A C SymType "Symmetry")
+ )
+ (875 Bond
+  (A O Atom1 876)
+  (A O Atom2 877)
+  (A C SymType "Symmetry")
+ )
+ (878 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 521)
+  (A C SymType "Symmetry")
+ )
+ (879 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 520)
+  (A C SymType "Symmetry")
+ )
+ (877 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 522)
+  (A C SymType "Symmetry")
+ )
+ (880 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 519)
+  (A C SymType "Symmetry")
+ )
+ (881 Bond
+  (A O Atom1 880)
+  (A O Atom2 878)
+  (A C SymType "Symmetry")
+ )
+ (882 Bond
+  (A O Atom1 876)
+  (A O Atom2 879)
+  (A C SymType "Symmetry")
+ )
+ (876 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 518)
+  (A C SymType "Symmetry")
+ )
+ (883 Bond
+  (A O Atom1 876)
+  (A O Atom2 878)
+  (A C SymType "Symmetry")
+ )
+ (884 Bond
+  (A O Atom1 885)
+  (A O Atom2 886)
+  (A C SymType "Symmetry")
+ )
+ (887 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 526)
+  (A C SymType "Symmetry")
+ )
+ (888 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 525)
+  (A C SymType "Symmetry")
+ )
+ (886 Atom
+  (A I Id 527)
+  (A C SymType "Symmetry")
+ )
+ (889 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 524)
+  (A C SymType "Symmetry")
+ )
+ (890 Bond
+  (A O Atom1 889)
+  (A O Atom2 887)
+  (A C SymType "Symmetry")
+ )
+ (891 Bond
+  (A O Atom1 885)
+  (A O Atom2 888)
+  (A C SymType "Symmetry")
+ )
+ (885 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 523)
+  (A C SymType "Symmetry")
+ )
+ (892 Bond
+  (A O Atom1 885)
+  (A O Atom2 887)
+  (A C SymType "Symmetry")
+ )
+ (893 Bond
+  (A O Atom1 894)
+  (A O Atom2 895)
+  (A C SymType "Symmetry")
+ )
+ (896 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 531)
+  (A C SymType "Symmetry")
+ )
+ (897 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 530)
+  (A C SymType "Symmetry")
+ )
+ (895 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 532)
+  (A C SymType "Symmetry")
+ )
+ (898 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 529)
+  (A C SymType "Symmetry")
+ )
+ (899 Bond
+  (A O Atom1 898)
+  (A O Atom2 896)
+  (A C SymType "Symmetry")
+ )
+ (900 Bond
+  (A O Atom1 894)
+  (A O Atom2 897)
+  (A C SymType "Symmetry")
+ )
+ (894 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I faceFlags (1 0 0))
+  (A I Id 528)
+  (A C SymType "Symmetry")
+ )
+ (901 Bond
+  (A O Atom1 894)
+  (A O Atom2 896)
+  (A C SymType "Symmetry")
+ )
+ (902 Bond
+  (A O Atom1 903)
+  (A O Atom2 904)
+  (A C SymType "Symmetry")
+ )
+ (905 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 536)
+  (A C SymType "Symmetry")
+ )
+ (906 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 535)
+  (A C SymType "Symmetry")
+ )
+ (904 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 537)
+  (A C SymType "Symmetry")
+ )
+ (907 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 534)
+  (A C SymType "Symmetry")
+ )
+ (908 Bond
+  (A O Atom1 907)
+  (A O Atom2 905)
+  (A C SymType "Symmetry")
+ )
+ (909 Bond
+  (A O Atom1 903)
+  (A O Atom2 906)
+  (A C SymType "Symmetry")
+ )
+ (903 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 533)
+  (A C SymType "Symmetry")
+ )
+ (910 Bond
+  (A O Atom1 903)
+  (A O Atom2 905)
+  (A C SymType "Symmetry")
+ )
+ (911 Bond
+  (A O Atom1 912)
+  (A O Atom2 913)
+  (A C SymType "Symmetry")
+ )
+ (914 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 541)
+  (A C SymType "Symmetry")
+ )
+ (915 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 540)
+  (A C SymType "Symmetry")
+ )
+ (913 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 542)
+  (A C SymType "Symmetry")
+ )
+ (916 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 539)
+  (A C SymType "Symmetry")
+ )
+ (917 Bond
+  (A O Atom1 916)
+  (A O Atom2 914)
+  (A C SymType "Symmetry")
+ )
+ (918 Bond
+  (A O Atom1 912)
+  (A O Atom2 915)
+  (A C SymType "Symmetry")
+ )
+ (912 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 538)
+  (A C SymType "Symmetry")
+ )
+ (919 Bond
+  (A O Atom1 912)
+  (A O Atom2 914)
+  (A C SymType "Symmetry")
+ )
+ (920 Bond
+  (A O Atom1 921)
+  (A O Atom2 922)
+  (A C SymType "Symmetry")
+ )
+ (923 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 546)
+  (A C SymType "Symmetry")
+ )
+ (924 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 545)
+  (A C SymType "Symmetry")
+ )
+ (922 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 547)
+  (A C SymType "Symmetry")
+ )
+ (925 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 544)
+  (A C SymType "Symmetry")
+ )
+ (926 Bond
+  (A O Atom1 925)
+  (A O Atom2 923)
+  (A C SymType "Symmetry")
+ )
+ (927 Bond
+  (A O Atom1 921)
+  (A O Atom2 924)
+  (A C SymType "Symmetry")
+ )
+ (921 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 543)
+  (A C SymType "Symmetry")
+ )
+ (928 Bond
+  (A O Atom1 921)
+  (A O Atom2 923)
+  (A C SymType "Symmetry")
+ )
+ (2 Atom
+  (A C ACL "14 Si")
+  (A I faceFlags (1 0 0))
+  (A D XYZ (0 2.28627 4.5380799999999999))
+  (A I Id 1)
+  (A C Label "Si1")
+  (A O SymChildren (12 21 30 39 48 57 66 75 84 93 102 111 120 129 138 147 156 \
+   165 174 183 192 201 217 30 21 12 2 66 57 48 39 102 93 84 75 138 129 120 \
+   111 174 165 156 147 217 201 192 183 243 252 261 270 279 288 297 306 315 \
+   324 333 342 351 360 369 378 387 396 405 414 423 432 441 457 270 261 252 \
+   243 306 297 288 279 342 333 324 315 378 369 360 351 414 405 396 387 457 \
+   441 432 423 483 492 501 510 519 528 537 546 555 564 573 582 591 600 609 \
+   618 627 636 645 654 663 672 681 697 510 501 492 483 546 537 528 519 582 \
+   573 564 555 618 609 600 591 654 645 636 627 697 681 672 663 723 732 741 \
+   750 759 768 777 786 795 804 813 822 831 840 849 858 867 876 885 894 903 \
+   912 921 929 750 741 732 723 786 777 768 759 822 813 804 795 858 849 840 \
+   831 894 885 876 867 929 921 912 903))
+ )
+ (3 Atom
+  (A C ACL "13 Al")
+  (A I faceFlags (1 0 0))
+  (A D XYZ (0 4.5872999999999999 2.2198199999999999))
+  (A I Id 2)
+  (A C Label "Al2")
+  (A O SymChildren (16 25 34 43 52 61 70 79 88 97 106 115 124 133 142 151 160 \
+   169 178 187 196 205 219 34 25 16 3 70 61 52 43 106 97 88 79 142 133 124 \
+   115 178 169 160 151 219 205 196 187 247 256 265 274 283 292 301 310 319 \
+   328 337 346 355 364 373 382 391 400 409 418 427 436 445 459 274 265 256 \
+   247 310 301 292 283 346 337 328 319 382 373 364 355 418 409 400 391 459 \
+   445 436 427 487 496 505 514 523 532 541 550 559 568 577 586 595 604 613 \
+   622 631 640 649 658 667 676 685 699 514 505 496 487 550 541 532 523 586 \
+   577 568 559 622 613 604 595 658 649 640 631 699 685 676 667 727 736 745 \
+   754 763 772 781 790 799 808 817 826 835 844 853 862 871 880 889 898 907 \
+   916 925 930 754 745 736 727 790 781 772 763 826 817 808 799 862 853 844 \
+   835 898 889 880 871 930 925 916 907))
+ )
+ (4 Atom
+  (A C ACL "8 O")
+  (A I faceFlags (1 0 0))
+  (A D XYZ (0 2.74648 6.0860500000000002))
+  (A I Id 3)
+  (A C Label "O3")
+  (A O SymChildren (15 24 33 42 51 60 69 78 87 96 105 114 123 132 141 150 159 \
+   168 177 186 195 204 220 33 24 15 4 69 60 51 42 105 96 87 78 141 132 123 \
+   114 177 168 159 150 220 204 195 186 246 255 264 273 282 291 300 309 318 \
+   327 336 345 354 363 372 381 390 399 408 417 426 435 444 460 273 264 255 \
+   246 309 300 291 282 345 336 327 318 381 372 363 354 417 408 399 390 460 \
+   444 435 426 486 495 504 513 522 531 540 549 558 567 576 585 594 603 612 \
+   621 630 639 648 657 666 675 684 700 513 504 495 486 549 540 531 522 585 \
+   576 567 558 621 612 603 594 657 648 639 630 700 684 675 666 726 735 744 \
+   753 762 771 780 789 798 807 816 825 834 843 852 861 870 879 888 897 906 \
+   915 924 931 753 744 735 726 789 780 771 762 825 816 807 798 861 852 843 \
+   834 897 888 879 870 931 924 915 906))
+ )
+ (10 Bond
+  (A O Atom1 2)
+  (A O Atom2 4)
+  (A I Id 5)
+  (A O SymChildren (18 27 36 45 54 63 72 81 90 99 108 117 126 135 144 153 162 \
+   171 180 189 198 207 221 36 27 18 10 72 63 54 45 108 99 90 81 144 135 126 \
+   117 180 171 162 153 221 207 198 189 249 258 267 276 285 294 303 312 321 \
+   330 339 348 357 366 375 384 393 402 411 420 429 438 447 461 276 267 258 \
+   249 312 303 294 285 348 339 330 321 384 375 366 357 420 411 402 393 461 \
+   447 438 429 489 498 507 516 525 534 543 552 561 570 579 588 597 606 615 \
+   624 633 642 651 660 669 678 687 701 516 507 498 489 552 543 534 525 588 \
+   579 570 561 624 615 606 597 660 651 642 633 701 687 678 669 729 738 747 \
+   756 765 774 783 792 801 810 819 828 837 846 855 864 873 882 891 900 909 \
+   918 927 932 756 747 738 729 792 783 774 765 828 819 810 801 864 855 846 \
+   837 900 891 882 873 932 927 918 909))
+ )
+ (5 Atom
+  (A C ACL "8 O")
+  (A I faceFlags (1 0 0))
+  (A D XYZ (0 3.6004399999999999 3.6324399999999999))
+  (A I Id 4)
+  (A C Label "O4")
+  (A O SymChildren (14 23 32 41 50 59 68 77 86 95 104 113 122 131 140 149 158 \
+   167 176 185 194 203 222 32 23 14 5 68 59 50 41 104 95 86 77 140 131 122 \
+   113 176 167 158 149 222 203 194 185 245 254 263 272 281 290 299 308 317 \
+   326 335 344 353 362 371 380 389 398 407 416 425 434 443 462 272 263 254 \
+   245 308 299 290 281 344 335 326 317 380 371 362 353 416 407 398 389 462 \
+   443 434 425 485 494 503 512 521 530 539 548 557 566 575 584 593 602 611 \
+   620 629 638 647 656 665 674 683 702 512 503 494 485 548 539 530 521 584 \
+   575 566 557 620 611 602 593 656 647 638 629 702 683 674 665 725 734 743 \
+   752 761 770 779 788 797 806 815 824 833 842 851 860 869 878 887 896 905 \
+   914 923 933 752 743 734 725 788 779 770 761 824 815 806 797 860 851 842 \
+   833 896 887 878 869 933 923 914 905))
+ )
+ (9 Bond
+  (A O Atom1 2)
+  (A O Atom2 5)
+  (A I Id 6)
+  (A O SymChildren (19 28 37 46 55 64 73 82 91 100 109 118 127 136 145 154 163 \
+   172 181 190 199 208 223 37 28 19 9 73 64 55 46 109 100 91 82 145 136 127 \
+   118 181 172 163 154 223 208 199 190 250 259 268 277 286 295 304 313 322 \
+   331 340 349 358 367 376 385 394 403 412 421 430 439 448 463 277 268 259 \
+   250 313 304 295 286 349 340 331 322 385 376 367 358 421 412 403 394 463 \
+   448 439 430 490 499 508 517 526 535 544 553 562 571 580 589 598 607 616 \
+   625 634 643 652 661 670 679 688 703 517 508 499 490 553 544 535 526 589 \
+   580 571 562 625 616 607 598 661 652 643 634 703 688 679 670 730 739 748 \
+   757 766 775 784 793 802 811 820 829 838 847 856 865 874 883 892 901 910 \
+   919 928 934 757 748 739 730 793 784 775 766 829 820 811 802 865 856 847 \
+   838 901 892 883 874 934 928 919 910))
+ )
+ (7 Bond
+  (A O Atom1 3)
+  (A O Atom2 5)
+  (A I Id 7)
+  (A O SymChildren (17 26 35 44 53 62 71 80 89 98 107 116 125 134 143 152 161 \
+   170 179 188 197 206 224 35 26 17 7 71 62 53 44 107 98 89 80 143 134 125 \
+   116 179 170 161 152 224 206 197 188 248 257 266 275 284 293 302 311 320 \
+   329 338 347 356 365 374 383 392 401 410 419 428 437 446 464 275 266 257 \
+   248 311 302 293 284 347 338 329 320 383 374 365 356 419 410 401 392 464 \
+   446 437 428 488 497 506 515 524 533 542 551 560 569 578 587 596 605 614 \
+   623 632 641 650 659 668 677 686 704 515 506 497 488 551 542 533 524 587 \
+   578 569 560 623 614 605 596 659 650 641 632 704 686 677 668 728 737 746 \
+   755 764 773 782 791 800 809 818 827 836 845 854 863 872 881 890 899 908 \
+   917 926 935 755 746 737 728 791 782 773 764 827 818 809 800 863 854 845 \
+   836 899 890 881 872 935 926 917 908))
+ )
+ (936 Bond
+  (A O Atom1 929)
+  (A O Atom2 937)
+  (A C SymType "Symmetry")
+ )
+ (937 Atom
+  (A I Id 552)
+  (A C SymType "Symmetry")
+ )
+ (929 Atom
+  (A I Id 548)
+  (A C SymType "Symmetry")
+ )
+ (930 Atom
+  (A I Id 549)
+  (A C SymType "Symmetry")
+ )
+ (931 Atom
+  (A I Id 550)
+  (A C SymType "Symmetry")
+ )
+ (932 Bond
+  (A O Atom1 929)
+  (A O Atom2 931)
+  (A C SymType "Symmetry")
+ )
+ (933 Atom
+  (A I Id 551)
+  (A C SymType "Symmetry")
+ )
+ (934 Bond
+  (A O Atom1 929)
+  (A O Atom2 933)
+  (A C SymType "Symmetry")
+ )
+ (935 Bond
+  (A O Atom1 930)
+  (A O Atom2 933)
+  (A C SymType "Symmetry")
+ )
+ (938 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 553)
+  (A C SymType "Symmetry")
+ )
+ (939 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 554)
+  (A C SymType "Symmetry")
+ )
+ (940 Atom
+  (A I Id 555)
+  (A C SymType "Symmetry")
+ )
+ (941 Atom
+  (A I Id 556)
+  (A C SymType "Symmetry")
+ )
+ (942 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 557)
+  (A C SymType "Symmetry")
+ )
+ (943 Atom
+  (A I Id 558)
+  (A C SymType "Symmetry")
+ )
+ (944 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 559)
+  (A C SymType "Symmetry")
+ )
+ (945 Atom
+  (A I Id 560)
+  (A C SymType "Symmetry")
+ )
+ (946 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 561)
+  (A C SymType "Symmetry")
+ )
+ (947 Atom
+  (A I Id 562)
+  (A C SymType "Symmetry")
+ )
+ (948 Atom
+  (A I Id 563)
+  (A C SymType "Symmetry")
+ )
+ (949 Atom
+  (A I Cell0Offset (0 0 1))
+  (A I Id 564)
+  (A C SymType "Symmetry")
+ )
+ (950 Atom
+  (A I Id 565)
+  (A C SymType "Symmetry")
+ )
+ (951 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 566)
+  (A C SymType "Symmetry")
+ )
+ (952 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 567)
+  (A C SymType "Symmetry")
+ )
+ (953 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 568)
+  (A C SymType "Symmetry")
+ )
+ (954 Atom
+  (A I Id 569)
+  (A C SymType "Symmetry")
+ )
+ (955 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 570)
+  (A C SymType "Symmetry")
+ )
+ (956 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 571)
+  (A C SymType "Symmetry")
+ )
+ (957 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 572)
+  (A C SymType "Symmetry")
+ )
+ (958 Atom
+  (A I Id 573)
+  (A C SymType "Symmetry")
+ )
+ (959 Atom
+  (A I Cell0Offset (0 -1 0))
+  (A I Id 574)
+  (A C SymType "Symmetry")
+ )
+ (960 Atom
+  (A I Cell0Offset (-1 0 0))
+  (A I Id 575)
+  (A C SymType "Symmetry")
+ )
+ (6 Atom
+  (A C ACL "8 O")
+  (A D XYZ (1.32402 1.43476 4.1935399999999996))
+  (A I Id 5)
+  (A C Label "O5")
+  (A O SymChildren (13 22 31 40 49 58 67 76 85 94 103 112 121 130 139 148 157 \
+   166 175 184 193 202 218 225 226 227 228 229 230 231 232 233 234 235 236 \
+   237 238 239 240 241 214 213 211 215 210 212 209 244 253 262 271 280 289 \
+   298 307 316 325 334 343 352 361 370 379 388 397 406 415 424 433 442 458 \
+   465 466 467 468 469 470 471 472 473 474 475 476 477 478 479 480 481 454 \
+   453 451 455 450 452 449 484 493 502 511 520 529 538 547 556 565 574 583 \
+   592 601 610 619 628 637 646 655 664 673 682 698 705 706 707 708 709 710 \
+   711 712 713 714 715 716 717 718 719 720 721 694 693 691 695 690 692 689 \
+   724 733 742 751 760 769 778 787 796 805 814 823 832 841 850 859 868 877 \
+   886 895 904 913 922 937 938 939 940 941 942 943 944 945 946 947 948 949 \
+   950 951 952 953 954 955 956 957 958 959 960 961))
+ )
+ (8 Bond
+  (A O Atom1 2)
+  (A O Atom2 6)
+  (A I Id 8)
+  (A O SymChildren (11 20 29 38 47 56 65 74 83 92 101 110 119 128 137 146 155 \
+   164 173 182 191 200 216 962 963 964 965 966 967 968 969 970 971 972 973 \
+   974 975 976 977 978 979 980 981 982 983 984 985 242 251 260 269 278 287 \
+   296 305 314 323 332 341 350 359 368 377 386 395 404 413 422 431 440 456 \
+   986 987 988 989 990 991 992 993 994 995 996 997 998 999 1000 1001 1002 \
+   1003 1004 1005 1006 1007 1008 1009 482 491 500 509 518 527 536 545 554 563 \
+   572 581 590 599 608 617 626 635 644 653 662 671 680 696 1010 1011 1012 \
+   1013 1014 1015 1016 1017 1018 1019 1020 1021 1022 1023 1024 1025 1026 1027 \
+   1028 1029 1030 1031 1032 1033 722 731 740 749 758 767 776 785 794 803 812 \
+   821 830 839 848 857 866 875 884 893 902 911 920 936 1034 1035 1036 1037 \
+   1038 1039 1040 1041 1042 1043 1044 1045 1046 1047 1048 1049 1050 1051 1052 \
+   1053 1054 1055 1056 1057))
+ )
+ (961 Atom
+  (A I Cell0Offset (-1 -1 0))
+  (A I Id 576)
+  (A C SymType "Symmetry")
+ )
+ (962 Bond
+  (A O Atom1 30)
+  (A O Atom2 225)
+  (A C SymType "Symmetry")
+ )
+ (963 Bond
+  (A O Atom1 21)
+  (A O Atom2 226)
+  (A C SymType "Symmetry")
+ )
+ (964 Bond
+  (A O Atom1 12)
+  (A O Atom2 227)
+  (A C SymType "Symmetry")
+ )
+ (965 Bond
+  (A O Atom1 2)
+  (A O Atom2 228)
+  (A C SymType "Symmetry")
+ )
+ (966 Bond
+  (A O Atom1 66)
+  (A O Atom2 229)
+  (A C SymType "Symmetry")
+ )
+ (967 Bond
+  (A O Atom1 57)
+  (A O Atom2 230)
+  (A C SymType "Symmetry")
+ )
+ (968 Bond
+  (A O Atom1 48)
+  (A O Atom2 231)
+  (A C SymType "Symmetry")
+ )
+ (969 Bond
+  (A O Atom1 39)
+  (A O Atom2 232)
+  (A C SymType "Symmetry")
+ )
+ (970 Bond
+  (A O Atom1 102)
+  (A O Atom2 233)
+  (A C SymType "Symmetry")
+ )
+ (971 Bond
+  (A O Atom1 93)
+  (A O Atom2 234)
+  (A C SymType "Symmetry")
+ )
+ (972 Bond
+  (A O Atom1 84)
+  (A O Atom2 235)
+  (A C SymType "Symmetry")
+ )
+ (973 Bond
+  (A O Atom1 75)
+  (A O Atom2 236)
+  (A C SymType "Symmetry")
+ )
+ (974 Bond
+  (A O Atom1 138)
+  (A O Atom2 237)
+  (A C SymType "Symmetry")
+ )
+ (975 Bond
+  (A O Atom1 129)
+  (A O Atom2 238)
+  (A C SymType "Symmetry")
+ )
+ (976 Bond
+  (A O Atom1 120)
+  (A O Atom2 239)
+  (A C SymType "Symmetry")
+ )
+ (977 Bond
+  (A O Atom1 111)
+  (A O Atom2 240)
+  (A C SymType "Symmetry")
+ )
+ (978 Bond
+  (A O Atom1 174)
+  (A O Atom2 241)
+  (A C SymType "Symmetry")
+ )
+ (979 Bond
+  (A O Atom1 165)
+  (A O Atom2 214)
+  (A C SymType "Symmetry")
+ )
+ (980 Bond
+  (A O Atom1 156)
+  (A O Atom2 213)
+  (A C SymType "Symmetry")
+ )
+ (981 Bond
+  (A O Atom1 147)
+  (A O Atom2 211)
+  (A C SymType "Symmetry")
+ )
+ (982 Bond
+  (A O Atom1 217)
+  (A O Atom2 215)
+  (A C SymType "Symmetry")
+ )
+ (983 Bond
+  (A O Atom1 201)
+  (A O Atom2 210)
+  (A C SymType "Symmetry")
+ )
+ (984 Bond
+  (A O Atom1 192)
+  (A O Atom2 212)
+  (A C SymType "Symmetry")
+ )
+ (985 Bond
+  (A O Atom1 183)
+  (A O Atom2 209)
+  (A C SymType "Symmetry")
+ )
+ (986 Bond
+  (A O Atom1 270)
+  (A O Atom2 465)
+  (A C SymType "Symmetry")
+ )
+ (987 Bond
+  (A O Atom1 261)
+  (A O Atom2 466)
+  (A C SymType "Symmetry")
+ )
+ (988 Bond
+  (A O Atom1 252)
+  (A O Atom2 467)
+  (A C SymType "Symmetry")
+ )
+ (989 Bond
+  (A O Atom1 243)
+  (A O Atom2 468)
+  (A C SymType "Symmetry")
+ )
+ (990 Bond
+  (A O Atom1 306)
+  (A O Atom2 469)
+  (A C SymType "Symmetry")
+ )
+ (991 Bond
+  (A O Atom1 297)
+  (A O Atom2 470)
+  (A C SymType "Symmetry")
+ )
+ (992 Bond
+  (A O Atom1 288)
+  (A O Atom2 471)
+  (A C SymType "Symmetry")
+ )
+ (993 Bond
+  (A O Atom1 279)
+  (A O Atom2 472)
+  (A C SymType "Symmetry")
+ )
+ (994 Bond
+  (A O Atom1 342)
+  (A O Atom2 473)
+  (A C SymType "Symmetry")
+ )
+ (995 Bond
+  (A O Atom1 333)
+  (A O Atom2 474)
+  (A C SymType "Symmetry")
+ )
+ (996 Bond
+  (A O Atom1 324)
+  (A O Atom2 475)
+  (A C SymType "Symmetry")
+ )
+ (997 Bond
+  (A O Atom1 315)
+  (A O Atom2 476)
+  (A C SymType "Symmetry")
+ )
+ (998 Bond
+  (A O Atom1 378)
+  (A O Atom2 477)
+  (A C SymType "Symmetry")
+ )
+ (999 Bond
+  (A O Atom1 369)
+  (A O Atom2 478)
+  (A C SymType "Symmetry")
+ )
+ (1000 Bond
+  (A O Atom1 360)
+  (A O Atom2 479)
+  (A C SymType "Symmetry")
+ )
+ (1001 Bond
+  (A O Atom1 351)
+  (A O Atom2 480)
+  (A C SymType "Symmetry")
+ )
+ (1002 Bond
+  (A O Atom1 414)
+  (A O Atom2 481)
+  (A C SymType "Symmetry")
+ )
+ (1003 Bond
+  (A O Atom1 405)
+  (A O Atom2 454)
+  (A C SymType "Symmetry")
+ )
+ (1004 Bond
+  (A O Atom1 396)
+  (A O Atom2 453)
+  (A C SymType "Symmetry")
+ )
+ (1005 Bond
+  (A O Atom1 387)
+  (A O Atom2 451)
+  (A C SymType "Symmetry")
+ )
+ (1006 Bond
+  (A O Atom1 457)
+  (A O Atom2 455)
+  (A C SymType "Symmetry")
+ )
+ (1007 Bond
+  (A O Atom1 441)
+  (A O Atom2 450)
+  (A C SymType "Symmetry")
+ )
+ (1008 Bond
+  (A O Atom1 432)
+  (A O Atom2 452)
+  (A C SymType "Symmetry")
+ )
+ (1009 Bond
+  (A O Atom1 423)
+  (A O Atom2 449)
+  (A C SymType "Symmetry")
+ )
+ (1010 Bond
+  (A O Atom1 510)
+  (A O Atom2 705)
+  (A C SymType "Symmetry")
+ )
+ (1011 Bond
+  (A O Atom1 501)
+  (A O Atom2 706)
+  (A C SymType "Symmetry")
+ )
+ (1012 Bond
+  (A O Atom1 492)
+  (A O Atom2 707)
+  (A C SymType "Symmetry")
+ )
+ (1013 Bond
+  (A O Atom1 483)
+  (A O Atom2 708)
+  (A C SymType "Symmetry")
+ )
+ (1014 Bond
+  (A O Atom1 546)
+  (A O Atom2 709)
+  (A C SymType "Symmetry")
+ )
+ (1015 Bond
+  (A O Atom1 537)
+  (A O Atom2 710)
+  (A C SymType "Symmetry")
+ )
+ (1016 Bond
+  (A O Atom1 528)
+  (A O Atom2 711)
+  (A C SymType "Symmetry")
+ )
+ (1017 Bond
+  (A O Atom1 519)
+  (A O Atom2 712)
+  (A C SymType "Symmetry")
+ )
+ (1018 Bond
+  (A O Atom1 582)
+  (A O Atom2 713)
+  (A C SymType "Symmetry")
+ )
+ (1019 Bond
+  (A O Atom1 573)
+  (A O Atom2 714)
+  (A C SymType "Symmetry")
+ )
+ (1020 Bond
+  (A O Atom1 564)
+  (A O Atom2 715)
+  (A C SymType "Symmetry")
+ )
+ (1021 Bond
+  (A O Atom1 555)
+  (A O Atom2 716)
+  (A C SymType "Symmetry")
+ )
+ (1022 Bond
+  (A O Atom1 618)
+  (A O Atom2 717)
+  (A C SymType "Symmetry")
+ )
+ (1023 Bond
+  (A O Atom1 609)
+  (A O Atom2 718)
+  (A C SymType "Symmetry")
+ )
+ (1024 Bond
+  (A O Atom1 600)
+  (A O Atom2 719)
+  (A C SymType "Symmetry")
+ )
+ (1025 Bond
+  (A O Atom1 591)
+  (A O Atom2 720)
+  (A C SymType "Symmetry")
+ )
+ (1026 Bond
+  (A O Atom1 654)
+  (A O Atom2 721)
+  (A C SymType "Symmetry")
+ )
+ (1027 Bond
+  (A O Atom1 645)
+  (A O Atom2 694)
+  (A C SymType "Symmetry")
+ )
+ (1028 Bond
+  (A O Atom1 636)
+  (A O Atom2 693)
+  (A C SymType "Symmetry")
+ )
+ (1029 Bond
+  (A O Atom1 627)
+  (A O Atom2 691)
+  (A C SymType "Symmetry")
+ )
+ (1030 Bond
+  (A O Atom1 697)
+  (A O Atom2 695)
+  (A C SymType "Symmetry")
+ )
+ (1031 Bond
+  (A O Atom1 681)
+  (A O Atom2 690)
+  (A C SymType "Symmetry")
+ )
+ (1032 Bond
+  (A O Atom1 672)
+  (A O Atom2 692)
+  (A C SymType "Symmetry")
+ )
+ (1033 Bond
+  (A O Atom1 663)
+  (A O Atom2 689)
+  (A C SymType "Symmetry")
+ )
+ (1034 Bond
+  (A O Atom1 750)
+  (A O Atom2 938)
+  (A C SymType "Symmetry")
+ )
+ (1035 Bond
+  (A O Atom1 741)
+  (A O Atom2 939)
+  (A C SymType "Symmetry")
+ )
+ (1036 Bond
+  (A O Atom1 732)
+  (A O Atom2 940)
+  (A C SymType "Symmetry")
+ )
+ (1037 Bond
+  (A O Atom1 723)
+  (A O Atom2 941)
+  (A C SymType "Symmetry")
+ )
+ (1038 Bond
+  (A O Atom1 786)
+  (A O Atom2 942)
+  (A C SymType "Symmetry")
+ )
+ (1039 Bond
+  (A O Atom1 777)
+  (A O Atom2 943)
+  (A C SymType "Symmetry")
+ )
+ (1040 Bond
+  (A O Atom1 768)
+  (A O Atom2 944)
+  (A C SymType "Symmetry")
+ )
+ (1041 Bond
+  (A O Atom1 759)
+  (A O Atom2 945)
+  (A C SymType "Symmetry")
+ )
+ (1042 Bond
+  (A O Atom1 822)
+  (A O Atom2 946)
+  (A C SymType "Symmetry")
+ )
+ (1043 Bond
+  (A O Atom1 813)
+  (A O Atom2 947)
+  (A C SymType "Symmetry")
+ )
+ (1044 Bond
+  (A O Atom1 804)
+  (A O Atom2 948)
+  (A C SymType "Symmetry")
+ )
+ (1045 Bond
+  (A O Atom1 795)
+  (A O Atom2 949)
+  (A C SymType "Symmetry")
+ )
+ (1046 Bond
+  (A O Atom1 858)
+  (A O Atom2 950)
+  (A C SymType "Symmetry")
+ )
+ (1047 Bond
+  (A O Atom1 849)
+  (A O Atom2 951)
+  (A C SymType "Symmetry")
+ )
+ (1048 Bond
+  (A O Atom1 840)
+  (A O Atom2 952)
+  (A C SymType "Symmetry")
+ )
+ (1049 Bond
+  (A O Atom1 831)
+  (A O Atom2 953)
+  (A C SymType "Symmetry")
+ )
+ (1050 Bond
+  (A O Atom1 894)
+  (A O Atom2 954)
+  (A C SymType "Symmetry")
+ )
+ (1051 Bond
+  (A O Atom1 885)
+  (A O Atom2 955)
+  (A C SymType "Symmetry")
+ )
+ (1052 Bond
+  (A O Atom1 876)
+  (A O Atom2 956)
+  (A C SymType "Symmetry")
+ )
+ (1053 Bond
+  (A O Atom1 867)
+  (A O Atom2 957)
+  (A C SymType "Symmetry")
+ )
+ (1054 Bond
+  (A O Atom1 929)
+  (A O Atom2 958)
+  (A C SymType "Symmetry")
+ )
+ (1055 Bond
+  (A O Atom1 921)
+  (A O Atom2 959)
+  (A C SymType "Symmetry")
+ )
+ (1056 Bond
+  (A O Atom1 912)
+  (A O Atom2 960)
+  (A C SymType "Symmetry")
+ )
+ (1057 Bond
+  (A O Atom1 903)
+  (A O Atom2 961)
+  (A C SymType "Symmetry")
+ )
+ (1058 Bond
+  (A O Atom1 3)
+  (A O Atom2 76)
+  (A O SymChildren (1059 1060 1061 1062 1063 1064 1065 1066 1067 1068 1069 \
+   1070 1071 1072 1073 1074 1075 1076 1077 1078 1079 1080 1081 1082 1083 1084 \
+   1085 1086 1087 1088 1089 1090 1091 1092 1093 1094 1095 1096 1097 1098 1099 \
+   1100 1101 1102 1103 1104 1105 1106 1107 1108 1109 1110 1111 1112 1113 1114 \
+   1115 1116 1117 1118 1119 1120 1121 1122 1123 1124 1125 1126 1127 1128 1129 \
+   1130 1131 1132 1133 1134 1135 1136 1137 1138 1139 1140 1141 1142 1143 1144 \
+   1145 1146 1147 1148 1149 1150 1151 1152 1153 1154 1155 1156 1157 1158 1159 \
+   1160 1161 1162 1163 1164 1165 1166 1167 1168 1169 1170 1171 1172 1173 1174 \
+   1175 1176 1177 1178 1179 1180 1181 1182 1183 1184 1185 1186 1187 1188 1189 \
+   1190 1191 1192 1193 1194 1195 1196 1197 1198 1199 1200 1201 1202 1203 1204 \
+   1205 1206 1207 1208 1209 1210 1211 1212 1213 1214 1215 1216 1217 1218 1219 \
+   1220 1221 1222 1223 1224 1225 1226 1227 1228 1229 1230 1231 1232 1233 1234 \
+   1235 1236 1237 1238 1239 1240 1241 1242 1243 1244 1245 1246 1247 1248 1249))
+ )
+ (1059 Bond
+  (A O Atom1 16)
+  (A O Atom2 103)
+  (A C SymType "Symmetry")
+ )
+ (1060 Bond
+  (A O Atom1 25)
+  (A O Atom2 85)
+  (A C SymType "Symmetry")
+ )
+ (1061 Bond
+  (A O Atom1 34)
+  (A O Atom2 94)
+  (A C SymType "Symmetry")
+ )
+ (1062 Bond
+  (A O Atom1 43)
+  (A O Atom2 6)
+  (A C SymType "Symmetry")
+ )
+ (1063 Bond
+  (A O Atom1 52)
+  (A O Atom2 31)
+  (A C SymType "Symmetry")
+ )
+ (1064 Bond
+  (A O Atom1 61)
+  (A O Atom2 13)
+  (A C SymType "Symmetry")
+ )
+ (1065 Bond
+  (A O Atom1 70)
+  (A O Atom2 22)
+  (A C SymType "Symmetry")
+ )
+ (1066 Bond
+  (A O Atom1 79)
+  (A O Atom2 40)
+  (A C SymType "Symmetry")
+ )
+ (1067 Bond
+  (A O Atom1 88)
+  (A O Atom2 67)
+  (A C SymType "Symmetry")
+ )
+ (1068 Bond
+  (A O Atom1 97)
+  (A O Atom2 49)
+  (A C SymType "Symmetry")
+ )
+ (1069 Bond
+  (A O Atom1 106)
+  (A O Atom2 58)
+  (A C SymType "Symmetry")
+ )
+ (1070 Bond
+  (A O Atom1 115)
+  (A O Atom2 184)
+  (A C SymType "Symmetry")
+ )
+ (1071 Bond
+  (A O Atom1 124)
+  (A O Atom2 218)
+  (A C SymType "Symmetry")
+ )
+ (1072 Bond
+  (A O Atom1 133)
+  (A O Atom2 193)
+  (A C SymType "Symmetry")
+ )
+ (1073 Bond
+  (A O Atom1 142)
+  (A O Atom2 202)
+  (A C SymType "Symmetry")
+ )
+ (1074 Bond
+  (A O Atom1 151)
+  (A O Atom2 112)
+  (A C SymType "Symmetry")
+ )
+ (1075 Bond
+  (A O Atom1 160)
+  (A O Atom2 139)
+  (A C SymType "Symmetry")
+ )
+ (1076 Bond
+  (A O Atom1 169)
+  (A O Atom2 121)
+  (A C SymType "Symmetry")
+ )
+ (1077 Bond
+  (A O Atom1 178)
+  (A O Atom2 130)
+  (A C SymType "Symmetry")
+ )
+ (1078 Bond
+  (A O Atom1 187)
+  (A O Atom2 148)
+  (A C SymType "Symmetry")
+ )
+ (1079 Bond
+  (A O Atom1 196)
+  (A O Atom2 175)
+  (A C SymType "Symmetry")
+ )
+ (1080 Bond
+  (A O Atom1 205)
+  (A O Atom2 157)
+  (A C SymType "Symmetry")
+ )
+ (1081 Bond
+  (A O Atom1 219)
+  (A O Atom2 166)
+  (A C SymType "Symmetry")
+ )
+ (1082 Bond
+  (A O Atom1 34)
+  (A O Atom2 233)
+  (A C SymType "Symmetry")
+ )
+ (1083 Bond
+  (A O Atom1 25)
+  (A O Atom2 236)
+  (A C SymType "Symmetry")
+ )
+ (1084 Bond
+  (A O Atom1 16)
+  (A O Atom2 234)
+  (A C SymType "Symmetry")
+ )
+ (1085 Bond
+  (A O Atom1 3)
+  (A O Atom2 235)
+  (A C SymType "Symmetry")
+ )
+ (1086 Bond
+  (A O Atom1 70)
+  (A O Atom2 225)
+  (A C SymType "Symmetry")
+ )
+ (1087 Bond
+  (A O Atom1 61)
+  (A O Atom2 228)
+  (A C SymType "Symmetry")
+ )
+ (1088 Bond
+  (A O Atom1 52)
+  (A O Atom2 226)
+  (A C SymType "Symmetry")
+ )
+ (1089 Bond
+  (A O Atom1 43)
+  (A O Atom2 227)
+  (A C SymType "Symmetry")
+ )
+ (1090 Bond
+  (A O Atom1 106)
+  (A O Atom2 229)
+  (A C SymType "Symmetry")
+ )
+ (1091 Bond
+  (A O Atom1 97)
+  (A O Atom2 232)
+  (A C SymType "Symmetry")
+ )
+ (1092 Bond
+  (A O Atom1 88)
+  (A O Atom2 230)
+  (A C SymType "Symmetry")
+ )
+ (1093 Bond
+  (A O Atom1 79)
+  (A O Atom2 231)
+  (A C SymType "Symmetry")
+ )
+ (1094 Bond
+  (A O Atom1 142)
+  (A O Atom2 215)
+  (A C SymType "Symmetry")
+ )
+ (1095 Bond
+  (A O Atom1 133)
+  (A O Atom2 209)
+  (A C SymType "Symmetry")
+ )
+ (1096 Bond
+  (A O Atom1 124)
+  (A O Atom2 210)
+  (A C SymType "Symmetry")
+ )
+ (1097 Bond
+  (A O Atom1 115)
+  (A O Atom2 212)
+  (A C SymType "Symmetry")
+ )
+ (1098 Bond
+  (A O Atom1 178)
+  (A O Atom2 237)
+  (A C SymType "Symmetry")
+ )
+ (1099 Bond
+  (A O Atom1 169)
+  (A O Atom2 240)
+  (A C SymType "Symmetry")
+ )
+ (1100 Bond
+  (A O Atom1 160)
+  (A O Atom2 238)
+  (A C SymType "Symmetry")
+ )
+ (1101 Bond
+  (A O Atom1 151)
+  (A O Atom2 239)
+  (A C SymType "Symmetry")
+ )
+ (1102 Bond
+  (A O Atom1 219)
+  (A O Atom2 241)
+  (A C SymType "Symmetry")
+ )
+ (1103 Bond
+  (A O Atom1 205)
+  (A O Atom2 211)
+  (A C SymType "Symmetry")
+ )
+ (1104 Bond
+  (A O Atom1 196)
+  (A O Atom2 214)
+  (A C SymType "Symmetry")
+ )
+ (1105 Bond
+  (A O Atom1 187)
+  (A O Atom2 213)
+  (A C SymType "Symmetry")
+ )
+ (1106 Bond
+  (A O Atom1 247)
+  (A O Atom2 316)
+  (A C SymType "Symmetry")
+ )
+ (1107 Bond
+  (A O Atom1 256)
+  (A O Atom2 343)
+  (A C SymType "Symmetry")
+ )
+ (1108 Bond
+  (A O Atom1 265)
+  (A O Atom2 325)
+  (A C SymType "Symmetry")
+ )
+ (1109 Bond
+  (A O Atom1 274)
+  (A O Atom2 334)
+  (A C SymType "Symmetry")
+ )
+ (1110 Bond
+  (A O Atom1 283)
+  (A O Atom2 244)
+  (A C SymType "Symmetry")
+ )
+ (1111 Bond
+  (A O Atom1 292)
+  (A O Atom2 271)
+  (A C SymType "Symmetry")
+ )
+ (1112 Bond
+  (A O Atom1 301)
+  (A O Atom2 253)
+  (A C SymType "Symmetry")
+ )
+ (1113 Bond
+  (A O Atom1 310)
+  (A O Atom2 262)
+  (A C SymType "Symmetry")
+ )
+ (1114 Bond
+  (A O Atom1 319)
+  (A O Atom2 280)
+  (A C SymType "Symmetry")
+ )
+ (1115 Bond
+  (A O Atom1 328)
+  (A O Atom2 307)
+  (A C SymType "Symmetry")
+ )
+ (1116 Bond
+  (A O Atom1 337)
+  (A O Atom2 289)
+  (A C SymType "Symmetry")
+ )
+ (1117 Bond
+  (A O Atom1 346)
+  (A O Atom2 298)
+  (A C SymType "Symmetry")
+ )
+ (1118 Bond
+  (A O Atom1 355)
+  (A O Atom2 424)
+  (A C SymType "Symmetry")
+ )
+ (1119 Bond
+  (A O Atom1 364)
+  (A O Atom2 458)
+  (A C SymType "Symmetry")
+ )
+ (1120 Bond
+  (A O Atom1 373)
+  (A O Atom2 433)
+  (A C SymType "Symmetry")
+ )
+ (1121 Bond
+  (A O Atom1 382)
+  (A O Atom2 442)
+  (A C SymType "Symmetry")
+ )
+ (1122 Bond
+  (A O Atom1 391)
+  (A O Atom2 352)
+  (A C SymType "Symmetry")
+ )
+ (1123 Bond
+  (A O Atom1 400)
+  (A O Atom2 379)
+  (A C SymType "Symmetry")
+ )
+ (1124 Bond
+  (A O Atom1 409)
+  (A O Atom2 361)
+  (A C SymType "Symmetry")
+ )
+ (1125 Bond
+  (A O Atom1 418)
+  (A O Atom2 370)
+  (A C SymType "Symmetry")
+ )
+ (1126 Bond
+  (A O Atom1 427)
+  (A O Atom2 388)
+  (A C SymType "Symmetry")
+ )
+ (1127 Bond
+  (A O Atom1 436)
+  (A O Atom2 415)
+  (A C SymType "Symmetry")
+ )
+ (1128 Bond
+  (A O Atom1 445)
+  (A O Atom2 397)
+  (A C SymType "Symmetry")
+ )
+ (1129 Bond
+  (A O Atom1 459)
+  (A O Atom2 406)
+  (A C SymType "Symmetry")
+ )
+ (1130 Bond
+  (A O Atom1 274)
+  (A O Atom2 473)
+  (A C SymType "Symmetry")
+ )
+ (1131 Bond
+  (A O Atom1 265)
+  (A O Atom2 476)
+  (A C SymType "Symmetry")
+ )
+ (1132 Bond
+  (A O Atom1 256)
+  (A O Atom2 474)
+  (A C SymType "Symmetry")
+ )
+ (1133 Bond
+  (A O Atom1 247)
+  (A O Atom2 475)
+  (A C SymType "Symmetry")
+ )
+ (1134 Bond
+  (A O Atom1 310)
+  (A O Atom2 465)
+  (A C SymType "Symmetry")
+ )
+ (1135 Bond
+  (A O Atom1 301)
+  (A O Atom2 468)
+  (A C SymType "Symmetry")
+ )
+ (1136 Bond
+  (A O Atom1 292)
+  (A O Atom2 466)
+  (A C SymType "Symmetry")
+ )
+ (1137 Bond
+  (A O Atom1 283)
+  (A O Atom2 467)
+  (A C SymType "Symmetry")
+ )
+ (1138 Bond
+  (A O Atom1 346)
+  (A O Atom2 469)
+  (A C SymType "Symmetry")
+ )
+ (1139 Bond
+  (A O Atom1 337)
+  (A O Atom2 472)
+  (A C SymType "Symmetry")
+ )
+ (1140 Bond
+  (A O Atom1 328)
+  (A O Atom2 470)
+  (A C SymType "Symmetry")
+ )
+ (1141 Bond
+  (A O Atom1 319)
+  (A O Atom2 471)
+  (A C SymType "Symmetry")
+ )
+ (1142 Bond
+  (A O Atom1 382)
+  (A O Atom2 455)
+  (A C SymType "Symmetry")
+ )
+ (1143 Bond
+  (A O Atom1 373)
+  (A O Atom2 449)
+  (A C SymType "Symmetry")
+ )
+ (1144 Bond
+  (A O Atom1 364)
+  (A O Atom2 450)
+  (A C SymType "Symmetry")
+ )
+ (1145 Bond
+  (A O Atom1 355)
+  (A O Atom2 452)
+  (A C SymType "Symmetry")
+ )
+ (1146 Bond
+  (A O Atom1 418)
+  (A O Atom2 477)
+  (A C SymType "Symmetry")
+ )
+ (1147 Bond
+  (A O Atom1 409)
+  (A O Atom2 480)
+  (A C SymType "Symmetry")
+ )
+ (1148 Bond
+  (A O Atom1 400)
+  (A O Atom2 478)
+  (A C SymType "Symmetry")
+ )
+ (1149 Bond
+  (A O Atom1 391)
+  (A O Atom2 479)
+  (A C SymType "Symmetry")
+ )
+ (1150 Bond
+  (A O Atom1 459)
+  (A O Atom2 481)
+  (A C SymType "Symmetry")
+ )
+ (1151 Bond
+  (A O Atom1 445)
+  (A O Atom2 451)
+  (A C SymType "Symmetry")
+ )
+ (1152 Bond
+  (A O Atom1 436)
+  (A O Atom2 454)
+  (A C SymType "Symmetry")
+ )
+ (1153 Bond
+  (A O Atom1 427)
+  (A O Atom2 453)
+  (A C SymType "Symmetry")
+ )
+ (1154 Bond
+  (A O Atom1 487)
+  (A O Atom2 556)
+  (A C SymType "Symmetry")
+ )
+ (1155 Bond
+  (A O Atom1 496)
+  (A O Atom2 583)
+  (A C SymType "Symmetry")
+ )
+ (1156 Bond
+  (A O Atom1 505)
+  (A O Atom2 565)
+  (A C SymType "Symmetry")
+ )
+ (1157 Bond
+  (A O Atom1 514)
+  (A O Atom2 574)
+  (A C SymType "Symmetry")
+ )
+ (1158 Bond
+  (A O Atom1 523)
+  (A O Atom2 484)
+  (A C SymType "Symmetry")
+ )
+ (1159 Bond
+  (A O Atom1 532)
+  (A O Atom2 511)
+  (A C SymType "Symmetry")
+ )
+ (1160 Bond
+  (A O Atom1 541)
+  (A O Atom2 493)
+  (A C SymType "Symmetry")
+ )
+ (1161 Bond
+  (A O Atom1 550)
+  (A O Atom2 502)
+  (A C SymType "Symmetry")
+ )
+ (1162 Bond
+  (A O Atom1 559)
+  (A O Atom2 520)
+  (A C SymType "Symmetry")
+ )
+ (1163 Bond
+  (A O Atom1 568)
+  (A O Atom2 547)
+  (A C SymType "Symmetry")
+ )
+ (1164 Bond
+  (A O Atom1 577)
+  (A O Atom2 529)
+  (A C SymType "Symmetry")
+ )
+ (1165 Bond
+  (A O Atom1 586)
+  (A O Atom2 538)
+  (A C SymType "Symmetry")
+ )
+ (1166 Bond
+  (A O Atom1 595)
+  (A O Atom2 664)
+  (A C SymType "Symmetry")
+ )
+ (1167 Bond
+  (A O Atom1 604)
+  (A O Atom2 698)
+  (A C SymType "Symmetry")
+ )
+ (1168 Bond
+  (A O Atom1 613)
+  (A O Atom2 673)
+  (A C SymType "Symmetry")
+ )
+ (1169 Bond
+  (A O Atom1 622)
+  (A O Atom2 682)
+  (A C SymType "Symmetry")
+ )
+ (1170 Bond
+  (A O Atom1 631)
+  (A O Atom2 592)
+  (A C SymType "Symmetry")
+ )
+ (1171 Bond
+  (A O Atom1 640)
+  (A O Atom2 619)
+  (A C SymType "Symmetry")
+ )
+ (1172 Bond
+  (A O Atom1 649)
+  (A O Atom2 601)
+  (A C SymType "Symmetry")
+ )
+ (1173 Bond
+  (A O Atom1 658)
+  (A O Atom2 610)
+  (A C SymType "Symmetry")
+ )
+ (1174 Bond
+  (A O Atom1 667)
+  (A O Atom2 628)
+  (A C SymType "Symmetry")
+ )
+ (1175 Bond
+  (A O Atom1 676)
+  (A O Atom2 655)
+  (A C SymType "Symmetry")
+ )
+ (1176 Bond
+  (A O Atom1 685)
+  (A O Atom2 637)
+  (A C SymType "Symmetry")
+ )
+ (1177 Bond
+  (A O Atom1 699)
+  (A O Atom2 646)
+  (A C SymType "Symmetry")
+ )
+ (1178 Bond
+  (A O Atom1 514)
+  (A O Atom2 713)
+  (A C SymType "Symmetry")
+ )
+ (1179 Bond
+  (A O Atom1 505)
+  (A O Atom2 716)
+  (A C SymType "Symmetry")
+ )
+ (1180 Bond
+  (A O Atom1 496)
+  (A O Atom2 714)
+  (A C SymType "Symmetry")
+ )
+ (1181 Bond
+  (A O Atom1 487)
+  (A O Atom2 715)
+  (A C SymType "Symmetry")
+ )
+ (1182 Bond
+  (A O Atom1 550)
+  (A O Atom2 705)
+  (A C SymType "Symmetry")
+ )
+ (1183 Bond
+  (A O Atom1 541)
+  (A O Atom2 708)
+  (A C SymType "Symmetry")
+ )
+ (1184 Bond
+  (A O Atom1 532)
+  (A O Atom2 706)
+  (A C SymType "Symmetry")
+ )
+ (1185 Bond
+  (A O Atom1 523)
+  (A O Atom2 707)
+  (A C SymType "Symmetry")
+ )
+ (1186 Bond
+  (A O Atom1 586)
+  (A O Atom2 709)
+  (A C SymType "Symmetry")
+ )
+ (1187 Bond
+  (A O Atom1 577)
+  (A O Atom2 712)
+  (A C SymType "Symmetry")
+ )
+ (1188 Bond
+  (A O Atom1 568)
+  (A O Atom2 710)
+  (A C SymType "Symmetry")
+ )
+ (1189 Bond
+  (A O Atom1 559)
+  (A O Atom2 711)
+  (A C SymType "Symmetry")
+ )
+ (1190 Bond
+  (A O Atom1 622)
+  (A O Atom2 695)
+  (A C SymType "Symmetry")
+ )
+ (1191 Bond
+  (A O Atom1 613)
+  (A O Atom2 689)
+  (A C SymType "Symmetry")
+ )
+ (1192 Bond
+  (A O Atom1 604)
+  (A O Atom2 690)
+  (A C SymType "Symmetry")
+ )
+ (1193 Bond
+  (A O Atom1 595)
+  (A O Atom2 692)
+  (A C SymType "Symmetry")
+ )
+ (1194 Bond
+  (A O Atom1 658)
+  (A O Atom2 717)
+  (A C SymType "Symmetry")
+ )
+ (1195 Bond
+  (A O Atom1 649)
+  (A O Atom2 720)
+  (A C SymType "Symmetry")
+ )
+ (1196 Bond
+  (A O Atom1 640)
+  (A O Atom2 718)
+  (A C SymType "Symmetry")
+ )
+ (1197 Bond
+  (A O Atom1 631)
+  (A O Atom2 719)
+  (A C SymType "Symmetry")
+ )
+ (1198 Bond
+  (A O Atom1 699)
+  (A O Atom2 721)
+  (A C SymType "Symmetry")
+ )
+ (1199 Bond
+  (A O Atom1 685)
+  (A O Atom2 691)
+  (A C SymType "Symmetry")
+ )
+ (1200 Bond
+  (A O Atom1 676)
+  (A O Atom2 694)
+  (A C SymType "Symmetry")
+ )
+ (1201 Bond
+  (A O Atom1 667)
+  (A O Atom2 693)
+  (A C SymType "Symmetry")
+ )
+ (1202 Bond
+  (A O Atom1 727)
+  (A O Atom2 796)
+  (A C SymType "Symmetry")
+ )
+ (1203 Bond
+  (A O Atom1 736)
+  (A O Atom2 823)
+  (A C SymType "Symmetry")
+ )
+ (1204 Bond
+  (A O Atom1 745)
+  (A O Atom2 805)
+  (A C SymType "Symmetry")
+ )
+ (1205 Bond
+  (A O Atom1 754)
+  (A O Atom2 814)
+  (A C SymType "Symmetry")
+ )
+ (1206 Bond
+  (A O Atom1 763)
+  (A O Atom2 724)
+  (A C SymType "Symmetry")
+ )
+ (1207 Bond
+  (A O Atom1 772)
+  (A O Atom2 751)
+  (A C SymType "Symmetry")
+ )
+ (1208 Bond
+  (A O Atom1 781)
+  (A O Atom2 733)
+  (A C SymType "Symmetry")
+ )
+ (1209 Bond
+  (A O Atom1 790)
+  (A O Atom2 742)
+  (A C SymType "Symmetry")
+ )
+ (1210 Bond
+  (A O Atom1 799)
+  (A O Atom2 760)
+  (A C SymType "Symmetry")
+ )
+ (1211 Bond
+  (A O Atom1 808)
+  (A O Atom2 787)
+  (A C SymType "Symmetry")
+ )
+ (1212 Bond
+  (A O Atom1 817)
+  (A O Atom2 769)
+  (A C SymType "Symmetry")
+ )
+ (1213 Bond
+  (A O Atom1 826)
+  (A O Atom2 778)
+  (A C SymType "Symmetry")
+ )
+ (1214 Bond
+  (A O Atom1 835)
+  (A O Atom2 904)
+  (A C SymType "Symmetry")
+ )
+ (1215 Bond
+  (A O Atom1 844)
+  (A O Atom2 937)
+  (A C SymType "Symmetry")
+ )
+ (1216 Bond
+  (A O Atom1 853)
+  (A O Atom2 913)
+  (A C SymType "Symmetry")
+ )
+ (1217 Bond
+  (A O Atom1 862)
+  (A O Atom2 922)
+  (A C SymType "Symmetry")
+ )
+ (1218 Bond
+  (A O Atom1 871)
+  (A O Atom2 832)
+  (A C SymType "Symmetry")
+ )
+ (1219 Bond
+  (A O Atom1 880)
+  (A O Atom2 859)
+  (A C SymType "Symmetry")
+ )
+ (1220 Bond
+  (A O Atom1 889)
+  (A O Atom2 841)
+  (A C SymType "Symmetry")
+ )
+ (1221 Bond
+  (A O Atom1 898)
+  (A O Atom2 850)
+  (A C SymType "Symmetry")
+ )
+ (1222 Bond
+  (A O Atom1 907)
+  (A O Atom2 868)
+  (A C SymType "Symmetry")
+ )
+ (1223 Bond
+  (A O Atom1 916)
+  (A O Atom2 895)
+  (A C SymType "Symmetry")
+ )
+ (1224 Bond
+  (A O Atom1 925)
+  (A O Atom2 877)
+  (A C SymType "Symmetry")
+ )
+ (1225 Bond
+  (A O Atom1 930)
+  (A O Atom2 886)
+  (A C SymType "Symmetry")
+ )
+ (1226 Bond
+  (A O Atom1 754)
+  (A O Atom2 946)
+  (A C SymType "Symmetry")
+ )
+ (1227 Bond
+  (A O Atom1 745)
+  (A O Atom2 949)
+  (A C SymType "Symmetry")
+ )
+ (1228 Bond
+  (A O Atom1 736)
+  (A O Atom2 947)
+  (A C SymType "Symmetry")
+ )
+ (1229 Bond
+  (A O Atom1 727)
+  (A O Atom2 948)
+  (A C SymType "Symmetry")
+ )
+ (1230 Bond
+  (A O Atom1 790)
+  (A O Atom2 938)
+  (A C SymType "Symmetry")
+ )
+ (1231 Bond
+  (A O Atom1 781)
+  (A O Atom2 941)
+  (A C SymType "Symmetry")
+ )
+ (1232 Bond
+  (A O Atom1 772)
+  (A O Atom2 939)
+  (A C SymType "Symmetry")
+ )
+ (1233 Bond
+  (A O Atom1 763)
+  (A O Atom2 940)
+  (A C SymType "Symmetry")
+ )
+ (1234 Bond
+  (A O Atom1 826)
+  (A O Atom2 942)
+  (A C SymType "Symmetry")
+ )
+ (1235 Bond
+  (A O Atom1 817)
+  (A O Atom2 945)
+  (A C SymType "Symmetry")
+ )
+ (1236 Bond
+  (A O Atom1 808)
+  (A O Atom2 943)
+  (A C SymType "Symmetry")
+ )
+ (1237 Bond
+  (A O Atom1 799)
+  (A O Atom2 944)
+  (A C SymType "Symmetry")
+ )
+ (1238 Bond
+  (A O Atom1 862)
+  (A O Atom2 958)
+  (A C SymType "Symmetry")
+ )
+ (1239 Bond
+  (A O Atom1 853)
+  (A O Atom2 961)
+  (A C SymType "Symmetry")
+ )
+ (1240 Bond
+  (A O Atom1 844)
+  (A O Atom2 959)
+  (A C SymType "Symmetry")
+ )
+ (1241 Bond
+  (A O Atom1 835)
+  (A O Atom2 960)
+  (A C SymType "Symmetry")
+ )
+ (1242 Bond
+  (A O Atom1 898)
+  (A O Atom2 950)
+  (A C SymType "Symmetry")
+ )
+ (1243 Bond
+  (A O Atom1 889)
+  (A O Atom2 953)
+  (A C SymType "Symmetry")
+ )
+ (1244 Bond
+  (A O Atom1 880)
+  (A O Atom2 951)
+  (A C SymType "Symmetry")
+ )
+ (1245 Bond
+  (A O Atom1 871)
+  (A O Atom2 952)
+  (A C SymType "Symmetry")
+ )
+ (1246 Bond
+  (A O Atom1 930)
+  (A O Atom2 954)
+  (A C SymType "Symmetry")
+ )
+ (1247 Bond
+  (A O Atom1 925)
+  (A O Atom2 957)
+  (A C SymType "Symmetry")
+ )
+ (1248 Bond
+  (A O Atom1 916)
+  (A O Atom2 955)
+  (A C SymType "Symmetry")
+ )
+ (1249 Bond
+  (A O Atom1 907)
+  (A O Atom2 956)
+  (A C SymType "Symmetry")
+ )
+ (1250 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 657)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1251 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 639)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1252 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 648)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1253 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 630)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1254 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 834)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1255 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 852)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1256 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 843)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1257 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 861)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1258 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 444)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1259 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 426)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1260 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 460)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1261 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 435)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1262 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 309)
+  (A I PerTrans (1 0 0))
+ )
+ (1263 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 300)
+  (A I PerTrans (1 0 0))
+ )
+ (1264 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 744)
+  (A I PerTrans (0 0 1))
+ )
+ (1265 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 753)
+  (A I PerTrans (0 0 1))
+ )
+ (1266 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 576)
+  (A I PerTrans (0 1 0))
+ )
+ (1267 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 585)
+  (A I PerTrans (0 1 0))
+ )
+ (1268 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 897)
+  (A I PerTrans (-1 0 0))
+ )
+ (1269 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 879)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1270 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 888)
+  (A I PerTrans (-1 0 0))
+ )
+ (1271 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 870)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1272 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 594)
+  (A I PerTrans (-1 0 0))
+ )
+ (1273 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 612)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1274 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 603)
+  (A I PerTrans (-1 0 0))
+ )
+ (1275 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 621)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1276 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 186)
+  (A I PerTrans (-1 0 0))
+ )
+ (1277 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 195)
+  (A I PerTrans (-1 0 0))
+ )
+ (1278 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 69)
+  (A I PerTrans (1 1 1))
+ )
+ (1279 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 51)
+  (A I PerTrans (0 1 1))
+ )
+ (1280 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 60)
+  (A I PerTrans (1 1 1))
+ )
+ (1281 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 42)
+  (A I PerTrans (0 1 1))
+ )
+ (1282 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 486)
+  (A I PerTrans (0 1 0))
+ )
+ (1283 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 504)
+  (A I PerTrans (0 1 1))
+ )
+ (1284 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 495)
+  (A I PerTrans (0 1 0))
+ )
+ (1285 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 513)
+  (A I PerTrans (0 1 1))
+ )
+ (1286 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 816)
+  (A I PerTrans (0 1 1))
+ )
+ (1287 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 798)
+  (A I PerTrans (0 0 1))
+ )
+ (1288 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 825)
+  (A I PerTrans (0 1 1))
+ )
+ (1289 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 807)
+  (A I PerTrans (0 0 1))
+ )
+ (1290 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 159)
+  (A I PerTrans (0 -1 0))
+ )
+ (1291 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 150)
+  (A I PerTrans (0 -1 0))
+ )
+ (1292 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 354)
+  (A I PerTrans (0 -1 0))
+ )
+ (1293 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 372)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1294 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 363)
+  (A I PerTrans (0 -1 0))
+ )
+ (1295 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 381)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1296 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 924)
+  (A I PerTrans (0 -1 0))
+ )
+ (1297 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 906)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1298 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 931)
+  (A I PerTrans (0 -1 0))
+ )
+ (1299 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 915)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1300 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 789)
+  (A I PerTrans (1 0 1))
+ )
+ (1301 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 771)
+  (A I PerTrans (0 0 1))
+ )
+ (1302 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 780)
+  (A I PerTrans (1 0 1))
+ )
+ (1303 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 762)
+  (A I PerTrans (0 0 1))
+ )
+ (1304 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 246)
+  (A I PerTrans (1 0 0))
+ )
+ (1305 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 264)
+  (A I PerTrans (1 0 1))
+ )
+ (1306 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 255)
+  (A I PerTrans (1 0 0))
+ )
+ (1307 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 273)
+  (A I PerTrans (1 0 1))
+ )
+ (1308 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 96)
+  (A I PerTrans (1 1 1))
+ )
+ (1309 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 78)
+  (A I PerTrans (1 0 1))
+ )
+ (1310 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 105)
+  (A I PerTrans (1 1 1))
+ )
+ (1311 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 87)
+  (A I PerTrans (1 0 1))
+ )
+ (1312 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 417)
+  (A I PerTrans (0 0 -1))
+ )
+ (1313 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 399)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1314 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 408)
+  (A I PerTrans (0 0 -1))
+ )
+ (1315 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 390)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1316 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 132)
+  (A I PerTrans (0 0 -1))
+ )
+ (1317 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 141)
+  (A I PerTrans (0 0 -1))
+ )
+ (1318 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 684)
+  (A I PerTrans (0 0 -1))
+ )
+ (1319 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 666)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1320 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 700)
+  (A I PerTrans (0 0 -1))
+ )
+ (1321 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 675)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1322 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 549)
+  (A I PerTrans (1 1 0))
+ )
+ (1323 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 531)
+  (A I PerTrans (0 1 0))
+ )
+ (1324 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 540)
+  (A I PerTrans (1 1 0))
+ )
+ (1325 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 522)
+  (A I PerTrans (0 1 0))
+ )
+ (1326 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 4)
+  (A I PerTrans (1 1 0))
+ )
+ (1327 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 24)
+  (A I PerTrans (1 1 1))
+ )
+ (1328 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 15)
+  (A I PerTrans (1 1 0))
+ )
+ (1329 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 33)
+  (A I PerTrans (1 1 1))
+ )
+ (1330 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 336)
+  (A I PerTrans (1 1 0))
+ )
+ (1331 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 318)
+  (A I PerTrans (1 0 0))
+ )
+ (1332 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 345)
+  (A I PerTrans (1 1 0))
+ )
+ (1333 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 327)
+  (A I PerTrans (1 0 0))
+ )
+ (1334 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 3)
+  (A I PerTrans (1 0 1))
+ )
+ (1335 Bond
+  (A O Atom1 3)
+  (A O Atom2 1250)
+  (A O SymChildren (1336 1337 1338 1339 1340 1341 1342 1343 1344 1345 1346 \
+   1347 1348 1349 1350 1351 1352 1353 1354 1355 1356 1357 1358 1338 1337 1336 \
+   1335 1342 1341 1340 1339 1346 1345 1344 1343 1350 1349 1348 1347 1354 1353 \
+   1352 1351 1358 1357 1356 1355 1359 1360 1361 1362 1363 1364 1365 1366 1367 \
+   1368 1369 1370 1371 1372 1373 1374 1375 1376 1377 1378 1379 1380 1381 1382 \
+   1362 1361 1360 1359 1366 1365 1364 1363 1370 1369 1368 1367 1374 1373 1372 \
+   1371 1378 1377 1376 1375 1382 1381 1380 1379 1383 1384 1385 1386 1387 1388 \
+   1389 1390 1391 1392 1393 1394 1395 1396 1397 1398 1399 1400 1401 1402 1403 \
+   1404 1405 1406 1386 1385 1384 1383 1390 1389 1388 1387 1394 1393 1392 1391 \
+   1398 1397 1396 1395 1402 1401 1400 1399 1406 1405 1404 1403 1407 1408 1409 \
+   1410 1411 1412 1413 1414 1415 1416 1417 1418 1419 1420 1421 1422 1423 1424 \
+   1425 1426 1427 1428 1429 1430 1410 1409 1408 1407 1414 1413 1412 1411 1418 \
+   1417 1416 1415 1422 1421 1420 1419 1426 1425 1424 1423 1430 1429 1428 1427))
+ )
+ (1431 Bond
+  (A O Atom1 1334)
+  (A O Atom2 657)
+  (A C SymType "Periodic")
+  (A O PerParent 1335)
+  (A I PerTrans (1 0 1))
+ )
+ (1432 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 16)
+  (A I PerTrans (1 1 1))
+ )
+ (1336 Bond
+  (A O Atom1 16)
+  (A O Atom2 1251)
+  (A C SymType "Symmetry")
+ )
+ (1433 Bond
+  (A O Atom1 1432)
+  (A O Atom2 639)
+  (A C SymType "Periodic")
+  (A O PerParent 1336)
+  (A I PerTrans (1 1 1))
+ )
+ (1434 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 25)
+  (A I PerTrans (1 0 1))
+ )
+ (1337 Bond
+  (A O Atom1 25)
+  (A O Atom2 1252)
+  (A C SymType "Symmetry")
+ )
+ (1435 Bond
+  (A O Atom1 1434)
+  (A O Atom2 648)
+  (A C SymType "Periodic")
+  (A O PerParent 1337)
+  (A I PerTrans (1 0 1))
+ )
+ (1436 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 34)
+  (A I PerTrans (1 1 1))
+ )
+ (1338 Bond
+  (A O Atom1 34)
+  (A O Atom2 1253)
+  (A C SymType "Symmetry")
+ )
+ (1437 Bond
+  (A O Atom1 1436)
+  (A O Atom2 630)
+  (A C SymType "Periodic")
+  (A O PerParent 1338)
+  (A I PerTrans (1 1 1))
+ )
+ (1438 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 43)
+  (A I PerTrans (1 1 0))
+ )
+ (1339 Bond
+  (A O Atom1 43)
+  (A O Atom2 1254)
+  (A C SymType "Symmetry")
+ )
+ (1439 Bond
+  (A O Atom1 1438)
+  (A O Atom2 834)
+  (A C SymType "Periodic")
+  (A O PerParent 1339)
+  (A I PerTrans (1 1 0))
+ )
+ (1440 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 52)
+  (A I PerTrans (1 1 1))
+ )
+ (1340 Bond
+  (A O Atom1 52)
+  (A O Atom2 1255)
+  (A C SymType "Symmetry")
+ )
+ (1441 Bond
+  (A O Atom1 1440)
+  (A O Atom2 852)
+  (A C SymType "Periodic")
+  (A O PerParent 1340)
+  (A I PerTrans (1 1 1))
+ )
+ (1442 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 61)
+  (A I PerTrans (1 1 0))
+ )
+ (1341 Bond
+  (A O Atom1 61)
+  (A O Atom2 1256)
+  (A C SymType "Symmetry")
+ )
+ (1443 Bond
+  (A O Atom1 1442)
+  (A O Atom2 843)
+  (A C SymType "Periodic")
+  (A O PerParent 1341)
+  (A I PerTrans (1 1 0))
+ )
+ (1444 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 70)
+  (A I PerTrans (1 1 1))
+ )
+ (1342 Bond
+  (A O Atom1 70)
+  (A O Atom2 1257)
+  (A C SymType "Symmetry")
+ )
+ (1445 Bond
+  (A O Atom1 1444)
+  (A O Atom2 861)
+  (A C SymType "Periodic")
+  (A O PerParent 1342)
+  (A I PerTrans (1 1 1))
+ )
+ (1446 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 79)
+  (A I PerTrans (0 1 1))
+ )
+ (1343 Bond
+  (A O Atom1 79)
+  (A O Atom2 1258)
+  (A C SymType "Symmetry")
+ )
+ (1447 Bond
+  (A O Atom1 1446)
+  (A O Atom2 444)
+  (A C SymType "Periodic")
+  (A O PerParent 1343)
+  (A I PerTrans (0 1 1))
+ )
+ (1448 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 88)
+  (A I PerTrans (1 1 1))
+ )
+ (1344 Bond
+  (A O Atom1 88)
+  (A O Atom2 1259)
+  (A C SymType "Symmetry")
+ )
+ (1449 Bond
+  (A O Atom1 1448)
+  (A O Atom2 426)
+  (A C SymType "Periodic")
+  (A O PerParent 1344)
+  (A I PerTrans (1 1 1))
+ )
+ (1450 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 97)
+  (A I PerTrans (0 1 1))
+ )
+ (1345 Bond
+  (A O Atom1 97)
+  (A O Atom2 1260)
+  (A C SymType "Symmetry")
+ )
+ (1451 Bond
+  (A O Atom1 1450)
+  (A O Atom2 460)
+  (A C SymType "Periodic")
+  (A O PerParent 1345)
+  (A I PerTrans (0 1 1))
+ )
+ (1452 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 106)
+  (A I PerTrans (1 1 1))
+ )
+ (1346 Bond
+  (A O Atom1 106)
+  (A O Atom2 1261)
+  (A C SymType "Symmetry")
+ )
+ (1453 Bond
+  (A O Atom1 1452)
+  (A O Atom2 435)
+  (A C SymType "Periodic")
+  (A O PerParent 1346)
+  (A I PerTrans (1 1 1))
+ )
+ (1454 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 115)
+  (A I PerTrans (-1 0 0))
+ )
+ (1347 Bond
+  (A O Atom1 115)
+  (A O Atom2 1262)
+  (A C SymType "Symmetry")
+ )
+ (1455 Bond
+  (A O Atom1 1454)
+  (A O Atom2 309)
+  (A C SymType "Periodic")
+  (A O PerParent 1347)
+  (A I PerTrans (-1 0 0))
+ )
+ (1348 Bond
+  (A O Atom1 124)
+  (A O Atom2 291)
+  (A C SymType "Symmetry")
+ )
+ (1456 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 133)
+  (A I PerTrans (-1 0 0))
+ )
+ (1349 Bond
+  (A O Atom1 133)
+  (A O Atom2 1263)
+  (A C SymType "Symmetry")
+ )
+ (1457 Bond
+  (A O Atom1 1456)
+  (A O Atom2 300)
+  (A C SymType "Periodic")
+  (A O PerParent 1349)
+  (A I PerTrans (-1 0 0))
+ )
+ (1350 Bond
+  (A O Atom1 142)
+  (A O Atom2 282)
+  (A C SymType "Symmetry")
+ )
+ (1351 Bond
+  (A O Atom1 151)
+  (A O Atom2 726)
+  (A C SymType "Symmetry")
+ )
+ (1458 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 160)
+  (A I PerTrans (0 0 -1))
+ )
+ (1352 Bond
+  (A O Atom1 160)
+  (A O Atom2 1264)
+  (A C SymType "Symmetry")
+ )
+ (1459 Bond
+  (A O Atom1 1458)
+  (A O Atom2 744)
+  (A C SymType "Periodic")
+  (A O PerParent 1352)
+  (A I PerTrans (0 0 -1))
+ )
+ (1353 Bond
+  (A O Atom1 169)
+  (A O Atom2 735)
+  (A C SymType "Symmetry")
+ )
+ (1460 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 178)
+  (A I PerTrans (0 0 -1))
+ )
+ (1354 Bond
+  (A O Atom1 178)
+  (A O Atom2 1265)
+  (A C SymType "Symmetry")
+ )
+ (1461 Bond
+  (A O Atom1 1460)
+  (A O Atom2 753)
+  (A C SymType "Periodic")
+  (A O PerParent 1354)
+  (A I PerTrans (0 0 -1))
+ )
+ (1462 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 187)
+  (A I PerTrans (0 -1 0))
+ )
+ (1355 Bond
+  (A O Atom1 187)
+  (A O Atom2 1266)
+  (A C SymType "Symmetry")
+ )
+ (1463 Bond
+  (A O Atom1 1462)
+  (A O Atom2 576)
+  (A C SymType "Periodic")
+  (A O PerParent 1355)
+  (A I PerTrans (0 -1 0))
+ )
+ (1356 Bond
+  (A O Atom1 196)
+  (A O Atom2 558)
+  (A C SymType "Symmetry")
+ )
+ (1464 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 205)
+  (A I PerTrans (0 -1 0))
+ )
+ (1357 Bond
+  (A O Atom1 205)
+  (A O Atom2 1267)
+  (A C SymType "Symmetry")
+ )
+ (1465 Bond
+  (A O Atom1 1464)
+  (A O Atom2 585)
+  (A C SymType "Periodic")
+  (A O PerParent 1357)
+  (A I PerTrans (0 -1 0))
+ )
+ (1358 Bond
+  (A O Atom1 219)
+  (A O Atom2 567)
+  (A C SymType "Symmetry")
+ )
+ (1466 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 247)
+  (A I PerTrans (1 0 0))
+ )
+ (1359 Bond
+  (A O Atom1 247)
+  (A O Atom2 1268)
+  (A C SymType "Symmetry")
+ )
+ (1467 Bond
+  (A O Atom1 1466)
+  (A O Atom2 897)
+  (A C SymType "Periodic")
+  (A O PerParent 1359)
+  (A I PerTrans (1 0 0))
+ )
+ (1468 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 256)
+  (A I PerTrans (1 1 0))
+ )
+ (1360 Bond
+  (A O Atom1 256)
+  (A O Atom2 1269)
+  (A C SymType "Symmetry")
+ )
+ (1469 Bond
+  (A O Atom1 1468)
+  (A O Atom2 879)
+  (A C SymType "Periodic")
+  (A O PerParent 1360)
+  (A I PerTrans (1 1 0))
+ )
+ (1470 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 265)
+  (A I PerTrans (1 0 0))
+ )
+ (1361 Bond
+  (A O Atom1 265)
+  (A O Atom2 1270)
+  (A C SymType "Symmetry")
+ )
+ (1471 Bond
+  (A O Atom1 1470)
+  (A O Atom2 888)
+  (A C SymType "Periodic")
+  (A O PerParent 1361)
+  (A I PerTrans (1 0 0))
+ )
+ (1472 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 274)
+  (A I PerTrans (1 1 0))
+ )
+ (1362 Bond
+  (A O Atom1 274)
+  (A O Atom2 1271)
+  (A C SymType "Symmetry")
+ )
+ (1473 Bond
+  (A O Atom1 1472)
+  (A O Atom2 870)
+  (A C SymType "Periodic")
+  (A O PerParent 1362)
+  (A I PerTrans (1 1 0))
+ )
+ (1474 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 283)
+  (A I PerTrans (1 0 0))
+ )
+ (1363 Bond
+  (A O Atom1 283)
+  (A O Atom2 1272)
+  (A C SymType "Symmetry")
+ )
+ (1475 Bond
+  (A O Atom1 1474)
+  (A O Atom2 594)
+  (A C SymType "Periodic")
+  (A O PerParent 1363)
+  (A I PerTrans (1 0 0))
+ )
+ (1476 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 292)
+  (A I PerTrans (1 0 1))
+ )
+ (1364 Bond
+  (A O Atom1 292)
+  (A O Atom2 1273)
+  (A C SymType "Symmetry")
+ )
+ (1477 Bond
+  (A O Atom1 1476)
+  (A O Atom2 612)
+  (A C SymType "Periodic")
+  (A O PerParent 1364)
+  (A I PerTrans (1 0 1))
+ )
+ (1478 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 301)
+  (A I PerTrans (1 0 0))
+ )
+ (1365 Bond
+  (A O Atom1 301)
+  (A O Atom2 1274)
+  (A C SymType "Symmetry")
+ )
+ (1479 Bond
+  (A O Atom1 1478)
+  (A O Atom2 603)
+  (A C SymType "Periodic")
+  (A O PerParent 1365)
+  (A I PerTrans (1 0 0))
+ )
+ (1480 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 310)
+  (A I PerTrans (1 0 1))
+ )
+ (1366 Bond
+  (A O Atom1 310)
+  (A O Atom2 1275)
+  (A C SymType "Symmetry")
+ )
+ (1481 Bond
+  (A O Atom1 1480)
+  (A O Atom2 621)
+  (A C SymType "Periodic")
+  (A O PerParent 1366)
+  (A I PerTrans (1 0 1))
+ )
+ (1367 Bond
+  (A O Atom1 319)
+  (A O Atom2 204)
+  (A C SymType "Symmetry")
+ )
+ (1482 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 328)
+  (A I PerTrans (1 0 0))
+ )
+ (1368 Bond
+  (A O Atom1 328)
+  (A O Atom2 1276)
+  (A C SymType "Symmetry")
+ )
+ (1483 Bond
+  (A O Atom1 1482)
+  (A O Atom2 186)
+  (A C SymType "Periodic")
+  (A O PerParent 1368)
+  (A I PerTrans (1 0 0))
+ )
+ (1369 Bond
+  (A O Atom1 337)
+  (A O Atom2 220)
+  (A C SymType "Symmetry")
+ )
+ (1484 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 346)
+  (A I PerTrans (1 0 0))
+ )
+ (1370 Bond
+  (A O Atom1 346)
+  (A O Atom2 1277)
+  (A C SymType "Symmetry")
+ )
+ (1485 Bond
+  (A O Atom1 1484)
+  (A O Atom2 195)
+  (A C SymType "Periodic")
+  (A O PerParent 1370)
+  (A I PerTrans (1 0 0))
+ )
+ (1486 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 355)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1371 Bond
+  (A O Atom1 355)
+  (A O Atom2 1278)
+  (A C SymType "Symmetry")
+ )
+ (1487 Bond
+  (A O Atom1 1486)
+  (A O Atom2 69)
+  (A C SymType "Periodic")
+  (A O PerParent 1371)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1488 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 364)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1372 Bond
+  (A O Atom1 364)
+  (A O Atom2 1279)
+  (A C SymType "Symmetry")
+ )
+ (1489 Bond
+  (A O Atom1 1488)
+  (A O Atom2 51)
+  (A C SymType "Periodic")
+  (A O PerParent 1372)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1490 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 373)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1373 Bond
+  (A O Atom1 373)
+  (A O Atom2 1280)
+  (A C SymType "Symmetry")
+ )
+ (1491 Bond
+  (A O Atom1 1490)
+  (A O Atom2 60)
+  (A C SymType "Periodic")
+  (A O PerParent 1373)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1492 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 382)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1374 Bond
+  (A O Atom1 382)
+  (A O Atom2 1281)
+  (A C SymType "Symmetry")
+ )
+ (1493 Bond
+  (A O Atom1 1492)
+  (A O Atom2 42)
+  (A C SymType "Periodic")
+  (A O PerParent 1374)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1494 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 391)
+  (A I PerTrans (0 -1 0))
+ )
+ (1375 Bond
+  (A O Atom1 391)
+  (A O Atom2 1282)
+  (A C SymType "Symmetry")
+ )
+ (1495 Bond
+  (A O Atom1 1494)
+  (A O Atom2 486)
+  (A C SymType "Periodic")
+  (A O PerParent 1375)
+  (A I PerTrans (0 -1 0))
+ )
+ (1496 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 400)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1376 Bond
+  (A O Atom1 400)
+  (A O Atom2 1283)
+  (A C SymType "Symmetry")
+ )
+ (1497 Bond
+  (A O Atom1 1496)
+  (A O Atom2 504)
+  (A C SymType "Periodic")
+  (A O PerParent 1376)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1498 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 409)
+  (A I PerTrans (0 -1 0))
+ )
+ (1377 Bond
+  (A O Atom1 409)
+  (A O Atom2 1284)
+  (A C SymType "Symmetry")
+ )
+ (1499 Bond
+  (A O Atom1 1498)
+  (A O Atom2 495)
+  (A C SymType "Periodic")
+  (A O PerParent 1377)
+  (A I PerTrans (0 -1 0))
+ )
+ (1500 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 418)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1378 Bond
+  (A O Atom1 418)
+  (A O Atom2 1285)
+  (A C SymType "Symmetry")
+ )
+ (1501 Bond
+  (A O Atom1 1500)
+  (A O Atom2 513)
+  (A C SymType "Periodic")
+  (A O PerParent 1378)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1502 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 427)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1379 Bond
+  (A O Atom1 427)
+  (A O Atom2 1286)
+  (A C SymType "Symmetry")
+ )
+ (1503 Bond
+  (A O Atom1 1502)
+  (A O Atom2 816)
+  (A C SymType "Periodic")
+  (A O PerParent 1379)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1504 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 436)
+  (A I PerTrans (0 0 -1))
+ )
+ (1380 Bond
+  (A O Atom1 436)
+  (A O Atom2 1287)
+  (A C SymType "Symmetry")
+ )
+ (1505 Bond
+  (A O Atom1 1504)
+  (A O Atom2 798)
+  (A C SymType "Periodic")
+  (A O PerParent 1380)
+  (A I PerTrans (0 0 -1))
+ )
+ (1506 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 445)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1381 Bond
+  (A O Atom1 445)
+  (A O Atom2 1288)
+  (A C SymType "Symmetry")
+ )
+ (1507 Bond
+  (A O Atom1 1506)
+  (A O Atom2 825)
+  (A C SymType "Periodic")
+  (A O PerParent 1381)
+  (A I PerTrans (0 -1 -1))
+ )
+ (1508 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 459)
+  (A I PerTrans (0 0 -1))
+ )
+ (1382 Bond
+  (A O Atom1 459)
+  (A O Atom2 1289)
+  (A C SymType "Symmetry")
+ )
+ (1509 Bond
+  (A O Atom1 1508)
+  (A O Atom2 807)
+  (A C SymType "Periodic")
+  (A O PerParent 1382)
+  (A I PerTrans (0 0 -1))
+ )
+ (1383 Bond
+  (A O Atom1 487)
+  (A O Atom2 177)
+  (A C SymType "Symmetry")
+ )
+ (1510 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 496)
+  (A I PerTrans (0 1 0))
+ )
+ (1384 Bond
+  (A O Atom1 496)
+  (A O Atom2 1290)
+  (A C SymType "Symmetry")
+ )
+ (1511 Bond
+  (A O Atom1 1510)
+  (A O Atom2 159)
+  (A C SymType "Periodic")
+  (A O PerParent 1384)
+  (A I PerTrans (0 1 0))
+ )
+ (1385 Bond
+  (A O Atom1 505)
+  (A O Atom2 168)
+  (A C SymType "Symmetry")
+ )
+ (1512 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 514)
+  (A I PerTrans (0 1 0))
+ )
+ (1386 Bond
+  (A O Atom1 514)
+  (A O Atom2 1291)
+  (A C SymType "Symmetry")
+ )
+ (1513 Bond
+  (A O Atom1 1512)
+  (A O Atom2 150)
+  (A C SymType "Periodic")
+  (A O PerParent 1386)
+  (A I PerTrans (0 1 0))
+ )
+ (1514 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 523)
+  (A I PerTrans (0 1 0))
+ )
+ (1387 Bond
+  (A O Atom1 523)
+  (A O Atom2 1292)
+  (A C SymType "Symmetry")
+ )
+ (1515 Bond
+  (A O Atom1 1514)
+  (A O Atom2 354)
+  (A C SymType "Periodic")
+  (A O PerParent 1387)
+  (A I PerTrans (0 1 0))
+ )
+ (1516 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 532)
+  (A I PerTrans (0 1 1))
+ )
+ (1388 Bond
+  (A O Atom1 532)
+  (A O Atom2 1293)
+  (A C SymType "Symmetry")
+ )
+ (1517 Bond
+  (A O Atom1 1516)
+  (A O Atom2 372)
+  (A C SymType "Periodic")
+  (A O PerParent 1388)
+  (A I PerTrans (0 1 1))
+ )
+ (1518 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 541)
+  (A I PerTrans (0 1 0))
+ )
+ (1389 Bond
+  (A O Atom1 541)
+  (A O Atom2 1294)
+  (A C SymType "Symmetry")
+ )
+ (1519 Bond
+  (A O Atom1 1518)
+  (A O Atom2 363)
+  (A C SymType "Periodic")
+  (A O PerParent 1389)
+  (A I PerTrans (0 1 0))
+ )
+ (1520 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 550)
+  (A I PerTrans (0 1 1))
+ )
+ (1390 Bond
+  (A O Atom1 550)
+  (A O Atom2 1295)
+  (A C SymType "Symmetry")
+ )
+ (1521 Bond
+  (A O Atom1 1520)
+  (A O Atom2 381)
+  (A C SymType "Periodic")
+  (A O PerParent 1390)
+  (A I PerTrans (0 1 1))
+ )
+ (1522 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 559)
+  (A I PerTrans (0 1 0))
+ )
+ (1391 Bond
+  (A O Atom1 559)
+  (A O Atom2 1296)
+  (A C SymType "Symmetry")
+ )
+ (1523 Bond
+  (A O Atom1 1522)
+  (A O Atom2 924)
+  (A C SymType "Periodic")
+  (A O PerParent 1391)
+  (A I PerTrans (0 1 0))
+ )
+ (1524 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 568)
+  (A I PerTrans (1 1 0))
+ )
+ (1392 Bond
+  (A O Atom1 568)
+  (A O Atom2 1297)
+  (A C SymType "Symmetry")
+ )
+ (1525 Bond
+  (A O Atom1 1524)
+  (A O Atom2 906)
+  (A C SymType "Periodic")
+  (A O PerParent 1392)
+  (A I PerTrans (1 1 0))
+ )
+ (1526 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 577)
+  (A I PerTrans (0 1 0))
+ )
+ (1393 Bond
+  (A O Atom1 577)
+  (A O Atom2 1298)
+  (A C SymType "Symmetry")
+ )
+ (1527 Bond
+  (A O Atom1 1526)
+  (A O Atom2 931)
+  (A C SymType "Periodic")
+  (A O PerParent 1393)
+  (A I PerTrans (0 1 0))
+ )
+ (1528 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 586)
+  (A I PerTrans (1 1 0))
+ )
+ (1394 Bond
+  (A O Atom1 586)
+  (A O Atom2 1299)
+  (A C SymType "Symmetry")
+ )
+ (1529 Bond
+  (A O Atom1 1528)
+  (A O Atom2 915)
+  (A C SymType "Periodic")
+  (A O PerParent 1394)
+  (A I PerTrans (1 1 0))
+ )
+ (1530 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 595)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1395 Bond
+  (A O Atom1 595)
+  (A O Atom2 1300)
+  (A C SymType "Symmetry")
+ )
+ (1531 Bond
+  (A O Atom1 1530)
+  (A O Atom2 789)
+  (A C SymType "Periodic")
+  (A O PerParent 1395)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1532 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 604)
+  (A I PerTrans (0 0 -1))
+ )
+ (1396 Bond
+  (A O Atom1 604)
+  (A O Atom2 1301)
+  (A C SymType "Symmetry")
+ )
+ (1533 Bond
+  (A O Atom1 1532)
+  (A O Atom2 771)
+  (A C SymType "Periodic")
+  (A O PerParent 1396)
+  (A I PerTrans (0 0 -1))
+ )
+ (1534 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 613)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1397 Bond
+  (A O Atom1 613)
+  (A O Atom2 1302)
+  (A C SymType "Symmetry")
+ )
+ (1535 Bond
+  (A O Atom1 1534)
+  (A O Atom2 780)
+  (A C SymType "Periodic")
+  (A O PerParent 1397)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1536 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 622)
+  (A I PerTrans (0 0 -1))
+ )
+ (1398 Bond
+  (A O Atom1 622)
+  (A O Atom2 1303)
+  (A C SymType "Symmetry")
+ )
+ (1537 Bond
+  (A O Atom1 1536)
+  (A O Atom2 762)
+  (A C SymType "Periodic")
+  (A O PerParent 1398)
+  (A I PerTrans (0 0 -1))
+ )
+ (1538 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 631)
+  (A I PerTrans (-1 0 0))
+ )
+ (1399 Bond
+  (A O Atom1 631)
+  (A O Atom2 1304)
+  (A C SymType "Symmetry")
+ )
+ (1539 Bond
+  (A O Atom1 1538)
+  (A O Atom2 246)
+  (A C SymType "Periodic")
+  (A O PerParent 1399)
+  (A I PerTrans (-1 0 0))
+ )
+ (1540 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 640)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1400 Bond
+  (A O Atom1 640)
+  (A O Atom2 1305)
+  (A C SymType "Symmetry")
+ )
+ (1541 Bond
+  (A O Atom1 1540)
+  (A O Atom2 264)
+  (A C SymType "Periodic")
+  (A O PerParent 1400)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1542 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 649)
+  (A I PerTrans (-1 0 0))
+ )
+ (1401 Bond
+  (A O Atom1 649)
+  (A O Atom2 1306)
+  (A C SymType "Symmetry")
+ )
+ (1543 Bond
+  (A O Atom1 1542)
+  (A O Atom2 255)
+  (A C SymType "Periodic")
+  (A O PerParent 1401)
+  (A I PerTrans (-1 0 0))
+ )
+ (1544 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 658)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1402 Bond
+  (A O Atom1 658)
+  (A O Atom2 1307)
+  (A C SymType "Symmetry")
+ )
+ (1545 Bond
+  (A O Atom1 1544)
+  (A O Atom2 273)
+  (A C SymType "Periodic")
+  (A O PerParent 1402)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1546 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 667)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1403 Bond
+  (A O Atom1 667)
+  (A O Atom2 1308)
+  (A C SymType "Symmetry")
+ )
+ (1547 Bond
+  (A O Atom1 1546)
+  (A O Atom2 96)
+  (A C SymType "Periodic")
+  (A O PerParent 1403)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1548 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 676)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1404 Bond
+  (A O Atom1 676)
+  (A O Atom2 1309)
+  (A C SymType "Symmetry")
+ )
+ (1549 Bond
+  (A O Atom1 1548)
+  (A O Atom2 78)
+  (A C SymType "Periodic")
+  (A O PerParent 1404)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1550 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 685)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1405 Bond
+  (A O Atom1 685)
+  (A O Atom2 1310)
+  (A C SymType "Symmetry")
+ )
+ (1551 Bond
+  (A O Atom1 1550)
+  (A O Atom2 105)
+  (A C SymType "Periodic")
+  (A O PerParent 1405)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1552 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 699)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1406 Bond
+  (A O Atom1 699)
+  (A O Atom2 1311)
+  (A C SymType "Symmetry")
+ )
+ (1553 Bond
+  (A O Atom1 1552)
+  (A O Atom2 87)
+  (A C SymType "Periodic")
+  (A O PerParent 1406)
+  (A I PerTrans (-1 0 -1))
+ )
+ (1554 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 727)
+  (A I PerTrans (0 0 1))
+ )
+ (1407 Bond
+  (A O Atom1 727)
+  (A O Atom2 1312)
+  (A C SymType "Symmetry")
+ )
+ (1555 Bond
+  (A O Atom1 1554)
+  (A O Atom2 417)
+  (A C SymType "Periodic")
+  (A O PerParent 1407)
+  (A I PerTrans (0 0 1))
+ )
+ (1556 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 736)
+  (A I PerTrans (0 1 1))
+ )
+ (1408 Bond
+  (A O Atom1 736)
+  (A O Atom2 1313)
+  (A C SymType "Symmetry")
+ )
+ (1557 Bond
+  (A O Atom1 1556)
+  (A O Atom2 399)
+  (A C SymType "Periodic")
+  (A O PerParent 1408)
+  (A I PerTrans (0 1 1))
+ )
+ (1558 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 745)
+  (A I PerTrans (0 0 1))
+ )
+ (1409 Bond
+  (A O Atom1 745)
+  (A O Atom2 1314)
+  (A C SymType "Symmetry")
+ )
+ (1559 Bond
+  (A O Atom1 1558)
+  (A O Atom2 408)
+  (A C SymType "Periodic")
+  (A O PerParent 1409)
+  (A I PerTrans (0 0 1))
+ )
+ (1560 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 754)
+  (A I PerTrans (0 1 1))
+ )
+ (1410 Bond
+  (A O Atom1 754)
+  (A O Atom2 1315)
+  (A C SymType "Symmetry")
+ )
+ (1561 Bond
+  (A O Atom1 1560)
+  (A O Atom2 390)
+  (A C SymType "Periodic")
+  (A O PerParent 1410)
+  (A I PerTrans (0 1 1))
+ )
+ (1411 Bond
+  (A O Atom1 763)
+  (A O Atom2 114)
+  (A C SymType "Symmetry")
+ )
+ (1562 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 772)
+  (A I PerTrans (0 0 1))
+ )
+ (1412 Bond
+  (A O Atom1 772)
+  (A O Atom2 1316)
+  (A C SymType "Symmetry")
+ )
+ (1563 Bond
+  (A O Atom1 1562)
+  (A O Atom2 132)
+  (A C SymType "Periodic")
+  (A O PerParent 1412)
+  (A I PerTrans (0 0 1))
+ )
+ (1413 Bond
+  (A O Atom1 781)
+  (A O Atom2 123)
+  (A C SymType "Symmetry")
+ )
+ (1564 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 790)
+  (A I PerTrans (0 0 1))
+ )
+ (1414 Bond
+  (A O Atom1 790)
+  (A O Atom2 1317)
+  (A C SymType "Symmetry")
+ )
+ (1565 Bond
+  (A O Atom1 1564)
+  (A O Atom2 141)
+  (A C SymType "Periodic")
+  (A O PerParent 1414)
+  (A I PerTrans (0 0 1))
+ )
+ (1566 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 799)
+  (A I PerTrans (0 0 1))
+ )
+ (1415 Bond
+  (A O Atom1 799)
+  (A O Atom2 1318)
+  (A C SymType "Symmetry")
+ )
+ (1567 Bond
+  (A O Atom1 1566)
+  (A O Atom2 684)
+  (A C SymType "Periodic")
+  (A O PerParent 1415)
+  (A I PerTrans (0 0 1))
+ )
+ (1568 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 808)
+  (A I PerTrans (1 0 1))
+ )
+ (1416 Bond
+  (A O Atom1 808)
+  (A O Atom2 1319)
+  (A C SymType "Symmetry")
+ )
+ (1569 Bond
+  (A O Atom1 1568)
+  (A O Atom2 666)
+  (A C SymType "Periodic")
+  (A O PerParent 1416)
+  (A I PerTrans (1 0 1))
+ )
+ (1570 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 817)
+  (A I PerTrans (0 0 1))
+ )
+ (1417 Bond
+  (A O Atom1 817)
+  (A O Atom2 1320)
+  (A C SymType "Symmetry")
+ )
+ (1571 Bond
+  (A O Atom1 1570)
+  (A O Atom2 700)
+  (A C SymType "Periodic")
+  (A O PerParent 1417)
+  (A I PerTrans (0 0 1))
+ )
+ (1572 Atom
+  (A I faceFlags (0 0 1))
+  (A C SymType "Periodic")
+  (A O PerParent 826)
+  (A I PerTrans (1 0 1))
+ )
+ (1418 Bond
+  (A O Atom1 826)
+  (A O Atom2 1321)
+  (A C SymType "Symmetry")
+ )
+ (1573 Bond
+  (A O Atom1 1572)
+  (A O Atom2 675)
+  (A C SymType "Periodic")
+  (A O PerParent 1418)
+  (A I PerTrans (1 0 1))
+ )
+ (1574 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 835)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1419 Bond
+  (A O Atom1 835)
+  (A O Atom2 1322)
+  (A C SymType "Symmetry")
+ )
+ (1575 Bond
+  (A O Atom1 1574)
+  (A O Atom2 549)
+  (A C SymType "Periodic")
+  (A O PerParent 1419)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1576 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 844)
+  (A I PerTrans (0 -1 0))
+ )
+ (1420 Bond
+  (A O Atom1 844)
+  (A O Atom2 1323)
+  (A C SymType "Symmetry")
+ )
+ (1577 Bond
+  (A O Atom1 1576)
+  (A O Atom2 531)
+  (A C SymType "Periodic")
+  (A O PerParent 1420)
+  (A I PerTrans (0 -1 0))
+ )
+ (1578 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 853)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1421 Bond
+  (A O Atom1 853)
+  (A O Atom2 1324)
+  (A C SymType "Symmetry")
+ )
+ (1579 Bond
+  (A O Atom1 1578)
+  (A O Atom2 540)
+  (A C SymType "Periodic")
+  (A O PerParent 1421)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1580 Atom
+  (A I faceFlags (0 1 0))
+  (A C SymType "Periodic")
+  (A O PerParent 862)
+  (A I PerTrans (0 -1 0))
+ )
+ (1422 Bond
+  (A O Atom1 862)
+  (A O Atom2 1325)
+  (A C SymType "Symmetry")
+ )
+ (1581 Bond
+  (A O Atom1 1580)
+  (A O Atom2 522)
+  (A C SymType "Periodic")
+  (A O PerParent 1422)
+  (A I PerTrans (0 -1 0))
+ )
+ (1582 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 871)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1423 Bond
+  (A O Atom1 871)
+  (A O Atom2 1326)
+  (A C SymType "Symmetry")
+ )
+ (1583 Bond
+  (A O Atom1 1582)
+  (A O Atom2 4)
+  (A C SymType "Periodic")
+  (A O PerParent 1423)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1584 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 880)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1424 Bond
+  (A O Atom1 880)
+  (A O Atom2 1327)
+  (A C SymType "Symmetry")
+ )
+ (1585 Bond
+  (A O Atom1 1584)
+  (A O Atom2 24)
+  (A C SymType "Periodic")
+  (A O PerParent 1424)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1586 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 889)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1425 Bond
+  (A O Atom1 889)
+  (A O Atom2 1328)
+  (A C SymType "Symmetry")
+ )
+ (1587 Bond
+  (A O Atom1 1586)
+  (A O Atom2 15)
+  (A C SymType "Periodic")
+  (A O PerParent 1425)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1588 Atom
+  (A I faceFlags (1 0 0))
+  (A C SymType "Periodic")
+  (A O PerParent 898)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1426 Bond
+  (A O Atom1 898)
+  (A O Atom2 1329)
+  (A C SymType "Symmetry")
+ )
+ (1589 Bond
+  (A O Atom1 1588)
+  (A O Atom2 33)
+  (A C SymType "Periodic")
+  (A O PerParent 1426)
+  (A I PerTrans (-1 -1 -1))
+ )
+ (1590 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 907)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1427 Bond
+  (A O Atom1 907)
+  (A O Atom2 1330)
+  (A C SymType "Symmetry")
+ )
+ (1591 Bond
+  (A O Atom1 1590)
+  (A O Atom2 336)
+  (A C SymType "Periodic")
+  (A O PerParent 1427)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1592 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 916)
+  (A I PerTrans (-1 0 0))
+ )
+ (1428 Bond
+  (A O Atom1 916)
+  (A O Atom2 1331)
+  (A C SymType "Symmetry")
+ )
+ (1593 Bond
+  (A O Atom1 1592)
+  (A O Atom2 318)
+  (A C SymType "Periodic")
+  (A O PerParent 1428)
+  (A I PerTrans (-1 0 0))
+ )
+ (1594 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 925)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1429 Bond
+  (A O Atom1 925)
+  (A O Atom2 1332)
+  (A C SymType "Symmetry")
+ )
+ (1595 Bond
+  (A O Atom1 1594)
+  (A O Atom2 345)
+  (A C SymType "Periodic")
+  (A O PerParent 1429)
+  (A I PerTrans (-1 -1 0))
+ )
+ (1596 Atom
+  (A C SymType "Periodic")
+  (A O PerParent 930)
+  (A I PerTrans (-1 0 0))
+ )
+ (1430 Bond
+  (A O Atom1 930)
+  (A O Atom2 1333)
+  (A C SymType "Symmetry")
+ )
+ (1597 Bond
+  (A O Atom1 1596)
+  (A O Atom2 327)
+  (A C SymType "Periodic")
+  (A O PerParent 1430)
+  (A I PerTrans (-1 0 0))
+ )
+)
